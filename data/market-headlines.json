@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:54:58.283Z",
+  "generated_at": "2026-11-29T00:35:53.410Z",
   "articles": [
     {
       "title": "US Black Friday Online Sales To Top $13B, Says Adobe, As Consumers Look Past Inflation And Elevated Gas Prices",
@@ -32,6 +32,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Jobs report shows hiring accelerated in October - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmQ5Q1NmVjFvcUhnc1ZWa1ZYWE5fRjR1UjN0TGJmaFhLSjBiQ3hOYmhLNk1sRzJHcFNFcjZneS13NWlWdTIycmZwalRRSXpzLTktR0Q0NUhqdmU2Qkh4MnhHa1RkZjc0bks5a1d6eDJQbmtnbVh1QlVEU2hrRlFtcFZFZ2dGRG01aERMakNyNWFyRnY1d2dMeXQxVmVIM1dGZGZF0gGoAUFVX3lxTE5jZF9CMjZjVEZEdm5JZjh2dFlmUHIwWGVlZW9vdDdMQUt6S3hlUE5qaW5iRkNxTWhSM2cyYTRlbjBrWFZFZGFXbG1sbnVSZmRPaGRMMzZOaWtnUVVOeWF4blhUUGs5VVo4RWpiVGR1YjRvY1N6eVRjNDNqLVJ3ekVVcHcwNE0xcjEyb21OcjRTLTRzRnFIajZ3YmVGS3BBLTBPSklic1QxQg?oc=5",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "seendate": "20261127T195841Z",
+      "date_et": "2026-11-27",
+      "time_et": "14:58",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "What you should expect from the November jobs report",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkIzLUdWTVhaSG45U25xUmhzcml3RG41WFNBVUZVdUxFdFRaYlZnNml5TU1zdWw0allLVTFTLVd6ZzE4bi02MWpVNERtY0dBdm1jWUF3ek5oajFyUjc1UEFXV2o4T2hFcks2eV9NQnJ6YjJaVGNOVVdXZi1hUllaSUNJM21SdFRIMWtNOGZnd3Fua3RsdGd1U3JBd1BhS0Ni?oc=5",
       "domain": "Yahoo Finance",
@@ -41,6 +56,21 @@
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "The Decline in Nvidia Stock Was Equal to 8% of the U.S. GDP. How Vital Is NVDA to the U.S. Economy?",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2tYN0xsUkQ5Qm9hQlJNUXRWenQwODNsemZjV19iZEFxVTRvZE96VFRTYjNuZlRsdlRlYzlROWZmNVM1YTUtRnptcC1pRmxRNjBORWZ6Tm9HN0lxODllcE9ESGh2SzdIZi1QTHcxMEdSbG5lVUlxWmFlZ1EydTMzcG5zYklfV1VEc0oyaWlfdVVFMkhVTjNGLQ?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261127T140002Z",
+      "date_et": "2026-11-27",
+      "time_et": "09:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Growth / Demand",
       "provider": "Google News",
       "source": "Yahoo Finance",
       "link_type": "google_news",
@@ -88,21 +118,6 @@
       "catalyst_tag": "Geopolitical",
       "provider": "Google News",
       "source": "Reuters",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Jobs report shows hiring accelerated in October - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmQ5Q1NmVjFvcUhnc1ZWa1ZYWE5fRjR1UjN0TGJmaFhLSjBiQ3hOYmhLNk1sRzJHcFNFcjZneS13NWlWdTIycmZwalRRSXpzLTktR0Q0NUhqdmU2Qkh4MnhHa1RkZjc0bks5a1d6eDJQbmtnbVh1QlVEU2hrRlFtcFZFZ2dGRG01aERMakNyNWFyRnY1d2dMeXQxVmVIM1dGZGZF0gGoAUFVX3lxTE5jZF9CMjZjVEZEdm5JZjh2dFlmUHIwWGVlZW9vdDdMQUt6S3hlUE5qaW5iRkNxTWhSM2cyYTRlbjBrWFZFZGFXbG1sbnVSZmRPaGRMMzZOaWtnUVVOeWF4blhUUGs5VVo4RWpiVGR1YjRvY1N6eVRjNDNqLVJ3ekVVcHcwNE0xcjEyb21OcjRTLTRzRnFIajZ3YmVGS3BBLTBPSklic1QxQg?oc=5",
-      "domain": "ABC News - Breaking News, Latest News and Videos",
-      "seendate": "20261126T143308Z",
-      "date_et": "2026-11-26",
-      "time_et": "09:33",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "ABC News - Breaking News, Latest News and Videos",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -193,6 +208,21 @@
       "catalyst_tag": "Growth / Demand",
       "provider": "Google News",
       "source": "Fox Business",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US GDP growth accelerated sharply in third quarter",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbTFTbWdOd2RGRmY4OHBZODBBSWU5dkhMRVQzU0ZodGwzYzZPWG8zTkNMRFcwMUlCSk9sX0JpR2gybF91c3lmajg5UTYwdWRkMTBobmJ0LVVKUER3NEN0WGZWZ1RBV0tPZnJiQTdKWFBHWThoMm5ZbUpRNE12VUU4cF8tNXJualU?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261126T003300Z",
+      "date_et": "2026-11-25",
+      "time_et": "19:33",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Growth / Demand",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -542,6 +572,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Nasdaq Futures Tumble as Tech Selloff Rolls On; PCE Inflation Data in Focus",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRS1QVks2YlZVcnp0Y2MyOXFoWHI4T0Vvd2NlTDJDbnB3dmtoNThXNVZNb1BqVVZUdkxvSjFCUUN0YTNlbXZYM0dTODI0WndhOFlnY2ZFYmpKdzd4LVM0NFRGX1A5Wm8tcTZYVGl6V25oZUZJTU5SR1JKV0FENTlmbGtsMVlKQlhqMHk0ZTkwUHkwWmdZTlJkNDdpVmdRbW9S?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261125T113528Z",
+      "date_et": "2026-11-25",
+      "time_et": "06:35",
+      "effect_reported": true,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "Gold holds near 15-month lows on Fed hike bets; PCE inflation awaited",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3FKRmk3RDE2RVNvREo5cDZhbVozRnI2eG9HWC1QY0I3Z29SenZwd2FtUmtScGY5VW5xV1RpTldnbmZ4SUtUV3JaV3JtNUFQWGkxSERxXzRRWlRXQjUtVVJLcWpjc2kzLW1POE9INGhFNTh5V0QyTzRiV1ltZWItVWVQX1ZwaWV1UlB3cWRXLUctX1FybnNQSmJnY05jTU1INEdSaEtId0ZtQnJOU2RoYjZWZVE4T1VnZWlZTmdR?oc=5",
       "domain": "Investing.com",
@@ -769,7 +814,7 @@
     {
       "title": "US Consumer Confidence Surges to Highest Since Early 2025",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOWhseFBMOEVOZUE5MUNaLUkydmFGT1hKS1VRT0RwdFpNRjdzNWkwRURjVWh3WllKSEpiVXlBam90aW5saW9yWm1aVk1kVlJTUnZGR3RzUjl3bVFaOVFQNVpvTkxleEtEMXpQWlVhNXlOenQ5b3pMUnhNbUYxYmp3UFJrWnlxRTFaai1qS1U1WHk0SW9ZTGJkUk1GZ0xxOGo0MGE1Y0toY1V2N3Rm?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261124T154236Z",
       "date_et": "2026-11-24",
       "time_et": "10:42",
@@ -777,7 +822,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -853,6 +898,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "The Conference Board",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Wall St Week Ahead 'Black Friday' brings consumer spending into focus for AI-rocked market",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVTIxbElDQVJDWHlhZ1FpYkZUYnVoNGxvNGZFU3BKTXpoR1Bfck1icUV2OHdGVW5aSEp6ak15Um5GSGgzbFF3ZEdZS2JudHJsZVZ5VnJMSDVnMVdBOTZKRUtJX1ZXQmotWjhqeHFuSV83U01LLUtWcHB5dEZHSEFza0tlSVc2ZlBKclJyWV9NS1pSaWJoRHN0c19SWlBpV2F0aFA5YVZRQ1oxeGxkTDNJZG5UeThHRTR1WUl5U2djSQ?oc=5",
+      "domain": "Reuters",
+      "seendate": "20261122T080000Z",
+      "date_et": "2026-11-22",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Reuters",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1157,21 +1217,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "US jobless claims rise marginally as layoffs remain subdued",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS1BiOTQzNUFNV093eHp3UzF4VElLSU11d21tT2FUUjZRMmR1TE0xNlVTRzRfZmxLLVdIR0o1Yk5PUUR2RmlpVXN4SngxM19VaGp4cDBHTTg3NXB6aXFWZ05UTW5yWXplLW8tYmxheFJ5QUtnQnQyeG1mRFUxb2JqUDFJX3bSAYoBQVVfeXFMTVczeVY2cEtfUi1lbDVPXzlJOExkQm85V1VQdzhZSUR5LXJXQ3JocGtLUDR5OXBFN2E2VmJNVjNIa2JvMXVYTEJVQ3JSNC1EN3VNUEpsZVNLWGxOWGE5Qm1LYjQ0SHlnQl8tYlZvM05iTk8yek9IZFZMN0FGMDFoZFNDMzNfOTRGcjlR?oc=5",
-      "domain": "CNBC TV18",
-      "seendate": "20261119T143219Z",
-      "date_et": "2026-11-19",
-      "time_et": "09:32",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "CNBC TV18",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "US Weekly Jobless Claims Rise Unexpectedly to 203,000, Exceeding Economists’ Forecasts",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ0tzOVQxMS1McFBZOXVWSUhZM01xTU5kaTVpMFBqQncwbzRsTC1wdENnVEl1eVdYdWR1T0hQWHpiX0NQcnl4cjg2ako0bGo0cEt0NVFXaURFYVIySWQyUmQtUVQ2ZmZfUWRhV1lRNkFuZlktMS1lZ2JRbUFIdFRIR1N3RVNyUnhwMVJvUmhrc3k?oc=5",
       "domain": "Yahoo Finance",
@@ -1198,6 +1243,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "Federal Reserve Bank of Boston",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US jobless claims rise marginally as layoffs remain subdued",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS1BiOTQzNUFNV093eHp3UzF4VElLSU11d21tT2FUUjZRMmR1TE0xNlVTRzRfZmxLLVdIR0o1Yk5PUUR2RmlpVXN4SngxM19VaGp4cDBHTTg3NXB6aXFWZ05UTW5yWXplLW8tYmxheFJ5QUtnQnQyeG1mRFUxb2JqUDFJX3bSAYoBQVVfeXFMTVczeVY2cEtfUi1lbDVPXzlJOExkQm85V1VQdzhZSUR5LXJXQ3JocGtLUDR5OXBFN2E2VmJNVjNIa2JvMXVYTEJVQ3JSNC1EN3VNUEpsZVNLWGxOWGE5Qm1LYjQ0SHlnQl8tYlZvM05iTk8yek9IZFZMN0FGMDFoZFNDMzNfOTRGcjlR?oc=5",
+      "domain": "CNBC TV18",
+      "seendate": "20261119T080000Z",
+      "date_et": "2026-11-19",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "CNBC TV18",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1339,7 +1399,7 @@
     {
       "title": "US Housing Starts Climb on Multifamily Construction Rebound",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZV9qcUlDaXl1M0d5QjlXVW1FWFJNWWx3NUtURGRjUmxlZmJrc1BfcThuNkpMdmhSa1hlX1JIUFFfaTZrOWZlMkJ2QnVXNkZycG5SdTVKdFpiVmFUeW5YcGpJNUtpbUpzWmx3eFhsZUNXUkd3OTJ4OVR1WmRqMjZOcHFUODhGOG9kRzRTYmlEdFZveUc4TlFMZzZqRWQ5MFZqWC1sV3puYkxaMTJqOEphN2ZxUQ?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261118T080000Z",
       "date_et": "2026-11-18",
       "time_et": "03:00",
@@ -1347,7 +1407,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Housing / Mortgage",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -3784,7 +3844,7 @@
     {
       "title": "Watch US Economy: Jobless Claims Fall Below Estimates to 189,000",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3BSMkVweTd4V3RYcUNadTg3WGJLQ3FIRkdZeUpySWxYbXFjcWI2a3pzTDJWVTNpbGpfS2FETnV6Q2ZiWDMyOXA3SWxiUlVBRmdoczhHVEVzREZWWjFLOWpWM1J3VG5UcXBvdVp6bEJsMmZmZUp1bVhrR3ZTSDMwdWJuR3VRYnd0aTMzMEdXLVJaODhzMDg1QmRuMko5WVRGSEJvX3RwOA?oc=5",
-      "domain": "Bloomberg",
+      "domain": "Bloomberg.com",
       "seendate": "20261105T080000Z",
       "date_et": "2026-11-05",
       "time_et": "03:00",
@@ -3792,7 +3852,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
