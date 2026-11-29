@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-11-29T08:43:09.727Z",
+  "generated_at": "2026-11-29T17:46:58.354Z",
   "articles": [
+    {
+      "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
+      "domain": "Bloomberg",
+      "seendate": "20261129T165414Z",
+      "date_et": "2026-11-29",
+      "time_et": "11:54",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Bloomberg",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
     {
       "title": "US Black Friday Online Sales To Top $13B, Says Adobe, As Consumers Look Past Inflation And Elevated Gas Prices",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcmJ4RkJiTlZEZXF3ZGc0TEhoNzF2ekV0SnpqUjJRMEhHTTF5M1lIXzdFSkxrSl9jT0RyYmFVQXZvWlFYVWtVazVnR3JKSXFhMjJmX3lXczR5Q1FEUmFNSUU1OGhWTnhqcDBKOWZvbmhqd3hYSW9QRm9fa3NLeEY4bWFJbWMycDFnNWV5eUFNZw?oc=5",
@@ -448,6 +463,21 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Durable goods orders rise less than expected, signaling economic caution By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSkFyOVdqVHdNak9iZllTSFZ2bjRLSUp6WXBEYlZEOGZvLW5mU0Zqei1GazAwNDcwZlpMWEI3Qno4R3JYbHpBdFE1NEhuSndKUllueHVFLTltdlBJRlVDTnZJMU9GdEhrSkZsVEVNajBoZWVDVnlBMExVR2JpVEZ2TXctZTZ0eUQ3ZVB3c0xzR3RmSFN2R2RQZmZxRURtS0wwTFVjYTFZbldUa0JPQlNteGtwQ2dneG1XOS1kSlVEMWMyREkwelhpNXR2QTc?oc=5",
+      "domain": "Investing.com Canada",
+      "seendate": "20261125T140617Z",
+      "date_et": "2026-11-25",
+      "time_et": "09:06",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Manufacturing",
+      "provider": "Google News",
+      "source": "Investing.com Canada",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
