@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:52:01.860Z",
+  "generated_at": "2026-12-02T08:58:25.482Z",
   "readings": {
     "claims": [
       {
@@ -26,8 +26,8 @@
     "jolts": [
       {
         "label": "Job openings",
-        "value": "7.5M",
-        "period": "2026-09-01",
+        "value": "7.7M",
+        "period": "2026-10-01",
         "url": "https://fred.stlouisfed.org/series/JTSJOL"
       }
     ],
