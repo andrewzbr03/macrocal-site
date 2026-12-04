@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:53:22.797Z",
+  "generated_at": "2026-12-04T16:57:58.341Z",
   "readings": {
     "claims": [
       {
@@ -12,14 +12,14 @@
     "jobs": [
       {
         "label": "Nonfarm payroll change",
-        "value": "165K",
-        "period": "2026-10-01",
+        "value": "-6K",
+        "period": "2026-11-01",
         "url": "https://fred.stlouisfed.org/series/PAYEMS"
       },
       {
         "label": "Unemployment rate",
-        "value": "4.1%",
-        "period": "2026-10-01",
+        "value": "4%",
+        "period": "2026-11-01",
         "url": "https://fred.stlouisfed.org/series/UNRATE"
       }
     ],
