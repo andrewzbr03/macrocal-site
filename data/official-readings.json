@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T11:31:10.396Z",
+  "generated_at": "2026-12-04T07:53:22.797Z",
   "readings": {
     "claims": [
       {
         "label": "Initial claims",
-        "value": "189K",
-        "period": "2026-11-21",
+        "value": "181K",
+        "period": "2026-11-28",
         "url": "https://fred.stlouisfed.org/series/ICSA"
       }
     ],
@@ -296,9 +296,15 @@
       "url": "https://fred.stlouisfed.org/series/ICSA"
     },
     "2026-11-26": {
-      "actual": "189K",
+      "actual": "191K",
       "previous": "202K",
       "period": "2026-11-21",
+      "url": "https://fred.stlouisfed.org/series/ICSA"
+    },
+    "2026-12-03": {
+      "actual": "181K",
+      "previous": "191K",
+      "period": "2026-11-28",
       "url": "https://fred.stlouisfed.org/series/ICSA"
     }
   }
