@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:54:45.042Z",
+  "generated_at": "2026-12-05T07:41:01.438Z",
   "articles": [
     {
       "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
@@ -149,6 +149,21 @@
       "provider": "Publisher RSS",
       "source": "marketwatch.com",
       "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Soft November jobs report complicates Fed math",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU1gyX1k4S1ZMS0VDOWJGZTM5bk0wS1VCcFRhbkxsUUltR25ib1YtdkFhbUVsX3k0MVF5dmNqU0VJUmZkYlVMTXJVOXZrQ0hfRV9NQkg3cEJZMEtsTkp5YlJselZxcGxuSFF2RXlnTWtKSGNNOWxJV0VUWE9udm92NGpuUm91UXpweW5obzJvMU40SDAtWlMzbjNTeUFmWnVBSXRCUw?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261204T143248Z",
+      "date_et": "2026-12-04",
+      "time_et": "09:32",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
       "timestamp_type": "published"
     },
     {
@@ -740,9 +755,9 @@
       "title": "November ISM manufacturing PMI comes in at 55.4, above estimates",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGlHeVJoeDg4VmpuYmdtY0FfbzNweWF4VGVIVVNXdkpEQ2FnQnNNTHZ4elRhcFUxaXZmQmlaS3IyeFRMNlluemNOZEJkSUM3cWJuQnFVLWtTM1BHNHhIYlU4S3lEdWdJNkJwTG8weWpWaVRiVXUtZ1VoZXo4a19tQlJMalFYQlVuZHNXTkJMVDl2UGVBRVN0N3dTN1ZWOVRBQjJpbGFCWkNfdG42RnR4TGxBWjU?oc=5",
       "domain": "CNBC",
-      "seendate": "20261201T150851Z",
+      "seendate": "20261201T150900Z",
       "date_et": "2026-12-01",
-      "time_et": "10:08",
+      "time_et": "10:09",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Manufacturing",
@@ -778,6 +793,21 @@
       "catalyst_tag": "Manufacturing",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Jensen, JOLTS, Manufacturing & Marvell Today",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYVc4cjNPVFRwaUk1R2NjNnBhUWhURHdKQmVaUGRFaGdBdHhSM2R3aENrb0FCM1dwYVlYUGg0UTl1Q1ZkOXp1dzVHbXROWUVYazlQVkpWUU9uR0xPNTNLTGwxRXVUUnBnUEtHX2lxWFRPaVJRNkFpaUM1X1ROOHdEbjlqY1Atdzl5YzhfMnZSZ2dGSzN6R2JXaGw5R2NRNzBXbTRXX2Frdw?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261201T141900Z",
+      "date_et": "2026-12-01",
+      "time_et": "09:19",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
