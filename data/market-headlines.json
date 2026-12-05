@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:41:01.438Z",
+  "generated_at": "2026-12-05T17:11:21.958Z",
   "articles": [
     {
       "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
@@ -77,21 +77,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "Sour November jobs report isn't likely to stop the Fed from hiking rates next week",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOVA5TXlUSHdMb2lGQlM4VTdqNlN2NDFuUVc4cG5PVzlPNmxjTjNlc3AzVzNIQmZjaEZRY0E5My1MZXFjZjBlNzNaQS1BOEgwU0VmUzdzMk03eXRsT3Mwc3pvYkNHVjBrQndfcTdSMFNwM1ZZNFpiWXRmUU5DamgyZVNtSWt5Qk9aejE2RjFHRG0zMGZlMks1bVlSNVdyd01SYk5yTFlZTEdtODYxMFlpbnFBZWtpdmpsa0Q3bUdYVk95VFNUWklhNVlRbEVkQ2FqY1k2MmxIZ1pHb250VlE?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261204T160150Z",
-      "date_et": "2026-12-04",
-      "time_et": "11:01",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "November jobs report was soft for sure but not a game changer, says Goldman's Jan Hatzius",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeHQtRGZRZDY0RXZOZXNaYkMyMWJmNm16MU1EYVBvWGN4QkRxcHB3MDRzcUVHUnNpZTQtUHlEUVBUaXFDcERxTjc3M293T0RSSlpGMHVZYVZTWGczZUE3Slg5VU1WVkZHa28wWnczZm9QN0l0OGVzaGJ1amRKRU8tMEhrNWF3bVVFeXRrOTM1U3JWR282WjMxVFd3aHBpaWpOSERNOUpvUmFoQ2QySTIzYXVWdHJ1QUhwbXp0ZENqNTJMQlVvVDJ4dDl3?oc=5",
       "domain": "CNBC",
@@ -149,6 +134,21 @@
       "provider": "Publisher RSS",
       "source": "marketwatch.com",
       "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "VIEW Soft November jobs report complicates Fed math",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcE4tR29PNDVLaXhuWGFrRU5QdzgwOTlQXzRNOXdObzd1TjJBZlRuXzFyZHJ5ZWNvd0doZ3kxZGZKaTdHblFpMmZYN3ctUWFMWmI2MFFRVXdkRTRvYW83bTlwMVFHdVd1cU1GTFkta1AwVGpjY25aOGRuSXlFcWlOV25laGZHdnVoNG5qU0hMN3Rzb2F5cHpacGlHRGw?oc=5",
+      "domain": "Reuters",
+      "seendate": "20261204T143318Z",
+      "date_et": "2026-12-04",
+      "time_et": "09:33",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Reuters",
+      "link_type": "google_news",
       "timestamp_type": "published"
     },
     {
@@ -212,6 +212,36 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Huge miss in latest jobs report",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hRWd1blNxUEhXclpaN0lPNjJrLWlERjlRc0dvcWFwdDBDRkpqRV82OTZ2ZFRaTmY0Mk9SX21XeWR1VXNLSlpVanhUc3VTMTZuSTBlczJaeHBPNDV3TkhlVERZWWVSM2VMa25BblZBVQ?oc=5",
+      "domain": "CBS News",
+      "seendate": "20261204T140100Z",
+      "date_et": "2026-12-04",
+      "time_et": "09:01",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "CBS News",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Sour November jobs report isn't likely to stop the Fed from hiking rates next week",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOVA5TXlUSHdMb2lGQlM4VTdqNlN2NDFuUVc4cG5PVzlPNmxjTjNlc3AzVzNIQmZjaEZRY0E5My1MZXFjZjBlNzNaQS1BOEgwU0VmUzdzMk03eXRsT3Mwc3pvYkNHVjBrQndfcTdSMFNwM1ZZNFpiWXRmUU5DamgyZVNtSWt5Qk9aejE2RjFHRG0zMGZlMks1bVlSNVdyd01SYk5yTFlZTEdtODYxMFlpbnFBZWtpdmpsa0Q3bUdYVk95VFNUWklhNVlRbEVkQ2FqY1k2MmxIZ1pHb250VlE?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261204T135742Z",
+      "date_et": "2026-12-04",
+      "time_et": "08:57",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "US jobless claims fall to multidecade low",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yODVGb3ZfN1g5YXhBU000Q1pSd3hNbGducGJDYktaOS1tV2hoVVVwc3VIR3hHU0E0Z3duWDZKcnVxLVg5NE9aMDN1WG1sRkFXMFU4NGhCaG96U2ZoRHVCRjdHb2NQQVVPWnd5eHlsLVVRNE10Tl9RZnZSQmpoUQ?oc=5",
       "domain": "Axios",
@@ -238,6 +268,21 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Dollar drops after jobs report but still up for the week",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVkxLcU9neHJPb2VjaWJmdkxVbUFxcFRIRXRkZUJiWm16ZTFYUGJ4T3l0QUx2ZWJ2UkVHQ1hQWGFUZG1KeFpUVDZscFJ3c2J1MkV1eUZRNVpIRUxqU2FqWFBPS3JlenBGY0NXUnFMRndTQTlBcW0tamJuTmFWU081T2VmRG9lOXB0T0tUZTZiS3ZTU2xyajZGRk9wcXpzX0FVbTk5NdIBqgFBVV95cUxPQjJUOGt4NFlCVGJSNlYwdVgydGtBVGxJM0k4dGJKSkZKUkdJRzNfNjRUeDUyR0dWeWFJRENZZWU5RjZ1TlF3NHpkaDVEZU5fbXdvOTBKYjdvcU4tS3I2RGhzUHdFdXA1bWRrdWJNU1FCUFp1X0o2SFNtVWFDaG12VWVDZWQxTHF2blpITFpHTWppaTVEUU42LTRra0lkNWUtaVB6c0pvcjhlUQ?oc=5",
+      "domain": "CNBC",
+      "seendate": "20261204T054147Z",
+      "date_et": "2026-12-04",
+      "time_et": "00:41",
+      "effect_reported": true,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "CNBC",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -628,6 +673,21 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "South Dakota had the lowest unemployment rate in October 2026",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakdYV3VLdl9JQzg0cFgtRUdMVEJSekY1RFdQYXFjTURFVWRvcEdCZUpXc1BjQ2ZJUGkwS2NIdW1aRDNGVzFuOW5MX1REOEc3RjI4WUVsZ3pTaWo2bm1OUk16Y3oyaDVWTGhiT1EtaW9SNVhfbkVRRVJTYzlmaVpIaGpuWVRhWWZ2ajUzajlrb0VKQlUwaFJ5NHVnQVBVTVdQ?oc=5",
+      "domain": "Bureau of Labor Statistics (.gov)",
+      "seendate": "20261202T161721Z",
+      "date_et": "2026-12-02",
+      "time_et": "11:17",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Bureau of Labor Statistics (.gov)",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1908,21 +1968,6 @@
     },
     {
       "title": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdGVtV0RfOUJwVGVoSGRhek1WM0Jhbk9Zb3FwdGpyUFI4WWE0ci1YTVYtR3JsWC1mc2M4dnFiYTdMeGhGUGRpVU83WWJ4YVlXLUpOVHNhelVFcFZ4QUZNWjFSTlRCZENDek9JQUx5Yzlta2ZBU255SWQwMUlwOElKcW9Md2lScjQ4VlHSAY8BQVVfeXFMTlJfNUY3Q0hNNXNEVjRfTHp0bGZGYlB6ZkpEQlpTNllyamc0Y2NjczJhM2NLRTJ6SzFya2ZvbkFOLUEzRzVZQUJ6ZHp6M0xhQVJUbGtpNU01Tm9XMXZMamFMbG90UkFYMzFDN0tSdExhVWtXa2lGV1JVRTZCVUw2dEk5NFNsS2p1VlJQbUpqOEk?oc=5",
-      "domain": "CNBC",
-      "seendate": "20261124T154210Z",
-      "date_et": "2026-11-24",
-      "time_et": "10:42",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Inflation",
-      "provider": "Google News",
-      "source": "CNBC",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdGVtV0RfOUJwVGVoSGRhek1WM0Jhbk9Zb3FwdGpyUFI4WWE0ci1YTVYtR3JsWC1mc2M4dnFiYTdMeGhGUGRpVU83WWJ4YVlXLUpOVHNhelVFcFZ4QUZNWjFSTlRCZENDek9JQUx5Yzlta2ZBU255SWQwMUlwOElKcW9Md2lScjQ4VlE?oc=5",
       "domain": "CNBC",
       "seendate": "20261124T154210Z",
@@ -1948,6 +1993,21 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdGVtV0RfOUJwVGVoSGRhek1WM0Jhbk9Zb3FwdGpyUFI4WWE0ci1YTVYtR3JsWC1mc2M4dnFiYTdMeGhGUGRpVU83WWJ4YVlXLUpOVHNhelVFcFZ4QUZNWjFSTlRCZENDek9JQUx5Yzlta2ZBU255SWQwMUlwOElKcW9Md2lScjQ4VlHSAY8BQVVfeXFMTlJfNUY3Q0hNNXNEVjRfTHp0bGZGYlB6ZkpEQlpTNllyamc0Y2NjczJhM2NLRTJ6SzFya2ZvbkFOLUEzRzVZQUJ6ZHp6M0xhQVJUbGtpNU01Tm9XMXZMamFMbG90UkFYMzFDN0tSdExhVWtXa2lGV1JVRTZCVUw2dEk5NFNsS2p1VlJQbUpqOEk?oc=5",
+      "domain": "CNBC",
+      "seendate": "20261124T080000Z",
+      "date_et": "2026-11-24",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "CNBC",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
