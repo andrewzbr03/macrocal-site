@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-05T17:11:21.958Z",
+  "generated_at": "2026-12-05T23:14:21.155Z",
   "articles": [
+    {
+      "title": "November jobs report shows concerning labor market slump",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ3ZKbUtxVUJrNkwtNDBRQVg5ZW41NmN2S084V0JWaFN0SlUwUS1lSE85RHA0blR4ajBPancyek1EQVBuaXNMWlBtM0dxaWw1VU9Hck5fdVdmM0gwX1M1Mmk1cERfcG5qdF9xeGhMWGx5WWxzQUNwbXlPWlpVLXFrQWJxMVg4dlMzX3JPVGRVbjQ?oc=5",
+      "domain": "CBS News",
+      "seendate": "20261205T121100Z",
+      "date_et": "2026-12-05",
+      "time_et": "07:11",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "CBS News",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
     {
       "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0x0WnJYc3UxX3FScDJLWkRESWVmS3d1V29fOWlZR3lkOEdQc0lmajliZVYyNmRsa0o2N2RCVk44TlJKM2NTUE9zWGlId0IxOEIwQ2FVT2p3MmVhMkNsTHV3d0ZyTk9tNnRYRXZ4SUdtVVFYUEw4YW9SX3pLNEJzSUJ6MTZjVl9CU0VZUU9UNUJtMFJEWkVERlg2aFgyUUxEb25XRmstVmxhX1VmY2d0WUllVQ?oc=5",
@@ -1427,21 +1442,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "Dow Craters Over 1000 Points, Nasdaq Slips 4% As AI Trade Unravels – Investors Digest PCE Inflation, Fresh Tariff Proposal",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUkxFMDFDbmp3THVrVDVkOG5OSHF3ZUp0YjR4dnhPQ0R0LUV2ZkVxMDliWjBvRG1CQTBZMENwb1NIUkJXMTVwbGF0YVhDajB6QnZfVi01dXE5ZExrSUh4UkFPZ0lBemgtSG9nMHNfaUl6eXp3VFJxTnQ1bVZVWDlzVUdNRTFDLXd3R2Z2b3otS3lfQzg2dTdTNA?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261125T150503Z",
-      "date_et": "2026-11-25",
-      "time_et": "10:05",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Trade / Sanctions",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "PCE/PCE Inflation Surges in October",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQzVPbldTT2FBOHNMdDBHUFFyam5uMlFJdmJPNHVWcVd2eWU2SHpPNGlPTjVmLUFLQmNMYVhyNk4xdFIwVm9uWHdWZ3dkRzdjQ081dzFCYUxva25COXlqdU11TGVJX0VfaEFfV1dHZkhlSWFEOXQyd1RpNjhLVl9PTXFKOUJrcXZEeWdBTG1MWWhDN0Ux?oc=5",
       "domain": "Yahoo Finance",
@@ -1663,6 +1663,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Dow Craters Over 1000 Points, Nasdaq Slips 4% As AI Trade Unravels – Investors Digest PCE Inflation, Fresh Tariff Proposal",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUkxFMDFDbmp3THVrVDVkOG5OSHF3ZUp0YjR4dnhPQ0R0LUV2ZkVxMDliWjBvRG1CQTBZMENwb1NIUkJXMTVwbGF0YVhDajB6QnZfVi01dXE5ZExrSUh4UkFPZ0lBemgtSG9nMHNfaUl6eXp3VFJxTnQ1bVZVWDlzVUdNRTFDLXd3R2Z2b3otS3lfQzg2dTdTNA?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261125T080000Z",
+      "date_et": "2026-11-25",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Trade / Sanctions",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -2803,6 +2818,21 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "U.S. October retail sales rise 0.2% month-over-month",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN3htT3VoSkJ3ZE9sYmdiZGJveVF4X1FsQjE1UFVKcHl2Y0hPbHYxZS1EaEY3SU5CNjVkNWl2bXE5d2docnYtQ21uVUdPUWVKNng4b1ZraTI1QVZMSWw1emw5WjNld09PUUJSVHRLTG0wMndxZXRJemF1R3B5UkxfeEZ0TlJKTmhfSjJFZzJ5a3d3ak5aV0kyc1ZWSmRKakhfcTlUTWpNbXRaX2xfakJ5dQ?oc=5",
+      "domain": "BNN Bloomberg",
+      "seendate": "20261117T080000Z",
+      "date_et": "2026-11-17",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "BNN Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
