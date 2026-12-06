@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:26:12.193Z",
+  "generated_at": "2026-12-06T21:51:01.302Z",
   "articles": [
     {
       "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
@@ -422,6 +422,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
+      "domain": "Reuters",
+      "seendate": "20261203T191500Z",
+      "date_et": "2026-12-03",
+      "time_et": "14:15",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Reuters",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "Jobs report and Michigan sentiment among key economic data due Friday",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObXpfOUtyeU81TExmUk01WVQ1bXo4Ti1nb3ZlLXVTQ0FDcTR4UHJSS2pmTnBuZEp0MWxabTZWTkRuUVVrSmhPeVNCLTlpTjlPUnNKNnZtNzB5c0RrY2dSdjJKSDlNRF95dXZpOW1UTnBHMEMwa0RJM3dtLUJhelZ0TmswaFhBa09fNlR6Zm5nWnFpY09wNzdtZXYwS0swdWh3Ulg0TldZS3VhdlpPZ0pKY1g1ejRUWEllM1lhZkdJVEY0STc2U0t2dmNUVQ?oc=5",
       "domain": "Investing.com",
@@ -448,6 +463,21 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "Startup Fortune",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQczJ0WTBRc1JjS282SEowTFQ0VEVvTWFaV0lycllvek5keml0SjNEaU5UUG1nOHdKS1lxOGVNRmZvV1ZLQjdSS2RQMGlaLXdYZDUwSldRTy1WWlVSQ2lpNjJUMVhTMG5iMUs0S2RCZkYxejhCY0Q1RlBnOUxDU0dKV1pIcXBRcmhGS2ZwclU3blc2TkdX?oc=5",
+      "domain": "AP News",
+      "seendate": "20261203T174600Z",
+      "date_et": "2026-12-03",
+      "time_et": "12:46",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "AP News",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -583,21 +613,6 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "MarketWatch",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "US unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQczJ0WTBRc1JjS282SEowTFQ0VEVvTWFaV0lycllvek5keml0SjNEaU5UUG1nOHdKS1lxOGVNRmZvV1ZLQjdSS2RQMGlaLXdYZDUwSldRTy1WWlVSQ2lpNjJUMVhTMG5iMUs0S2RCZkYxejhCY0Q1RlBnOUxDU0dKV1pIcXBRcmhGS2ZwclU3blc2TkdX?oc=5",
-      "domain": "AP News",
-      "seendate": "20261203T134528Z",
-      "date_et": "2026-12-03",
-      "time_et": "08:45",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "AP News",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1607,21 +1622,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "US weekly jobless claims fall more than expected",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTczeTNkUmZlWTUtNmR5MVhfdGR1WFFER0Rqd05DQ3BOemt1eHM2ZlcyaU1hQVVXbHltSXE5bkU2SVZvcW1IWGZDZXVsUXRYMEtYZTltV2RoV1Jyd19VUk96SGZFOE9fRGF1cG1UYUFoWHpHNzZhcU8wM0VDeE5sTGVjdzhlT1M5d3NzWGJBcUE?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261125T134638Z",
-      "date_et": "2026-11-25",
-      "time_et": "08:46",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "U.S. GDP Growth Surpasses Expectations with Robust Expansion",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaEV1dXF0d3lnYUI0QTFZVzZuLUIycVNEVzVMczFGRWdEN3FoS25wVkZ4WWF6Wl9hZThBa0hvNWRMZ0d4OWpfMWgtZlZXMG1UQXlJNzBJOU9tSkxONkpiaHZibVRoY3YweEd5RFRqOW0yOVk5b0RGeVFqMV9KWC1NSDZsVWVpVEZsVlZSZHNrd1l6bmFlNm5CbnlsZk9zZmczZDRhWU9udm1haGFTSkJhYjBuMjJJNkhkdS04ZVFBQQ?oc=5",
       "domain": "Investing.com",
@@ -1708,6 +1708,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US weekly jobless claims fall more than expected",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTczeTNkUmZlWTUtNmR5MVhfdGR1WFFER0Rqd05DQ3BOemt1eHM2ZlcyaU1hQVVXbHltSXE5bkU2SVZvcW1IWGZDZXVsUXRYMEtYZTltV2RoV1Jyd19VUk96SGZFOE9fRGF1cG1UYUFoWHpHNzZhcU8wM0VDeE5sTGVjdzhlT1M5d3NzWGJBcUE?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261125T080000Z",
+      "date_et": "2026-11-25",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
