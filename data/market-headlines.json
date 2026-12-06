@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-06T03:57:21.187Z",
+  "generated_at": "2026-12-06T13:26:12.193Z",
   "articles": [
+    {
+      "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+      "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+      "domain": "marketwatch.com",
+      "seendate": "20261206T130000Z",
+      "date_et": "2026-12-06",
+      "time_et": "08:00",
+      "effect_reported": true,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Publisher RSS",
+      "source": "marketwatch.com",
+      "link_type": "publisher",
+      "timestamp_type": "published"
+    },
     {
       "title": "November jobs report shows concerning labor market slump",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ3ZKbUtxVUJrNkwtNDBRQVg5ZW41NmN2S084V0JWaFN0SlUwUS1lSE85RHA0blR4ajBPancyek1EQVBuaXNMWlBtM0dxaWw1VU9Hck5fdVdmM0gwX1M1Mmk1cERfcG5qdF9xeGhMWGx5WWxzQUNwbXlPWlpVLXFrQWJxMVg4dlMzX3JPVGRVbjQ?oc=5",
@@ -13,6 +28,21 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "CBS News",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Weak jobs report won't stop Fed hikes, says EY-Parthenon's Gregory Daco",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmxsNVMtaTk5aDBaZnlKdldUSVFyMzQzeUdaRnl3WF82M1ptR0VFTHhTQ0IzUnlNNEM4azFxekxVRzNiMFhpcjFWNmtsSWNjeld2RlhZZXdxVUh3cFdXa3pyUXJVOXZKaTdKQUs3RXV6MHB0dEpRUmtxMXJ6R0RKemx3NEZTc2x4WWtTQVZoRTBmTjVqLTA3QmVtTUNXT1M4MDV0eFRodVBRZ0thM1JEUA?oc=5",
+      "domain": "CNBC",
+      "seendate": "20261204T214937Z",
+      "date_et": "2026-12-04",
+      "time_et": "16:49",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "CNBC",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -49,7 +79,7 @@
     {
       "title": "US Employers Unexpectedly Cut 6,000 Jobs, Unemployment Falls",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlg5S3ZUSTdvc05iTzlEWDdYM0dwUEhlbjZJOEdEU0FQamctZ2tXX0kxaHlCNW5JNFVfQjlQVzJwbzY2Z3VmMUhwMzFyV3p5b19RS0NUYXoxdVpmU3E3NXZEejZseW5KWVR6UDVCNENQVkQ4b1ZJOVhINHBMNnRhS1FmZl9MV2gtNFdEU1RCMHd3cUVETk4xUWl3Y1VvYWJjNmlmaVBIN2dXZFN1YUF3?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261204T184548Z",
       "date_et": "2026-12-04",
       "time_et": "13:45",
@@ -57,7 +87,22 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "The AI trade and jobs report push stocks lower: The Investment Committee weighs in",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjRyMEpZWWRPa0Q1U1lGX2V3anhfaE5mYlJzcUlpUWxfSWs0c096ZGNuOVBHVkJneTJKUFJuX3RfUm9CR0s0UVozZHlyaHk3UFNSb0c5bGpncUttVTBPLUROYmROeWhFa0Rna1NHd0hQOXhEa2tQdXp6THliY2laVWRQaFNWWTZKRG5mYnVKOHRBeXZEMXZXUjBta2NIM2loTVJkWmRDbmdNamFyX2NtQjNpc3MtUjUyWmNXaE1Md2VXQQ?oc=5",
+      "domain": "CNBC",
+      "seendate": "20261204T172200Z",
+      "date_et": "2026-12-04",
+      "time_et": "12:22",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "CNBC",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -167,6 +212,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Roger Ferguson: Weak November jobs report won't deter the Fed from tightening",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUkgzU05oUXlNMmNnODgtMmxFaC1XVk5CRXFwcTlnWW8zRmNKbGY2QVVUX0xRbThLWFA2MS00eWw0M09RWkRjd2gzNWJWRVhJOXVjTVhtSGFZdUNzbDNZeGpSRnRQV1JWN1gwOEtBYnpwZzRCenY5QURxRDFwVXFIV2t6WU1yM2lObFN5Y2ZDN1pKeDQtQnRNUUNoQV9HQ0xuUmdFYWVxOGFERmVOeVJrQ3BBYXVDRmx0eXc?oc=5",
+      "domain": "CNBC",
+      "seendate": "20261204T144039Z",
+      "date_et": "2026-12-04",
+      "time_et": "09:40",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "CNBC",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "VIEW Soft November jobs report complicates Fed math",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcE4tR29PNDVLaXhuWGFrRU5QdzgwOTlQXzRNOXdObzd1TjJBZlRuXzFyZHJ5ZWNvd0doZ3kxZGZKaTdHblFpMmZYN3ctUWFMWmI2MFFRVXdkRTRvYW83bTlwMVFHdVd1cU1GTFkta1AwVGpjY25aOGRuSXlFcWlOV25laGZHdnVoNG5qU0hMN3Rzb2F5cHpacGlHRGw?oc=5",
       "domain": "Reuters",
@@ -200,29 +260,14 @@
       "title": "November jobs report: The US lost 6,000 jobs, and previous months were revised lower",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaVI5ZTM5Tk1DTHUteU5rS016eEFfQkRBSzlCRlZTSnZoZzhMNjRiS3FZTTZsejRDakpMLUd0MENZdVdHQjl4cWhKazhaSWZhNDRnUGNRTDlRcjUwdTR3WDFENEZ1QzdCSjFXbEo4cExNX3ZwZlBZZm9Fb0ZXMWhtZTJuNkh0bjVlX0RmS0FwX3hWOHEzRzRoZnpsUk51bmJhbWdPSkdzMzE5Z0tPVUtMeU5mS0hjaDBDdEdJZEt1akk?oc=5",
       "domain": "Yahoo Finance",
-      "seendate": "20261204T142847Z",
+      "seendate": "20261204T140949Z",
       "date_et": "2026-12-04",
-      "time_et": "09:28",
+      "time_et": "09:09",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Roger Ferguson: Weak November jobs report won't deter the Fed from tightening",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUkgzU05oUXlNMmNnODgtMmxFaC1XVk5CRXFwcTlnWW8zRmNKbGY2QVVUX0xRbThLWFA2MS00eWw0M09RWkRjd2gzNWJWRVhJOXVjTVhtSGFZdUNzbDNZeGpSRnRQV1JWN1gwOEtBYnpwZzRCenY5QURxRDFwVXFIV2t6WU1yM2lObFN5Y2ZDN1pKeDQtQnRNUUNoQV9HQ0xuUmdFYWVxOGFERmVOeVJrQ3BBYXVDRmx0eXc?oc=5",
-      "domain": "CNBC",
-      "seendate": "20261204T141614Z",
-      "date_et": "2026-12-04",
-      "time_et": "09:16",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "CNBC",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -497,6 +542,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "U.S. unemployment claims tumble to 181,000 as layoffs remain scarce",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWm9NU08xTEpDWjhvMEtEOG1ZMFpIQTdGeHJzT1ZYanBVcWtMeFRjVFloQWpBNWt6OWN0cTh3TUNvS0xMdDBLTXBHVzZ4N3o3aGZlZnB6ckdJLXVEY093ZzU1eUhzeVotMThBQVlZMi1LTTNGYUFkVW42SnBHX3ZZQ0lEZl9iN2FIaTRENDFkLTJ2Q0hlenRZT1lZSFpCZC1YYU9SRHl6N3c1WnBZVU4zdXAwcHQwemVtckVCVmZpZWl2aTJvQ1E?oc=5",
+      "domain": "BNN Bloomberg",
+      "seendate": "20261203T135954Z",
+      "date_et": "2026-12-03",
+      "time_et": "08:59",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "BNN Bloomberg",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "US Jobless Claims Drop to Lowest Since 1960s in Holiday Week",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbGJfYU1PSTJtWVFONUtqZXhIQWJHc0gxOFZEcUxLNWdRNzFqTzJyekE2YVc5cGV5aEp4bWFtQUQ2TnBtR25WRUstUDJrelpFWHZYLWctRGhLeGF2dFA0MWdFQnFQRmx5LTUyaFV4eXRoMG0talhtLWhrYUdYSmUtWkI3T2dhczVtOWQ1YXNMX05DZmJsMnVEYWxseTdkejNhRDlxT3ZEOUFuOWVQeS1pWUlkemk?oc=5",
       "domain": "Bloomberg.com",
@@ -649,7 +709,7 @@
     {
       "title": "Jobs Report to Show Strength Despite Americans’ Discontent",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd09fdXF5bzJXNEg0clZpUTlLQmM5WUx4b2pZTG13dGp3bUVBa2NHWmI0RTAySmhLYjNwa1BvMVY4QVZuWUd0TUQ5SkoweUpCS0pUWmxGQkJfZmJzMEN6RnFtQnc0ejRGWk5lbVVlQzZRMlF6NVNibUxfTEEwelNRc1FiMURxTTJJS0NPZnpvQUZOWGp4aG5tU05SUkJac25KTnpCejN6R3NkbVJVekl0Qw?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261202T211508Z",
       "date_et": "2026-12-02",
       "time_et": "16:15",
@@ -657,7 +717,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1487,21 +1547,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "US PCE Inflation Rises to 3.8% in October as Core Inflation Exceeds Expectations",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTnhQY0kzdU1rdkFXZWJuNjVJY2h6ZHhxVVJoR3QyTTRqdXlvTmM2QkhKcGE4Sl94ekdvb3NsZWRuZUJmc0UxSldtRmE0R3ZIZkNOdkFFeS1sVFhUdmVTVDFmV1F0cVdHRzNpQXJ0cHBUNlhPdll0SFRQZ0hnY2daWmFFNkpiUXFCTWMwWEEzamNCLTg?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261125T142345Z",
-      "date_et": "2026-11-25",
-      "time_et": "09:23",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Inflation",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "U.S. Initial Jobless Claims Drop, Beating Forecasts",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHRuWkVMd3V1N09seW41SEF0U19RcldnMDF1MVB1b25ySGpEcHNVWVE5ODA1NGlZRmVwQS1KOHdzXzZmZno1QW9vUmM1R0ZMUVd0bXhZUm12em8zZkpLUkcwdVlETl9objczb0h4RnFtdUlueTFvT1pmRU85RHNjSmp3UW5fMUFFRm9fbFdFeHZTX2UxS1A5cWl4b05BVGhCT1hfNHFlRlZxY0FYZDV6a0JR?oc=5",
       "domain": "Investing.com",
@@ -1663,6 +1708,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US PCE Inflation Rises to 3.8% in October as Core Inflation Exceeds Expectations",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTnhQY0kzdU1rdkFXZWJuNjVJY2h6ZHhxVVJoR3QyTTRqdXlvTmM2QkhKcGE4Sl94ekdvb3NsZWRuZUJmc0UxSldtRmE0R3ZIZkNOdkFFeS1sVFhUdmVTVDFmV1F0cVdHRzNpQXJ0cHBUNlhPdll0SFRQZ0hnY2daWmFFNkpiUXFCTWMwWEEzamNCLTg?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261125T080000Z",
+      "date_et": "2026-11-25",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -2044,7 +2104,7 @@
     {
       "title": "US Consumer Confidence Surges to Highest Since Early 2025",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOWhseFBMOEVOZUE5MUNaLUkydmFGT1hKS1VRT0RwdFpNRjdzNWkwRURjVWh3WllKSEpiVXlBam90aW5saW9yWm1aVk1kVlJTUnZGR3RzUjl3bVFaOVFQNVpvTkxleEtEMXpQWlVhNXlOenQ5b3pMUnhNbUYxYmp3UFJrWnlxRTFaai1qS1U1WHk0SW9ZTGJkUk1GZ0xxOGo0MGE1Y0toY1V2N3Rm?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261124T080000Z",
       "date_et": "2026-11-24",
       "time_et": "03:00",
@@ -2052,7 +2112,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -2659,7 +2719,7 @@
     {
       "title": "US Housing Starts Climb on Multifamily Construction Rebound",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZV9qcUlDaXl1M0d5QjlXVW1FWFJNWWx3NUtURGRjUmxlZmJrc1BfcThuNkpMdmhSa1hlX1JIUFFfaTZrOWZlMkJ2QnVXNkZycG5SdTVKdFpiVmFUeW5YcGpJNUtpbUpzWmx3eFhsZUNXUkd3OTJ4OVR1WmRqMjZOcHFUODhGOG9kRzRTYmlEdFZveUc4TlFMZzZqRWQ5MFZqWC1sV3puYkxaMTJqOEphN2ZxUQ?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261118T080000Z",
       "date_et": "2026-11-18",
       "time_et": "03:00",
@@ -2667,7 +2727,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Housing / Mortgage",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -2734,7 +2794,7 @@
     {
       "title": "US Retail Sales Rise 0.2% Amid Mixed Demand for Merchandise",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc2k1UW1WejZUTnpFNU1INVhmLU43a2dmMEtrMlJJMk1Zdm8tSk4xd0hPMnJKTkJHcTlrb0dpMDJhQVgxLWNTT2tvMEdnWUZxZzFNSDh4NE11SzBuNmkzRHhMSzYyQ2M2NFNWZTY5TDhvdkVBSHZsMWpiemhMeWwxeC1VWlFOYWZCQnR2N1JnZ3h2a2N1LVFQbVgtc0hya3hKMzJKSFNNYzBTRWExOEE?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261117T080000Z",
       "date_et": "2026-11-17",
       "time_et": "03:00",
@@ -2742,7 +2802,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -3499,7 +3559,7 @@
     {
       "title": "Here Are the Key Takeaways From the US CPI Report for October",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX3ZabGtIOE5kUlRibm42YmhTUEEydkFDNTVYNW9NTzZCT0QwbTNSTzNfbW5wYVhaUGhrM19lM0hlTUtpZ3V2QWxPRkpMNkdVVFZRazQyQzZTamFOQlZhWVB4SVkwNjc5SU9fMlVtdm1NZFZYMVF5QlJiTi12Z1FpaWpPOTJXV0o1V2x3SlFsV0VzSnZKaGVWS09Bd09ocjdIVzN6SUtSR2V3ZGJFT0tlZmE5aUxqMjJnQll6MlNDVFJaVzA?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261110T080000Z",
       "date_et": "2026-11-10",
       "time_et": "03:00",
@@ -3507,7 +3567,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
