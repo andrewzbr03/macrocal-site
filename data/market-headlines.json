@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:51:01.302Z",
+  "generated_at": "2026-12-07T03:27:09.336Z",
   "articles": [
     {
       "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
@@ -14,6 +14,21 @@
       "provider": "Publisher RSS",
       "source": "marketwatch.com",
       "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Jobs report shows hiring accelerated in October - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmQ5Q1NmVjFvcUhnc1ZWa1ZYWE5fRjR1UjN0TGJmaFhLSjBiQ3hOYmhLNk1sRzJHcFNFcjZneS13NWlWdTIycmZwalRRSXpzLTktR0Q0NUhqdmU2Qkh4MnhHa1RkZjc0bks5a1d6eDJQbmtnbVh1QlVEU2hrRlFtcFZFZ2dGRG01aERMakNyNWFyRnY1d2dMeXQxVmVIM1dGZGZF0gGoAUFVX3lxTE5jZF9CMjZjVEZEdm5JZjh2dFlmUHIwWGVlZW9vdDdMQUt6S3hlUE5qaW5iRkNxTWhSM2cyYTRlbjBrWFZFZGFXbG1sbnVSZmRPaGRMMzZOaWtnUVVOeWF4blhUUGs5VVo4RWpiVGR1YjRvY1N6eVRjNDNqLVJ3ekVVcHcwNE0xcjEyb21OcjRTLTRzRnFIajZ3YmVGS3BBLTBPSklic1QxQg?oc=5",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "seendate": "20261205T215025Z",
+      "date_et": "2026-12-05",
+      "time_et": "16:50",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "link_type": "google_news",
       "timestamp_type": "published"
     },
     {
@@ -260,9 +275,9 @@
       "title": "November jobs report: The US lost 6,000 jobs, and previous months were revised lower",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaVI5ZTM5Tk1DTHUteU5rS016eEFfQkRBSzlCRlZTSnZoZzhMNjRiS3FZTTZsejRDakpMLUd0MENZdVdHQjl4cWhKazhaSWZhNDRnUGNRTDlRcjUwdTR3WDFENEZ1QzdCSjFXbEo4cExNX3ZwZlBZZm9Fb0ZXMWhtZTJuNkh0bjVlX0RmS0FwX3hWOHEzRzRoZnpsUk51bmJhbWdPSkdzMzE5Z0tPVUtMeU5mS0hjaDBDdEdJZEt1akk?oc=5",
       "domain": "Yahoo Finance",
-      "seendate": "20261204T140949Z",
+      "seendate": "20261204T142847Z",
       "date_et": "2026-12-04",
-      "time_et": "09:09",
+      "time_et": "09:28",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Labor",
@@ -778,6 +793,21 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "Bureau of Labor Statistics (.gov)",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Early Payments Data Shows Black Friday Retail Sales Up 5.8% From Last Year",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM1RZSEIzUnlTcld2dnUtM2NsaW81RzdsbWZFMjZBNDV3ZFVqSGhfbFg3Q3NiWERKUjZfcUowNGozUU9obWJ0amJKRG0zYnNMeFNBbWR5cWRJbnhhZFRJYk9BWkNCME5LMWhMOFZYREpMQUM4azM0Wmk5SU1sVXQ3OFl2R0k1WUdzalNSZFV6ZWw2ek0?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261202T152800Z",
+      "date_et": "2026-12-02",
+      "time_et": "10:28",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -4498,21 +4528,6 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "CNBC",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Jobs report shows hiring accelerated in October - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmQ5Q1NmVjFvcUhnc1ZWa1ZYWE5fRjR1UjN0TGJmaFhLSjBiQ3hOYmhLNk1sRzJHcFNFcjZneS13NWlWdTIycmZwalRRSXpzLTktR0Q0NUhqdmU2Qkh4MnhHa1RkZjc0bks5a1d6eDJQbmtnbVh1QlVEU2hrRlFtcFZFZ2dGRG01aERMakNyNWFyRnY1d2dMeXQxVmVIM1dGZGZF0gGoAUFVX3lxTE5jZF9CMjZjVEZEdm5JZjh2dFlmUHIwWGVlZW9vdDdMQUt6S3hlUE5qaW5iRkNxTWhSM2cyYTRlbjBrWFZFZGFXbG1sbnVSZmRPaGRMMzZOaWtnUVVOeWF4blhUUGs5VVo4RWpiVGR1YjRvY1N6eVRjNDNqLVJ3ekVVcHcwNE0xcjEyb21OcjRTLTRzRnFIajZ3YmVGS3BBLTBPSklic1QxQg?oc=5",
-      "domain": "ABC News - Breaking News, Latest News and Videos",
-      "seendate": "20261106T080000Z",
-      "date_et": "2026-11-06",
-      "time_et": "03:00",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "ABC News - Breaking News, Latest News and Videos",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
