@@ -1,6 +1,51 @@
 {
-  "generated_at": "2026-12-09T02:35:32.565Z",
+  "generated_at": "2026-12-09T16:35:51.436Z",
   "articles": [
+    {
+      "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+      "url": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+      "domain": "marketwatch.com",
+      "seendate": "20261209T145000Z",
+      "date_et": "2026-12-09",
+      "time_et": "09:50",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Publisher RSS",
+      "source": "marketwatch.com",
+      "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Has inflation peaked? This bond giant says yes.",
+      "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+      "domain": "marketwatch.com",
+      "seendate": "20261209T144100Z",
+      "date_et": "2026-12-09",
+      "time_et": "09:41",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Publisher RSS",
+      "source": "marketwatch.com",
+      "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Trump's letter to the Fed board demands rate cuts on the eve of a likely Warsh hike",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdG0zWUdHYXFFaDNaTDh5V1ZoMXY4bHEyckt2dUQzUlRscHdmNy1zdS04aWVqT2ItSVoxWElIOWg5bzdBRm9DTzNiWXVFT1F2c3A5MGFLTFRNTTNUWElhVERJMU10dzFMS0lJQWgybEZYNzlTT1lTQjhicjZJNzlsWVhObHo5cV94MENiMnZtcVJ1SWNqQ0s5V29QeGplRXJHNHMzcmRSdU1DODlKMHZB?oc=5",
+      "domain": "Startup Fortune",
+      "seendate": "20261209T035410Z",
+      "date_et": "2026-12-08",
+      "time_et": "22:54",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Trump / Policy",
+      "provider": "Google News",
+      "source": "Startup Fortune",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
     {
       "title": "Investors are anxious ahead of the Federal Reserve&#x2019;s interest-rate decision. These charts show why.",
       "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
@@ -152,6 +197,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Oil settles down almost 2% on mixed supply outlook",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
+      "domain": "Reuters",
+      "seendate": "20261207T220439Z",
+      "date_et": "2026-12-07",
+      "time_et": "17:04",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Oil / Supply",
+      "provider": "Google News",
+      "source": "Reuters",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
       "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
       "domain": "marketwatch.com",
@@ -170,29 +230,14 @@
       "title": "Americans' inflation and employment outlooks improve",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWFVzU3hoYXlPcWZNZHlHMFE4N2RPNG1ueGNYU09EVVN4MW9WbWhZalZMQkgxN3EyWWFGVmpvOXA5d2MtckhVNWVpQWpBZ2YzMWRuTW1haVhFejgwRy1hbjJjVXlUSzJOY3VXaUdjZmt3eURuR3FYdnAyRm0yQ2xJd0R2UDc1bGxHdjNKUg?oc=5",
       "domain": "Axios",
-      "seendate": "20261207T172515Z",
+      "seendate": "20261207T172355Z",
       "date_et": "2026-12-07",
-      "time_et": "12:25",
+      "time_et": "12:23",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "Axios",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Oil settles down almost 2% on mixed supply outlook",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
-      "domain": "Reuters",
-      "seendate": "20261207T133909Z",
-      "date_et": "2026-12-07",
-      "time_et": "08:39",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Oil / Supply",
-      "provider": "Google News",
-      "source": "Reuters",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -874,7 +919,7 @@
     {
       "title": "US Jobless Claims Drop to Lowest Since 1960s in Holiday Week",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbGJfYU1PSTJtWVFONUtqZXhIQWJHc0gxOFZEcUxLNWdRNzFqTzJyekE2YVc5cGV5aEp4bWFtQUQ2TnBtR25WRUstUDJrelpFWHZYLWctRGhLeGF2dFA0MWdFQnFQRmx5LTUyaFV4eXRoMG0talhtLWhrYUdYSmUtWkI3T2dhczVtOWQ1YXNMX05DZmJsMnVEYWxseTdkejNhRDlxT3ZEOUFuOWVQeS1pWUlkemk?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261203T135920Z",
       "date_et": "2026-12-03",
       "time_et": "08:59",
@@ -882,7 +927,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1157,21 +1202,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "US job openings rose to 7.7 million in October, most since 2024, but hiring remains subdued",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOGthc3ZrMjhxemtIMFMwQW5OSnJRZDRILV92YVhsS3Vha2N2QmdueDdTOXMtbE5rMmU5cDdXai1QV2tZU3NiNW9pRGVyeEJjdWpzMjcxVXNaS2dLc0NiMEhIQk9XRTFlcjFLYk5oX0xVNGdyc195NFpmUk5uLWJ1c1cwVWlqYzYzal9fcmRxRk91LUVwVXdOMzN0M0pGclB1?oc=5",
-      "domain": "AP News",
-      "seendate": "20261201T160800Z",
-      "date_et": "2026-12-01",
-      "time_et": "11:08",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "AP News",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "US Job Openings Rise to Highest Since 2024, Layoffs Drop",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlRwa3lSX1FEUHh4VTBwSDJNRHdXYUxYQTdfN2JqWXg2ZFNKMXVmcVU3LTNxSW5SckNfc0xMRF9HQ1JheUpUcVdpRFBaQmcwWkE0cW11S0Ywd3NUb0NhWFpYa21RR21mU3UzQXZXU2JyYklLcnlhS214VDFGS2dPdWlYekI5clBBbEp1NEFlcUpBd2hMRlUzYUZqUTNBS0tQQ3BJZUQ5OG0?oc=5",
       "domain": "Bloomberg.com",
@@ -1337,6 +1367,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "US job openings rose to 7.7 million in October, most since 2024, but hiring remains subdued",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOGthc3ZrMjhxemtIMFMwQW5OSnJRZDRILV92YVhsS3Vha2N2QmdueDdTOXMtbE5rMmU5cDdXai1QV2tZU3NiNW9pRGVyeEJjdWpzMjcxVXNaS2dLc0NiMEhIQk9XRTFlcjFLYk5oX0xVNGdyc195NFpmUk5uLWJ1c1cwVWlqYzYzal9fcmRxRk91LUVwVXdOMzN0M0pGclB1?oc=5",
+      "domain": "AP News",
+      "seendate": "20261201T080000Z",
+      "date_et": "2026-12-01",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "AP News",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "Australia flags government job openings to staff facing layoffs from retailer David Jones By Reuters",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTWxzUE1CRnVWb1hQR0V4bWsxSG9hV2JaWG9hWkw2V2IwZHVPUDhENDF6MmxHVDBHMmt5ZTRQZjBMTVlheFg1eFpjd2tyWTBFcXk2U3hWMWRfM3g1MWdjWDdkV05IV2JUZTFSQkxWdWxTWlpPTVRCQmx1TU9XdFFMbUVBUEp3eDZ1eWFraWRZWXhNZnNIM0ppMGdaZXUtSTg4ei1HLWE1ZDBZUm9EeHAyVm02akN2dlYzNkp5UThodVhvWFdvaGprV1hxZHFuY1ZKcUd6dTAyN0l6b3ZxSEI0?oc=5",
       "domain": "Investing.com",
@@ -1348,21 +1393,6 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "Investing.com",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Australia flags government job openings to staff facing layoffs from retailer David Jones",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOUtISXUzcTZyLVhmY3F6enR4OVJsTGZJcENUQVY3SUp0ZlFrbXBRcDd4V3AwaExNRmd5OFdDMVptSmZzcDYzbzRPTlRFZzg4cGRfWExNUzU3WlZyelFaUlFleWkwTXpFM19KVmRadFMxS3F2dmlJX1lqamZucnJ4NXMtbEFVU04zV2pKSmQxeGdDVEJibkNhMWt0WXp2eFVZbVBDY1FIZUtZd2Rncm4xaXZkZU9MTXdYclhzbW1zR0VtWDdMcHQ5YzRYOEZSM0E?oc=5",
-      "domain": "Reuters",
-      "seendate": "20261201T012500Z",
-      "date_et": "2026-11-30",
-      "time_et": "20:25",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "Reuters",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1442,6 +1472,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Australia flags government job openings to staff facing layoffs from retailer David Jones",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOUtISXUzcTZyLVhmY3F6enR4OVJsTGZJcENUQVY3SUp0ZlFrbXBRcDd4V3AwaExNRmd5OFdDMVptSmZzcDYzbzRPTlRFZzg4cGRfWExNUzU3WlZyelFaUlFleWkwTXpFM19KVmRadFMxS3F2dmlJX1lqamZucnJ4NXMtbEFVU04zV2pKSmQxeGdDVEJibkNhMWt0WXp2eFVZbVBDY1FIZUtZd2Rncm4xaXZkZU9MTXdYclhzbW1zR0VtWDdMcHQ5YzRYOEZSM0E?oc=5",
+      "domain": "Reuters",
+      "seendate": "20261130T080000Z",
+      "date_et": "2026-11-30",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Reuters",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "Economic Week Ahead: Jobs Report, Fed Signals and Earnings in Focus",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSnItbmVsWEs5d3J6ZFZIa1NyNkFxVy1hRm5PY1M2NURldVVsT0xWY3pjcXlmb3gyMGZ2Q1ZyZnRBTlgxV1JsY19OR085NnNDQ21oQlEwS25BcHdibkh0TUxVbDZQMkhaUDJQdDRFY3FGcmtST0NqbnY2OHN3UFZ6emp6YjFob2NraTczMEh4ems3cnJGblc5UTN3T29ySGxraHRhSG1JSGN0cGRGVElv?oc=5",
       "domain": "Investing.com",
@@ -1505,9 +1550,9 @@
       "title": "Mastercard SpendingPulse: Tech Takes Center Stage This Black Friday as U.S. Retail Sales Rise 5.8% YOY",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWZXLW1xRzJDVFVGS05qaVo1ZUNXZkdycjZscWtOLVktRWZ3c3JxLVc1NjUxbzBQM3VRY1JnRENVQ2dQdTdyeVRVM2lwMnZPYlV6R0J2aXQxOHU0Yi1CcFVLRTVqRkV4TGEta0NyNVllUDU2WkkwN05yWmk0dVNoU2JkWGQzOXktekxuR1FsVkVySUpNbEFoejFmR0trdFo0VVFpbS14eHdmd0VJY1BF?oc=5",
       "domain": "Yahoo Finance",
-      "seendate": "20261128T180000Z",
+      "seendate": "20261128T080000Z",
       "date_et": "2026-11-28",
-      "time_et": "13:00",
+      "time_et": "03:00",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
@@ -2492,6 +2537,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Consumer sentiment surged in November: Conference Board",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTkNzTjBTZGlOZE5OVE5YSHJZZlVJWV9ZRi1nY1JzbFhSTVBOQWxORm5zSWN2NUs2aEI0TVhjVnBEcDBMTzI4MjNZUERIREVUZjV5THV1QU9LT2VKSWx2RFJySFlKcE9wRDJvX09URFZJVDNPbU1NNUIwSlB4Ukt6TE5QQ2o4U0N2V2R2MUNTaFhOUFJCTTZyRnl5UjZ1Z2ROeVE0WjlB?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261124T080000Z",
+      "date_et": "2026-11-24",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "Oracle and CoreWeave stocks stage big gains as investors bet the AI cash will keep flowing",
       "url": "https://www.marketwatch.com/story/oracle-and-coreweave-stocks-stage-big-gains-as-investors-bet-the-ai-cash-will-keep-flowing-eeb1aa85?mod=mw_rss_topstories",
       "domain": "marketwatch.com",
@@ -3124,7 +3184,7 @@
     {
       "title": "US Retail Sales Rise 0.2% Amid Mixed Demand for Merchandise",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc2k1UW1WejZUTnpFNU1INVhmLU43a2dmMEtrMlJJMk1Zdm8tSk4xd0hPMnJKTkJHcTlrb0dpMDJhQVgxLWNTT2tvMEdnWUZxZzFNSDh4NE11SzBuNmkzRHhMSzYyQ2M2NFNWZTY5TDhvdkVBSHZsMWpiemhMeWwxeC1VWlFOYWZCQnR2N1JnZ3h2a2N1LVFQbVgtc0hya3hKMzJKSFNNYzBTRWExOEE?oc=5",
-      "domain": "Bloomberg",
+      "domain": "Bloomberg.com",
       "seendate": "20261117T080000Z",
       "date_et": "2026-11-17",
       "time_et": "03:00",
@@ -3132,7 +3192,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
       "provider": "Google News",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -3874,7 +3934,7 @@
     {
       "title": "US Core CPI Rises by More Than Forecast, Supporting Fed Hike",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelNoMFNyY01hVzlXME5aeHpRMGpzd1NVc2pxVHlMNFFWYVdUSjdDMkZxdF9fS01fS0xxc3Z3bDN3R28tMlB5TlV2djZib0JZak84MExhcEV4emhRWGpoTURjcTAzOThSU3dqRWFMVEE3VDRjb1FTS1c1b09uU2lFMWlZdkZVWENsWjE4WVUyQTZxZ1pXTDhnTE90czBGb1E2T2o3RHk0ODkxUDZ5ZzVfdDl3?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261110T080000Z",
       "date_et": "2026-11-10",
       "time_et": "03:00",
@@ -3882,7 +3942,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
