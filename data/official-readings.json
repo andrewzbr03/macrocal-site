@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T06:51:07.434Z",
+  "generated_at": "2026-12-11T00:06:45.815Z",
   "readings": {
     "claims": [
       {
         "label": "Initial claims",
-        "value": "181K",
-        "period": "2026-11-28",
+        "value": "193K",
+        "period": "2026-12-05",
         "url": "https://fred.stlouisfed.org/series/ICSA"
       }
     ],
@@ -34,14 +34,14 @@
     "cpi": [
       {
         "label": "Headline CPI MoM",
-        "value": "0.4%",
-        "period": "2026-10-01",
+        "value": "-0.1%",
+        "period": "2026-11-01",
         "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
       },
       {
         "label": "Core CPI MoM",
-        "value": "0.3%",
-        "period": "2026-10-01",
+        "value": "0.2%",
+        "period": "2026-11-01",
         "url": "https://fred.stlouisfed.org/series/CPILFESL"
       }
     ],
@@ -305,6 +305,12 @@
       "actual": "181K",
       "previous": "191K",
       "period": "2026-11-28",
+      "url": "https://fred.stlouisfed.org/series/ICSA"
+    },
+    "2026-12-10": {
+      "actual": "193K",
+      "previous": "181K",
+      "period": "2026-12-05",
       "url": "https://fred.stlouisfed.org/series/ICSA"
     }
   }
