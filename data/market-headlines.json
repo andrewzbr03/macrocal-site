@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:04:27.803Z",
+  "generated_at": "2026-12-13T13:24:04.955Z",
   "articles": [
     {
       "title": "The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
@@ -62,6 +62,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "How a government shutdown would impact your money: Social Security, student loans, investments, and more",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWU5Lc2w0QWxQbkFuUHRubGFKNWNjcDc4S1A4aWdlc1cySGV0SFhMNlhLTU1lSEEyNnRTX3VvcF9pemxwZXFvTnFLeFdmQTNCVDhBbm9iS2dNYjA4aDl5dDlZUTl0QjVXR2FnVmt2UHdaTWtiaHMxTEJINDlZOGRUZi1YVTNzYzFpVUthSXpXS0IyZ0VxQ2M4SmRFWFI3dkpyRnNacmZsT0RUV0ZkcjRUYi1XcU9vYnBUeVZtZHdEUmVVTHZ0MEFKYjBLbW91Z1VwWGZRVTZubno2enZVTXo3dWlkWDRFLXdRbUdMU05VMjF2UTh0WXBiYnJpNWFvLXFZTm9XSg?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261211T182857Z",
+      "date_et": "2026-12-11",
+      "time_et": "13:28",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Fiscal risk",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "Gadi Eisenkot&#x2019;s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
       "url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
       "domain": "marketwatch.com",
@@ -95,14 +110,29 @@
       "title": "Jobs report shows hiring accelerated in October - ABC News",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmQ5Q1NmVjFvcUhnc1ZWa1ZYWE5fRjR1UjN0TGJmaFhLSjBiQ3hOYmhLNk1sRzJHcFNFcjZneS13NWlWdTIycmZwalRRSXpzLTktR0Q0NUhqdmU2Qkh4MnhHa1RkZjc0bks5a1d6eDJQbmtnbVh1QlVEU2hrRlFtcFZFZ2dGRG01aERMakNyNWFyRnY1d2dMeXQxVmVIM1dGZGZF0gGoAUFVX3lxTE5jZF9CMjZjVEZEdm5JZjh2dFlmUHIwWGVlZW9vdDdMQUt6S3hlUE5qaW5iRkNxTWhSM2cyYTRlbjBrWFZFZGFXbG1sbnVSZmRPaGRMMzZOaWtnUVVOeWF4blhUUGs5VVo4RWpiVGR1YjRvY1N6eVRjNDNqLVJ3ekVVcHcwNE0xcjEyb21OcjRTLTRzRnFIajZ3YmVGS3BBLTBPSklic1QxQg?oc=5",
       "domain": "ABC News - Breaking News, Latest News and Videos",
-      "seendate": "20261211T004553Z",
-      "date_et": "2026-12-10",
-      "time_et": "19:45",
+      "seendate": "20261211T072404Z",
+      "date_et": "2026-12-11",
+      "time_et": "02:24",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "ABC News - Breaking News, Latest News and Videos",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US inflation remains high, but lower gasoline prices offer some relief",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
+      "domain": "Reuters",
+      "seendate": "20261211T013311Z",
+      "date_et": "2026-12-10",
+      "time_et": "20:33",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Reuters",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -139,7 +169,7 @@
     {
       "title": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
-      "domain": "Bloomberg",
+      "domain": "Bloomberg.com",
       "seendate": "20261210T222223Z",
       "date_et": "2026-12-10",
       "time_et": "17:22",
@@ -147,7 +177,7 @@
       "major_catalyst": false,
       "catalyst_tag": "Market move",
       "provider": "Google News",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -163,21 +193,6 @@
       "catalyst_tag": "Fed / Rates",
       "provider": "Google News",
       "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "US inflation remains high, but lower gasoline prices offer some relief",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
-      "domain": "Reuters",
-      "seendate": "20261210T203045Z",
-      "date_et": "2026-12-10",
-      "time_et": "15:30",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Inflation",
-      "provider": "Google News",
-      "source": "Reuters",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -208,21 +223,6 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "CNBC",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "How a government shutdown would impact your money: Social Security, student loans, investments, and more",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWU5Lc2w0QWxQbkFuUHRubGFKNWNjcDc4S1A4aWdlc1cySGV0SFhMNlhLTU1lSEEyNnRTX3VvcF9pemxwZXFvTnFLeFdmQTNCVDhBbm9iS2dNYjA4aDl5dDlZUTl0QjVXR2FnVmt2UHdaTWtiaHMxTEJINDlZOGRUZi1YVTNzYzFpVUthSXpXS0IyZ0VxQ2M4SmRFWFI3dkpyRnNacmZsT0RUV0ZkcjRUYi1XcU9vYnBUeVZtZHdEUmVVTHZ0MEFKYjBLbW91Z1VwWGZRVTZubno2enZVTXo3dWlkWDRFLXdRbUdMU05VMjF2UTh0WXBiYnJpNWFvLXFZTm9XSg?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261210T165432Z",
-      "date_et": "2026-12-10",
-      "time_et": "11:54",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Fiscal risk",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -319,7 +319,7 @@
     {
       "title": "Here Are the Key Takeaways From US CPI Report for November",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVlZIT1RFWW5VVHExR19lcHJlOTZYOUxKaHB2VkdUXzF4dUR0bG5rM0ljblRQOVpKOTcxRG9vMnB3dGhHdzc5NFBUY20tXy16NUxaOFBJN3g4NXRlY1J2LVBnblBudlhOSDVuVmcyczg1eHZHQ1JSZ2lLVHJENGlvUUY2Z2tWN1NlWGxQYmhySVlTOFltcUdrLUVxZDFvLVE3VnZwdGpHUnk5WjBlVC1pTlNNWHJhX0k5Q21FTTdidzE?oc=5",
-      "domain": "Bloomberg",
+      "domain": "Bloomberg.com",
       "seendate": "20261210T143557Z",
       "date_et": "2026-12-10",
       "time_et": "09:35",
@@ -327,7 +327,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -403,6 +403,21 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "CNBC",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Consumer Price Index, New York-Newark-Jersey City — November 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdDRtRUUwYXI4YWYyclVPQncxVllMOGM5bnV5QUhkRF9heTcwa2JUV3VtOVgtSzBXTGNiOHh2LUQ1Z1l5eUN6WmJ1QTQzOUc3emNmNk1lbWFFOE1QX1F3d05hUFVjQ0ItVjBTVTFUSzV4Q2ltaWJxZEhMNjhjT3FUMmNCQzB4SEl6?oc=5",
+      "domain": "Bureau of Labor Statistics (.gov)",
+      "seendate": "20261210T080000Z",
+      "date_et": "2026-12-10",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Bureau of Labor Statistics (.gov)",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -544,7 +559,7 @@
     {
       "title": "China’s Producer Inflation Cools for First Time in Four Months",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
-      "domain": "Bloomberg",
+      "domain": "Bloomberg.com",
       "seendate": "20261209T082839Z",
       "date_et": "2026-12-09",
       "time_et": "03:28",
@@ -552,7 +567,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -724,7 +739,7 @@
     {
       "title": "Watch AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley’s Caron",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUy1LMEZsWUlYUGJGWGt5amhTZDB4Y3E2NXo2NEVyOWxLYVBLbXE3SXlOWnd0NHRxV0ZhREFQZko1VkRBLUNodlM3d2taY1Y4N256cjZJel9NN2tsaWg5b3dQODBnaDk0aFNuajVsSnVnZFhyU09RVkdsY1Z3cTl1MjFpbS1HYjNMYktUbDVXaTF0SGZTSmY0TGlwRmxIazlJTmtFZUM4XzIxQjJ4S0dv?oc=5",
-      "domain": "Bloomberg",
+      "domain": "Bloomberg.com",
       "seendate": "20261207T223002Z",
       "date_et": "2026-12-07",
       "time_et": "17:30",
@@ -732,7 +747,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Growth / Demand",
       "provider": "Google News",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1217,9 +1232,9 @@
       "timestamp_type": "published"
     },
     {
-      "title": "Jobs Report Puts Hold on Fed Rate Hikes, BlackRock's Rieder Says",
+      "title": "Watch Jobs Report Puts Hold on Fed Rate Hikes: BlackRock's Rick Rieder",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWkprUnRpd0ItUDFTdFpVaWo0TkdxYzRFNTA4d3Vpb2EwX0pLbWx3T0s2SlJFcDNmbksyeHZQRHA3LVhxMGhhXzR0bEZ1WTZoekFjdGFRX3V0dDloRGRJazZYYWVBY2RVTExQaW1YWHFkNFhIQzFnMTVyNnE3ZlhvZnhxWUlPNHk2VzNwc3ZuTWFxeElQdkQtSWg1TUxISGhiRTZNc0JTUDZDbWRt?oc=5",
-      "domain": "Bloomberg",
+      "domain": "Bloomberg.com",
       "seendate": "20261204T080000Z",
       "date_et": "2026-12-04",
       "time_et": "03:00",
@@ -1227,14 +1242,14 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
     {
       "title": "Watch Jeffrey Cleveland: Jobs Report Like This 'Takes Pressure Out of the Fed'",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZXhUSzNWVTA5UzE0U0M5S2JxQ0JOZ3RGVEtXOEpqOVRYWGtQVXh0cVp5ZFBQaVU2bjZpN25lcHpNVEZjaklISlo1X2pCby13UUdsRnZVVFowQk1oUFppRXBlOFJxU3o2SF9TT2VIZHRFT2E2cXVGdExhanlNVW9TM1h3UXRRUXB5ZHR5dUs1Vk9KMFhHWV9fV1NtR2ptV2wwbDVObU1nSy1Rdw?oc=5",
-      "domain": "Bloomberg",
+      "domain": "Bloomberg.com",
       "seendate": "20261204T080000Z",
       "date_et": "2026-12-04",
       "time_et": "03:00",
@@ -1242,7 +1257,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1318,21 +1333,6 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "Barron's",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Jobless claims plunge to lowest level since 1969",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDFzUHpHNXVFRFpvX2lod3dLaUw1czNLUlRqeEtCNGdKSjM0NzhsR0xwcnE0SEQ1dzVJY3pkQXNGVUdUbTJUN0Z2RUtzR2hJeExnb1gtbkwxdHppWFhjRnAyVWVqQjRMTlVlYUdWYVNRcEZ5bVcxZkJnXzk3QjltVVhsUXFDTUpSMkc0Ui1fOWYxQkFfS0Y4VlNWLUhBN0tz?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261203T193521Z",
-      "date_et": "2026-12-03",
-      "time_et": "14:35",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1547,6 +1547,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Jobless claims plunge to lowest level since 1969",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDFzUHpHNXVFRFpvX2lod3dLaUw1czNLUlRqeEtCNGdKSjM0NzhsR0xwcnE0SEQ1dzVJY3pkQXNGVUdUbTJUN0Z2RUtzR2hJeExnb1gtbkwxdHppWFhjRnAyVWVqQjRMTlVlYUdWYVNRcEZ5bVcxZkJnXzk3QjltVVhsUXFDTUpSMkc0Ui1fOWYxQkFfS0Y4VlNWLUhBN0tz?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261203T080000Z",
+      "date_et": "2026-12-03",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "US unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQczJ0WTBRc1JjS282SEowTFQ0VEVvTWFaV0lycllvek5keml0SjNEaU5UUG1nOHdKS1lxOGVNRmZvV1ZLQjdSS2RQMGlaLXdYZDUwSldRTy1WWlVSQ2lpNjJUMVhTMG5iMUs0S2RCZkYxejhCY0Q1RlBnOUxDU0dKV1pIcXBRcmhGS2ZwclU3blc2TkdX?oc=5",
       "domain": "AP News",
@@ -1579,7 +1594,7 @@
     {
       "title": "US Jobless Claims Drop to Lowest Since 1960s in Holiday Week",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbGJfYU1PSTJtWVFONUtqZXhIQWJHc0gxOFZEcUxLNWdRNzFqTzJyekE2YVc5cGV5aEp4bWFtQUQ2TnBtR25WRUstUDJrelpFWHZYLWctRGhLeGF2dFA0MWdFQnFQRmx5LTUyaFV4eXRoMG0talhtLWhrYUdYSmUtWkI3T2dhczVtOWQ1YXNMX05DZmJsMnVEYWxseTdkejNhRDlxT3ZEOUFuOWVQeS1pWUlkemk?oc=5",
-      "domain": "Bloomberg",
+      "domain": "Bloomberg.com",
       "seendate": "20261203T080000Z",
       "date_et": "2026-12-03",
       "time_et": "03:00",
@@ -1587,7 +1602,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1832,21 +1847,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "Watch What ISM Manufacturing, Job Openings Data Mean for Fed",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTl9Wb1B2OXJoQWlWRDEtOWZ6Qk1MbWdLcmRnZ3kxeXdHYnhhUFlNT002YWM1eUNwRU9BdlVPV0R1VGRISVd1LXZZRW5ZTzN0cVlPMjVyYWJ4djI2UGZ6S3NjSkZnQ3Z4cDZpSllCbmlweklqaExlcGZNRng3eDJyMGdqYVJUTnExSmJPM0ljbll0QnEtS0dUWW9ydFhpbTdvdndMdE1jNjYxUmNJ?oc=5",
-      "domain": "Bloomberg",
-      "seendate": "20261201T151941Z",
-      "date_et": "2026-12-01",
-      "time_et": "10:19",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Manufacturing",
-      "provider": "Google News",
-      "source": "Bloomberg",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "ISM Manufacturing PMI Slightly Declines, Nears Forecast By Investing.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQal9SZGZzZ2tYa1cxSTFIZDVjN1ZKanNieW1fYVhiQ0txbHZpR0RKMjUyMXQ3bUxIMkVtYXU3MllzaDBOWjdMLVY5OU9CMWNVQTI3Y0thY2U4MkdQM1Ftc0QxQ1BPWlBFd2xkcGpST19hN0VwWnNNeUVadFJSeUVfeVdqdnNZYW9CdkZ4M1A3ZG04UllnM0tkT2wwQWE2YlFFSkx3c041RnA2VXc4cjR2akg2M2s0Zw?oc=5",
       "domain": "Investing.com India",
@@ -1952,6 +1952,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Watch What ISM Manufacturing, Job Openings Data Mean for Fed",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTl9Wb1B2OXJoQWlWRDEtOWZ6Qk1MbWdLcmRnZ3kxeXdHYnhhUFlNT002YWM1eUNwRU9BdlVPV0R1VGRISVd1LXZZRW5ZTzN0cVlPMjVyYWJ4djI2UGZ6S3NjSkZnQ3Z4cDZpSllCbmlweklqaExlcGZNRng3eDJyMGdqYVJUTnExSmJPM0ljbll0QnEtS0dUWW9ydFhpbTdvdndMdE1jNjYxUmNJ?oc=5",
+      "domain": "Bloomberg",
+      "seendate": "20261201T080000Z",
+      "date_et": "2026-12-01",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Manufacturing",
+      "provider": "Google News",
+      "source": "Bloomberg",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "Dollar rises for fourth day on data, oil prices jump",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUNCeUZnVGFuazVuRWhuVy02aC1rWXV4Q1FidmdQS1pWdTNTU3RqQ21xcEZVdFZST3pVWXctWFI5aTB0YkREbDl2aGtXdXpBb3FkQmxXRHNXSWhIRk9wOUJvTTBSa3NOUURjemlITmFhWnRhbktBa2tkWUVQR2NPcms5RmhxVEVDazdoTHBaUVpjTjhtRm9xSnBVZ2VGXy04MDR5TA?oc=5",
       "domain": "Reuters",
@@ -2014,7 +2029,7 @@
     {
       "title": "US Job Openings Rise to Highest Since 2024, Layoffs Drop",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlRwa3lSX1FEUHh4VTBwSDJNRHdXYUxYQTdfN2JqWXg2ZFNKMXVmcVU3LTNxSW5SckNfc0xMRF9HQ1JheUpUcVdpRFBaQmcwWkE0cW11S0Ywd3NUb0NhWFpYa21RR21mU3UzQXZXU2JyYklLcnlhS214VDFGS2dPdWlYekI5clBBbEp1NEFlcUpBd2hMRlUzYUZqUTNBS0tQQ3BJZUQ5OG0?oc=5",
-      "domain": "Bloomberg",
+      "domain": "Bloomberg.com",
       "seendate": "20261201T080000Z",
       "date_et": "2026-12-01",
       "time_et": "03:00",
@@ -2022,7 +2037,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -2312,21 +2327,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "Goldman Sachs sees US GDP at 2.4% in 2027 with lower inflation",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFp2WmtWSmQwLVVjeEJYNEdmdDNMaGxBSHBhQXVFcVc2dXA5VHFOME1SUkxod29XLXdoZWlKcE85cE1yT3E4b2sxZmhRWlBDVE9lQmt5Yzk2dTd1WDZhVzIzdUtpN1FoTlQ5ODNiQ0w2blhfdGVhYXZuUDVkOGMyT3BVd0xqQm41azRJWUZQV1p6R0d4VmY0N3pIYkM0QnJLSGlOMENSaG90VUt3ZHQ2aHBia3p3eENpS1c0VGRWdw?oc=5",
-      "domain": "Investing.com",
-      "seendate": "20261127T112752Z",
-      "date_et": "2026-11-27",
-      "time_et": "06:27",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Inflation",
-      "provider": "Google News",
-      "source": "Investing.com",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "Norway's retail sales rebound 0.5%",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ2pQTkhUMzZBVzNMLU41ZG1BTVM0WWQyNlJ1RkVENVg1eDhoZDZDTHM5ZU1YeUZ1R2xQV0N2LVJPck9VQmx0blkxMmpacnUwa3ppejZ2V3JJQWpOTGhuc3lfT1pqaXFLYTNsUlJJT1VmejdBRm9WaUF4N3hkX2s0THAtUTEycWFXV2ZpRHpzd1B2dw?oc=5",
       "domain": "Yahoo Finance",
@@ -2338,6 +2338,21 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Goldman Sachs sees US GDP at 2.4% in 2027 with lower inflation",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFp2WmtWSmQwLVVjeEJYNEdmdDNMaGxBSHBhQXVFcVc2dXA5VHFOME1SUkxod29XLXdoZWlKcE85cE1yT3E4b2sxZmhRWlBDVE9lQmt5Yzk2dTd1WDZhVzIzdUtpN1FoTlQ5ODNiQ0w2blhfdGVhYXZuUDVkOGMyT3BVd0xqQm41azRJWUZQV1p6R0d4VmY0N3pIYkM0QnJLSGlOMENSaG90VUt3ZHQ2aHBia3p3eENpS1c0VGRWdw?oc=5",
+      "domain": "Investing.com",
+      "seendate": "20261127T080000Z",
+      "date_et": "2026-11-27",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Investing.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -3377,6 +3392,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Consumer sentiment rises as Michigan index surpasses expectations By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdUNURTlaY01BY1AycVBqS08xbG9RZ09USmZPSDg3SjFaLW1rVzZydVVWb0xWY0pwSFNsTmxRSWdHLXM5a3Q4ODhUak5KSkt1ZzQyY2RPTzZEYXM1bmlLXzZIbVBpX2xNT2l5cmxfcTQ5cGVKd3JqT0pxMlJscEo0a19wOVNQMDM5QWdSdVpUSWlwMHNDSmpaZmNaWjNNNlVoNkM2anlxN0VKbmxaVWx4WEtzRXN0N1UyeHVaeUg4MVJ4cjhv?oc=5",
+      "domain": "Investing.com Australia",
+      "seendate": "20261121T080000Z",
+      "date_et": "2026-11-21",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Investing.com Australia",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "The tech wreck is one stock trade Trump can&#x2019;t &#x2018;TACO&#x2019; away",
       "url": "https://www.marketwatch.com/story/the-tech-wreck-is-one-stock-trade-trump-cant-taco-away-516b3883?mod=mw_rss_topstories",
       "domain": "marketwatch.com",
@@ -3404,21 +3434,6 @@
       "provider": "Publisher RSS",
       "source": "marketwatch.com",
       "link_type": "publisher",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Consumer sentiment rises as Michigan index surpasses expectations By Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdUNURTlaY01BY1AycVBqS08xbG9RZ09USmZPSDg3SjFaLW1rVzZydVVWb0xWY0pwSFNsTmxRSWdHLXM5a3Q4ODhUak5KSkt1ZzQyY2RPTzZEYXM1bmlLXzZIbVBpX2xNT2l5cmxfcTQ5cGVKd3JqT0pxMlJscEo0a19wOVNQMDM5QWdSdVpUSWlwMHNDSmpaZmNaWjNNNlVoNkM2anlxN0VKbmxaVWx4WEtzRXN0N1UyeHVaeUg4MVJ4cjhv?oc=5",
-      "domain": "Investing.com Australia",
-      "seendate": "20261120T151219Z",
-      "date_et": "2026-11-20",
-      "time_et": "10:12",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Consumer",
-      "provider": "Google News",
-      "source": "Investing.com Australia",
-      "link_type": "google_news",
       "timestamp_type": "published"
     },
     {
@@ -4783,21 +4798,6 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "CNBC",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Consumer Price Index, New York-Newark-Jersey City — October 2026",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdDRtRUUwYXI4YWYyclVPQncxVllMOGM5bnV5QUhkRF9heTcwa2JUV3VtOVgtSzBXTGNiOHh2LUQ1Z1l5eUN6WmJ1QTQzOUc3emNmNk1lbWFFOE1QX1F3d05hUFVjQ0ItVjBTVTFUSzV4Q2ltaWJxZEhMNjhjT3FUMmNCQzB4SEl6?oc=5",
-      "domain": "Bureau of Labor Statistics (.gov)",
-      "seendate": "20261110T080000Z",
-      "date_et": "2026-11-10",
-      "time_et": "03:00",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Inflation",
-      "provider": "Google News",
-      "source": "Bureau of Labor Statistics (.gov)",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
