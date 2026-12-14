@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-14T05:02:18.974Z",
+  "generated_at": "2026-12-14T22:32:47.814Z",
   "articles": [
+    {
+      "title": "TSX futures muted as metals losses offset oil gains; Fed concerns linger",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUVqSmRmU0g0UV9jeERicEwyVHQwdWIxUlpzRTZHNGpfVkpDOGlKVk9TRFJwU0VGamNoQmV1ZEM0ZXItYVo4UXplMzNWWEJERUFqTUxuNE4wY1lhT3lHTmNscm85NHFuRFlGNmp4WUtldjFZQTlLcWp2Yk1vaDhkcFk1THFuSWg2aU5qSWNROS0yamNucGVQWjJKeU9FYU9zb2hhR0dGWmZlRXRlQVlMNWt4NTRhZHc2TFZZ?oc=5",
+      "domain": "Reuters",
+      "seendate": "20261214T105218Z",
+      "date_et": "2026-12-14",
+      "time_et": "05:52",
+      "effect_reported": true,
+      "major_catalyst": false,
+      "catalyst_tag": "Market move",
+      "provider": "Google News",
+      "source": "Reuters",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Treasury yields slide as equities fall again to start the week",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93QnpjY1pWUkRoRXN5cEozcjVWUmVmMm9QRHl6R0R0ckNydld0aDVLa01iVnYxbFM1SFRmeVNsbmZfXzBmeUFfOFRtbE9DNEQ0ZGFNTXFvU0NMZVhHQVNSRlVuMXNsM2RLbXdvajdhNNIBdEFVX3lxTE51WlNaNjJSZ3NzdzNGZ2hDQnVsaHBRMFJNNzdVN0w2X2xrQ2ZRUWFmQlg1SUdPOGxyVW5ndTYwVjV6ZzJkblRrSHFDZVU1Vk1nM1pwdzJpZVRRb2w1VWpzTURlc2tFSEJaY19USm5DaU9VTG80?oc=5",
+      "domain": "CNBC",
+      "seendate": "20261214T092704Z",
+      "date_et": "2026-12-14",
+      "time_et": "04:27",
+      "effect_reported": true,
+      "major_catalyst": true,
+      "catalyst_tag": "Fed / Rates",
+      "provider": "Google News",
+      "source": "CNBC",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
     {
       "title": "What made the Fed change its tune on inflation &#x2014; and start talking tough about raising rates",
       "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
@@ -29,6 +59,21 @@
       "provider": "Publisher RSS",
       "source": "marketwatch.com",
       "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
+      "domain": "Bloomberg.com",
+      "seendate": "20261213T080000Z",
+      "date_et": "2026-12-13",
+      "time_et": "03:00",
+      "effect_reported": true,
+      "major_catalyst": false,
+      "catalyst_tag": "Market move",
+      "provider": "Google News",
+      "source": "Bloomberg.com",
+      "link_type": "google_news",
       "timestamp_type": "published"
     },
     {
@@ -619,7 +664,7 @@
     {
       "title": "China’s Producer Inflation Cools for First Time in Four Months",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261209T082839Z",
       "date_et": "2026-12-09",
       "time_et": "03:28",
@@ -627,7 +672,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -784,7 +829,7 @@
     {
       "title": "Watch Big Take: How Bad Was the Jobs Report, Really?",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc1A2V3RnUFcyeVNnR0YzclkwLXBHcTMzUFZEYWRscWUtcUpqYk9NS2NjOFNMbGdxTG15ekxrMDhvVFJweWNQaThyZnNkbkZBMDB4NWdwai1CU2ZPVDNFNkFjTUFCdGFNdFFkaDBRbDJjUmhpYTNfaTRMZkxUSUZxYmxXalF6OHRIbUZMMXFIUUxxdVZRUHJwZFQtRmZzb2c?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261207T225016Z",
       "date_et": "2026-12-07",
       "time_et": "17:50",
@@ -792,7 +837,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -902,17 +947,47 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Video What the latest jobs report says about the economy - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fc3dKRGY4LUtENzAzbm05MlRyMkNhTmphZVNKNVoxVVBIZFE2bXZ5T3Y1a1RRY2V5azNORDdFYlY0Z0lmdmVaQVZlVHo?oc=5",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "seendate": "20261205T174437Z",
+      "date_et": "2026-12-05",
+      "time_et": "12:44",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "November jobs report shows concerning labor market slump",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ3ZKbUtxVUJrNkwtNDBRQVg5ZW41NmN2S084V0JWaFN0SlUwUS1lSE85RHA0blR4ajBPancyek1EQVBuaXNMWlBtM0dxaWw1VU9Hck5fdVdmM0gwX1M1Mmk1cERfcG5qdF9xeGhMWGx5WWxzQUNwbXlPWlpVLXFrQWJxMVg4dlMzX3JPVGRVbjQ?oc=5",
       "domain": "CBS News",
-      "seendate": "20261205T121100Z",
+      "seendate": "20261205T080000Z",
       "date_et": "2026-12-05",
-      "time_et": "07:11",
+      "time_et": "03:00",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "CBS News",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Watch Nvidia Plunges as Weak Jobs Report Sparks Market Selloff",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wZU1OVkxfRXBIWklOQmVRUi0yeXFhakh6aEVYcDI2TlVsdUh3UmZwZXNRdkFjdWwxS3hyTGIyRlJSNXRzeFFjTVV3dGpYRUs4NW5kVnlJTHpjcnoyMElFVXNPMzRQQ0FCWGZIa3hoclRUbnFhN0tubjhCdS1iRU0?oc=5",
+      "domain": "Bloomberg",
+      "seendate": "20261204T234913Z",
+      "date_et": "2026-12-04",
+      "time_et": "18:49",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -935,7 +1010,7 @@
       "title": "Weak jobs report won't stop Fed hikes, says EY-Parthenon's Gregory Daco",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmxsNVMtaTk5aDBaZnlKdldUSVFyMzQzeUdaRnl3WF82M1ptR0VFTHhTQ0IzUnlNNEM4azFxekxVRzNiMFhpcjFWNmtsSWNjeld2RlhZZXdxVUh3cFdXa3pyUXJVOXZKaTdKQUs3RXV6MHB0dEpRUmtxMXJ6R0RKemx3NEZTc2x4WWtTQVZoRTBmTjVqLTA3QmVtTUNXT1M4MDV0eFRodVBRZ0thM1JEUA?oc=5",
       "domain": "CNBC",
-      "seendate": "20261204T214937Z",
+      "seendate": "20261204T214900Z",
       "date_et": "2026-12-04",
       "time_et": "16:49",
       "effect_reported": false,
@@ -1157,21 +1232,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "Roger Ferguson: Weak November jobs report won't deter the Fed from tightening",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUkgzU05oUXlNMmNnODgtMmxFaC1XVk5CRXFwcTlnWW8zRmNKbGY2QVVUX0xRbThLWFA2MS00eWw0M09RWkRjd2gzNWJWRVhJOXVjTVhtSGFZdUNzbDNZeGpSRnRQV1JWN1gwOEtBYnpwZzRCenY5QURxRDFwVXFIV2t6WU1yM2lObFN5Y2ZDN1pKeDQtQnRNUUNoQV9HQ0xuUmdFYWVxOGFERmVOeVJrQ3BBYXVDRmx0eXc?oc=5",
-      "domain": "CNBC",
-      "seendate": "20261204T144039Z",
-      "date_et": "2026-12-04",
-      "time_et": "09:40",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "CNBC",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "Soft November jobs report complicates Fed math",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU1gyX1k4S1ZMS0VDOWJGZTM5bk0wS1VCcFRhbkxsUUltR25ib1YtdkFhbUVsX3k0MVF5dmNqU0VJUmZkYlVMTXJVOXZrQ0hfRV9NQkg3cEJZMEtsTkp5YlJselZxcGxuSFF2RXlnTWtKSGNNOWxJV0VUWE9udm92NGpuUm91UXpweW5obzJvMU40SDAtWlMzbjNTeUFmWnVBSXRCUw?oc=5",
       "domain": "Yahoo Finance",
@@ -1198,6 +1258,21 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Roger Ferguson: Weak November jobs report won't deter the Fed from tightening",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUkgzU05oUXlNMmNnODgtMmxFaC1XVk5CRXFwcTlnWW8zRmNKbGY2QVVUX0xRbThLWFA2MS00eWw0M09RWkRjd2gzNWJWRVhJOXVjTVhtSGFZdUNzbDNZeGpSRnRQV1JWN1gwOEtBYnpwZzRCenY5QURxRDFwVXFIV2t6WU1yM2lObFN5Y2ZDN1pKeDQtQnRNUUNoQV9HQ0xuUmdFYWVxOGFERmVOeVJrQ3BBYXVDRmx0eXc?oc=5",
+      "domain": "CNBC",
+      "seendate": "20261204T141500Z",
+      "date_et": "2026-12-04",
+      "time_et": "09:15",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "CNBC",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1384,7 +1459,7 @@
     {
       "title": "Here Are the Key Takeaways From US Jobs Report for November",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQekdJYmNEZXdEUVI3a2U5ZUtQMnMxbVdqQldhVTdaVTBUeUc0RHJPbGo5Q1NrQWF6R2NyMHVNUGxYMTA2TWVmQks0WndqRm1yVTE2ZzQwVThZT1dZMFBnNWdLNW41WURkX2xDMjZCbUJGUlRPYzZoODNLOW5wRTE0cE90cGR0NXc5bkc4aEtBNUNZckQ0Nkt2cUtHdHNtTWRGZHFiNUF1dUFkdURIZ3JMUVlPRGxPdzg?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261204T080000Z",
       "date_et": "2026-12-04",
       "time_et": "03:00",
@@ -1392,7 +1467,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -3949,7 +4024,7 @@
     {
       "title": "US Housing Starts Climb on Multifamily Construction Rebound",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZV9qcUlDaXl1M0d5QjlXVW1FWFJNWWx3NUtURGRjUmxlZmJrc1BfcThuNkpMdmhSa1hlX1JIUFFfaTZrOWZlMkJ2QnVXNkZycG5SdTVKdFpiVmFUeW5YcGpJNUtpbUpzWmx3eFhsZUNXUkd3OTJ4OVR1WmRqMjZOcHFUODhGOG9kRzRTYmlEdFZveUc4TlFMZzZqRWQ5MFZqWC1sV3puYkxaMTJqOEphN2ZxUQ?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261118T080000Z",
       "date_et": "2026-11-18",
       "time_et": "03:00",
@@ -3957,7 +4032,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Housing / Mortgage",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
