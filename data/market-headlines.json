@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T19:43:59.760Z",
+  "generated_at": "2026-12-17T23:37:19.438Z",
   "articles": [
     {
       "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNTE0bEFyOGpZOFB1WjhKNUpiNkZBbHlJeTh4c1BBVkstNERZTkNmWWtoSk1pckNDZTdQXzVaTkM2d1hEbXBtXzd2b2xZZTJYM2VzX3dZdTFxbzdQSlhiWlRxQkNPRDI4U0FFWjFHSThjaGM2UnB4MThGU0w0QjAzRUFHYW1MOEJ1bnlXMkRBQ1Q?oc=5",
       "domain": "Yahoo Finance",
-      "seendate": "20261217T190445Z",
+      "seendate": "20261217T192124Z",
       "date_et": "2026-12-17",
-      "time_et": "14:04",
+      "time_et": "14:21",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Labor",
@@ -769,7 +769,7 @@
     {
       "title": "Here Are the Key Takeaways From US CPI Report for November",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVlZIT1RFWW5VVHExR19lcHJlOTZYOUxKaHB2VkdUXzF4dUR0bG5rM0ljblRQOVpKOTcxRG9vMnB3dGhHdzc5NFBUY20tXy16NUxaOFBJN3g4NXRlY1J2LVBnblBudlhOSDVuVmcyczg1eHZHQ1JSZ2lLVHJENGlvUUY2Z2tWN1NlWGxQYmhySVlTOFltcUdrLUVxZDFvLVE3VnZwdGpHUnk5WjBlVC1pTlNNWHJhX0k5Q21FTTdidzE?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261210T143557Z",
       "date_et": "2026-12-10",
       "time_et": "09:35",
@@ -777,7 +777,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1324,7 +1324,7 @@
     {
       "title": "Watch AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley’s Caron",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUy1LMEZsWUlYUGJGWGt5amhTZDB4Y3E2NXo2NEVyOWxLYVBLbXE3SXlOWnd0NHRxV0ZhREFQZko1VkRBLUNodlM3d2taY1Y4N256cjZJel9NN2tsaWg5b3dQODBnaDk0aFNuajVsSnVnZFhyU09RVkdsY1Z3cTl1MjFpbS1HYjNMYktUbDVXaTF0SGZTSmY0TGlwRmxIazlJTmtFZUM4XzIxQjJ4S0dv?oc=5",
-      "domain": "Bloomberg",
+      "domain": "Bloomberg.com",
       "seendate": "20261207T080000Z",
       "date_et": "2026-12-07",
       "time_et": "03:00",
@@ -1332,7 +1332,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Growth / Demand",
       "provider": "Google News",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
