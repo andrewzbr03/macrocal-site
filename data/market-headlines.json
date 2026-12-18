@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-17T23:37:19.438Z",
+  "generated_at": "2026-12-18T05:17:28.102Z",
   "articles": [
+    {
+      "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0ZKVTNqcjZhVzM4aTJTQS1LaXhFSjVJZTZsWVQ1Y3BoUVd4TXBRTE13YTg4eFVZMW5hajlpZnhBaTZ0dExzY1NVRXB3VEdRc0Z5SmRBOGhNNFRqVFZjLWptR1lRR25qNVN1UVFNc3gxX3VqZG1mc09LMGlVNGRsVFlyTUJMNFZPajdDRm9aUGNtWVBKU2NxMUhBOG45QQ?oc=5",
+      "domain": "Reuters",
+      "seendate": "20261217T192207Z",
+      "date_et": "2026-12-17",
+      "time_et": "14:22",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Reuters",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
     {
       "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNTE0bEFyOGpZOFB1WjhKNUpiNkZBbHlJeTh4c1BBVkstNERZTkNmWWtoSk1pckNDZTdQXzVaTkM2d1hEbXBtXzd2b2xZZTJYM2VzX3dZdTFxbzdQSlhiWlRxQkNPRDI4U0FFWjFHSThjaGM2UnB4MThGU0w0QjAzRUFHYW1MOEJ1bnlXMkRBQ1Q?oc=5",
@@ -64,7 +79,7 @@
     {
       "title": "US Jobless Claims Drop to 1960s Levels Amid Cyberattacks",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVktBYzY4VXI2c0pMMkR1NUE1VllRc3Q4dEFnckFwRGJwNC1GdlY5SG50TDRkVlUzVWxLMV8teUJLWTNwbzlVai1wbWRTMlNnWlpxQVZ4SWVhNU5NUmRyMXVJRXU5MmhBR2hUZEFYemk2VllYSG1HS2QtNDd5T1dtVlpoaDVJYm9hMjlwT0FPM25zSWw1V21uRWtWdUp5THNHQ3F3amgyY3lwcTE3YXRWVkxKaGhZdw?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261217T140921Z",
       "date_et": "2026-12-17",
       "time_et": "09:09",
@@ -72,7 +87,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -328,6 +343,21 @@
       "catalyst_tag": "Trump / Policy",
       "provider": "Google News",
       "source": "Reuters",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "S&P 500 drops 1.2% after an early gain for U.S. stocks quickly evaporates",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMUgtT0ZPYXhRZ09yUHFicWh6UlFsTG04MG8zd3JacU9CVE9laEc4a3lid2x5VUFlMGpiQkF4QzJVdHVOWEI0VV9oX3A4dktpSWJlb09HTm9XZUZXZ1lJZEw2VHVVOUVWNERWY1dSMzNMMTlhOFZtZmJDWW5qUm9MMHNNM0VTcEFJSDJEcUlFSmRkNEFhZjBKaXh4Tk11cUtaSlhEV0dJTXk0dVNpVXU3cnV3?oc=5",
+      "domain": "BNN Bloomberg",
+      "seendate": "20261214T213733Z",
+      "date_et": "2026-12-14",
+      "time_et": "16:37",
+      "effect_reported": true,
+      "major_catalyst": false,
+      "catalyst_tag": "Market move",
+      "provider": "Google News",
+      "source": "BNN Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -917,21 +947,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KSmtuZU9KVS1XOXNESWdMN2tWdkp0RXM4cmx1d1ZmV3M3djJ0UmFJc0tTdXh3RXE3NXF5eDB3TE5hTHlQZ20wdW13S0V4VzhKbWxwTDVBc1JaSWJ6aUFzWFpIRV9qUWFDTUY3TUNuME5MZ9IBd0FVX3lxTE9BeTJ0eS1wYmg3LUpXTXJDekE5d0VzOXlTZEh1cTBKNWxGQTl1M0YzNW53T05Cd09reTRSSjA2UTA1SzVpQnBBY3RMb05oNjNTcThWMzl1TkJld1FOYUJJR0g4N2dZejJfeG5Oc3VpOWNER1M5Y3lJ?oc=5",
-      "domain": "CNBC",
-      "seendate": "20261209T213845Z",
-      "date_et": "2026-12-09",
-      "time_et": "16:38",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Inflation",
-      "provider": "Google News",
-      "source": "CNBC",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "Fed hikes rates to 4%–4.25% and signals two more next year, defying Trump’s demand for a ‘giant’ cut",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFJLYXBHVFRhWklPYm4wLW5SZ2ZoRDlOeVNaeEpyRXdaRmVneU1ScXE1MlFPclZZQ1I1WjVjTUFYQW8tdi1ldVFnbUxVX0YxMGVtRUxDczZTVUZkaHN0RkdrdEFDejJtai1pdHBOZnNzSzM0TEk4ZVoxZDlRRXpHcy1Hbkh3VzN1cFgtM0FmZzEzNXZiYjUtVmUzeFE5ZE92Z0E?oc=5",
       "domain": "Fortune",
@@ -1048,6 +1063,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "Bloomberg",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KSmtuZU9KVS1XOXNESWdMN2tWdkp0RXM4cmx1d1ZmV3M3djJ0UmFJc0tTdXh3RXE3NXF5eDB3TE5hTHlQZ20wdW13S0V4VzhKbWxwTDVBc1JaSWJ6aUFzWFpIRV9qUWFDTUY3TUNuME5MZ9IBd0FVX3lxTE9BeTJ0eS1wYmg3LUpXTXJDekE5d0VzOXlTZEh1cTBKNWxGQTl1M0YzNW53T05Cd09reTRSSjA2UTA1SzVpQnBBY3RMb05oNjNTcThWMzl1TkJld1FOYUJJR0g4N2dZejJfeG5Oc3VpOWNER1M5Y3lJ?oc=5",
+      "domain": "CNBC",
+      "seendate": "20261209T080000Z",
+      "date_et": "2026-12-09",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "CNBC",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1324,7 +1354,7 @@
     {
       "title": "Watch AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley’s Caron",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUy1LMEZsWUlYUGJGWGt5amhTZDB4Y3E2NXo2NEVyOWxLYVBLbXE3SXlOWnd0NHRxV0ZhREFQZko1VkRBLUNodlM3d2taY1Y4N256cjZJel9NN2tsaWg5b3dQODBnaDk0aFNuajVsSnVnZFhyU09RVkdsY1Z3cTl1MjFpbS1HYjNMYktUbDVXaTF0SGZTSmY0TGlwRmxIazlJTmtFZUM4XzIxQjJ4S0dv?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261207T080000Z",
       "date_et": "2026-12-07",
       "time_et": "03:00",
@@ -1332,7 +1362,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Growth / Demand",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1937,21 +1967,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "Jobs report and Michigan sentiment among key economic data due Friday",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObXpfOUtyeU81TExmUk01WVQ1bXo4Ti1nb3ZlLXVTQ0FDcTR4UHJSS2pmTnBuZEp0MWxabTZWTkRuUVVrSmhPeVNCLTlpTjlPUnNKNnZtNzB5c0RrY2dSdjJKSDlNRF95dXZpOW1UTnBHMEMwa0RJM3dtLUJhelZ0TmswaFhBa09fNlR6Zm5nWnFpY09wNzdtZXYwS0swdWh3Ulg0TldZS3VhdlpPZ0pKY1g1ejRUWEllM1lhZkdJVEY0STc2U0t2dmNUVQ?oc=5",
-      "domain": "Investing.com",
-      "seendate": "20261203T190323Z",
-      "date_et": "2026-12-03",
-      "time_et": "14:03",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "Investing.com",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "US jobless claims fall to 181,000, a 57-year low, a week before the Fed's December 9 meeting",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjVIQ05Ha0xfSTZBVlFvMGI5WTFwZ3JsT1lUZkpDRWphdXBKWWNGcFBONWxiRTZKNExoSmhYaGtjcTdobWdHY1ZqVFVhMW11b2JneWhXQzlkU0M1NFcxRDRuVW1RaHY2b0J4YkFpRW14TnNMNXY2eDhwNnBxTy0yWWpkS3ZDRjAxMkROUVRuUTZEeVRIYTZwNGZOU2pQblBRVUM4YmdWMzA5SkQ5WDJuSmJXLWtDWnM?oc=5",
       "domain": "Startup Fortune",
@@ -2038,6 +2053,21 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "ABC News - Breaking News, Latest News and Videos",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Jobs report and Michigan sentiment among key economic data due Friday",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObXpfOUtyeU81TExmUk01WVQ1bXo4Ti1nb3ZlLXVTQ0FDcTR4UHJSS2pmTnBuZEp0MWxabTZWTkRuUVVrSmhPeVNCLTlpTjlPUnNKNnZtNzB5c0RrY2dSdjJKSDlNRF95dXZpOW1UTnBHMEMwa0RJM3dtLUJhelZ0TmswaFhBa09fNlR6Zm5nWnFpY09wNzdtZXYwS0swdWh3Ulg0TldZS3VhdlpPZ0pKY1g1ejRUWEllM1lhZkdJVEY0STc2U0t2dmNUVQ?oc=5",
+      "domain": "Investing.com",
+      "seendate": "20261203T080000Z",
+      "date_et": "2026-12-03",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Investing.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
