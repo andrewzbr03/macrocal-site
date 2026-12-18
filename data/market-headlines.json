@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:17:28.102Z",
+  "generated_at": "2026-12-18T11:23:40.421Z",
   "articles": [
     {
       "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
@@ -13,21 +13,6 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "Reuters",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNTE0bEFyOGpZOFB1WjhKNUpiNkZBbHlJeTh4c1BBVkstNERZTkNmWWtoSk1pckNDZTdQXzVaTkM2d1hEbXBtXzd2b2xZZTJYM2VzX3dZdTFxbzdQSlhiWlRxQkNPRDI4U0FFWjFHSThjaGM2UnB4MThGU0w0QjAzRUFHYW1MOEJ1bnlXMkRBQ1Q?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261217T192124Z",
-      "date_et": "2026-12-17",
-      "time_et": "14:21",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -47,9 +32,24 @@
       "timestamp_type": "published"
     },
     {
+      "title": "US weekly jobless claims back at more than 57-year lows",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNTE0bEFyOGpZOFB1WjhKNUpiNkZBbHlJeTh4c1BBVkstNERZTkNmWWtoSk1pckNDZTdQXzVaTkM2d1hEbXBtXzd2b2xZZTJYM2VzX3dZdTFxbzdQSlhiWlRxQkNPRDI4U0FFWjFHSThjaGM2UnB4MThGU0w0QjAzRUFHYW1MOEJ1bnlXMkRBQ1Q?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261217T170443Z",
+      "date_et": "2026-12-17",
+      "time_et": "12:04",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "US Housing Starts Slump as High Mortgage Rates Hinder Demand",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEZ6TXJXVFJOOU1lYTM0WEZjNkpYdzctMHR0RThhMmg1akdPUXE2VlhOSU9CMHE2NE1MWnpGZmF1WW5nX1I2QkxQMU41aV9mUjZKV1RyQXJvaFllYjBMVXE1MHBxM1BpZlViYm84cjJPVWRHeDJYWDhSU2U2dnhjREdNeENqX1Rldl9UU1lMWDIzYmFtWWh4cjBiZnhGclNocnNPNG9KR1d3aVZ1YzFNXzA0UQ?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261217T161324Z",
       "date_et": "2026-12-17",
       "time_et": "11:13",
@@ -57,7 +57,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Housing / Mortgage",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -124,7 +124,7 @@
     {
       "title": "Watch US Housing Starts Fall as High Mortgage Rates Dampen Demand",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkREdXlod0RvaDJqc2Z6cFNkU3I4Q2tZaWtqRTlveFJBVC1BaFJpNXE0WDVrMGdUZUR1TlFvVl8tdjFMYnlCdDYxVDR5N3l6RXMtUTg3aGFsSVd1LW9feXpCaDVPMmw4QTUwMTg2emY3VFgwMUlFOFp5TEgydXQ1cm9ldVBEVnR6YkpfSEtrUzZvUklETG1xVElaYmphaWRFOFFLaWY1UQ?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261217T000000Z",
       "date_et": "2026-12-16",
       "time_et": "19:00",
@@ -132,7 +132,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Housing / Mortgage",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -197,6 +197,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "US retail sales remain unchanged in November",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeEN5ZTdBUGlaTUo3NzdaOXBDdHUtQjN1bEZ0UTFjVDVsT0Z3ZDB2MnQwcm52WUpGMl9Zc0M4RzJ2MXdRbkthbkNXU3ZJeHBXbTlid2o5NTNHQktvTTdqQnMtanA0RktoT0x4WkprdXNuU3Y1UE5lNnpkZDJIRXpXbVl4TTdyd0NwNEk0dWJkVXR2RzZ0?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261216T170329Z",
+      "date_et": "2026-12-16",
+      "time_et": "12:03",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "Retail Sales Rise 6.2% With the Start of Holiday Selling in November",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfcEdmWG5na0I0aUM2RDZxb213cHgzQjhLenpGbU9FMTlITmROVGo4djBJTjlFMVUzWjJkZldJX2ZyU3ctUEc2U2g5SkFyU1NEUmhPc3NqeEFmX2JvcEdYVG1fUzl2RjhYLUJxczRtSkV3VDJra0xmMzJ3?oc=5",
       "domain": "Yahoo Finance Singapore",
@@ -214,7 +229,7 @@
     {
       "title": "US Retail Sales Flat as Cheaper Gasoline Offsets Broad Gains",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1gxOElfb1VTNXJKb19VYnY3NXlVUUwwNXprTkxNanEzY2RMVjllQWZqTmNqQXJwWDNvSnZFVmFkVDBzWkxGb3Y1N3puMWpBbXJnSkxJS0pOaGh3emQ3N1pYN0lJNVk1bURtMHpiZ2lUN19ncUQzaFJUODdHT1VLQzdqQmNhRFJBazU0eV9ueUgzYzM3V2RDdHBmc3NLbXl4SGkzQ0lhNGs1Z250ZUNwNlRR?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261216T153200Z",
       "date_et": "2026-12-16",
       "time_et": "10:32",
@@ -222,7 +237,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -233,6 +248,36 @@
       "seendate": "20261216T152307Z",
       "date_et": "2026-12-16",
       "time_et": "10:23",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US Retail Sales Remain Unchanged in November as October Growth Is Revised Higher",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOejVOQm83T05UaE1JaHlqOVpMYTBVWEZfdktmQ2prbjhKVUItYm1zcS1DSFREQWlLTkFsUWJDUmhta2cyVGhmaTF0X1RGd3g5REdPOWtUSnU2bzlJQVhCMmMwVzBnZW9zSXhEblZsdzZkWW5ndjNpZGdFS0tNUExJNUxVMy1BdmRYY3NMOHllOFRHRnpI?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261216T142456Z",
+      "date_et": "2026-12-16",
+      "time_et": "09:24",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "U.S. retail sales unchanged in November amid lower gasoline costs",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUlFCbm53cmIyZ2pwdlhpTzF6Vy1ocWJtZ2FaRk1SZGtXT0ZWX3NwUm8yYXl3S2ZFSTFEdThQbm9nWEtwR1BoMWEzLWJSRHNoMlNGbUJGZkRPWmtXUmItMGxGNTY5TTc0R2pjOEhVVUFSS08wSHRab2dXMkZGRDhfTERCbkZwYi1NQW5HSm1HUzNEdVI1MFE?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261216T141128Z",
+      "date_et": "2026-12-16",
+      "time_et": "09:11",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
@@ -289,7 +334,7 @@
     {
       "title": "Watch US Nov. Retail Sales Flat But Spending Is Resilient",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDAwUS1nSjNYSllaQWdrdmFKV093VFBsUHVpZ1RvTU1iVWV1OWoxYWdYWmhoeF80eHA3OGREZUpIekNvYlUzRTJVMGRCTi1zN25ONWNqN09RZ0VILUtMYkpjc180Vm1KVXdaYUhPSTZDcGZXZzJoNzF2QUk2WFg0aVZsZW1LZkxfMzhHOWdhU094LTN1Y1JPZGtRbjJGNU9QVzNfSWFYQVg?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261216T000000Z",
       "date_et": "2026-12-15",
       "time_et": "19:00",
@@ -297,7 +342,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -799,7 +844,7 @@
     {
       "title": "Here Are the Key Takeaways From US CPI Report for November",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVlZIT1RFWW5VVHExR19lcHJlOTZYOUxKaHB2VkdUXzF4dUR0bG5rM0ljblRQOVpKOTcxRG9vMnB3dGhHdzc5NFBUY20tXy16NUxaOFBJN3g4NXRlY1J2LVBnblBudlhOSDVuVmcyczg1eHZHQ1JSZ2lLVHJENGlvUUY2Z2tWN1NlWGxQYmhySVlTOFltcUdrLUVxZDFvLVE3VnZwdGpHUnk5WjBlVC1pTlNNWHJhX0k5Q21FTTdidzE?oc=5",
-      "domain": "Bloomberg",
+      "domain": "Bloomberg.com",
       "seendate": "20261210T143557Z",
       "date_et": "2026-12-10",
       "time_et": "09:35",
@@ -807,22 +852,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "US weekly jobless claims increase moderately",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlJ2em9fd1dfUjVsSWxjR2lnRUVWb2RBMUdvR3JyQ0F4UVRvZGdVNk9DUWpXdkZiRzJaR2E0akVmbG9va2hqanZxT2h6YjJCb0hKRkNCVUZ1eW5kQmN0Y3pXNmtjYzlJNmxfMmdSQ0ZmbHByR092dFpKekxNNWhrMnZRVTB6aTNMLWNoNGxBT2t0MnUzOGc?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261210T134732Z",
-      "date_et": "2026-12-10",
-      "time_et": "08:47",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -898,6 +928,21 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "CNBC",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US weekly jobless claims increase moderately",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlJ2em9fd1dfUjVsSWxjR2lnRUVWb2RBMUdvR3JyQ0F4UVRvZGdVNk9DUWpXdkZiRzJaR2E0akVmbG9va2hqanZxT2h6YjJCb0hKRkNCVUZ1eW5kQmN0Y3pXNmtjYzlJNmxfMmdSQ0ZmbHByR092dFpKekxNNWhrMnZRVTB6aTNMLWNoNGxBT2t0MnUzOGc?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261210T080000Z",
+      "date_et": "2026-12-10",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1918,6 +1963,21 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "Fortune",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Surprise Jobs Report Won’t Change December Fed Rate Outlook, Says Former Fed Vice Chair Roger Ferguson",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVmJJTDNoZjNaWlQ4T0RlM3N0WVphcFJMRXlXQlJHbTItcGJ2dGVLSVdRR2VGeWo4RUFNNUQybUk1Rk9GT051UElCTzliNVU1VjJNYVBFVDBrM1RZRmhrOGhQb2hPbGJNS2dobF9LSmJkaTVKSVd5T3RIa293bmRybjFnVkx1U0tkdXB1SzB3N3c0czlBU2c?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261204T080000Z",
+      "date_et": "2026-12-04",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
