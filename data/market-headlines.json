@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-19T12:12:52.475Z",
+  "generated_at": "2026-12-19T17:00:21.529Z",
   "articles": [
+    {
+      "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+      "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+      "domain": "marketwatch.com",
+      "seendate": "20261219T140000Z",
+      "date_et": "2026-12-19",
+      "time_et": "09:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Publisher RSS",
+      "source": "marketwatch.com",
+      "link_type": "publisher",
+      "timestamp_type": "published"
+    },
     {
       "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
       "url": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
@@ -14,6 +29,21 @@
       "provider": "Publisher RSS",
       "source": "marketwatch.com",
       "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "New Jersey Unemployment Falls to 4.1%, but Continued Job Losses Raise Concerns About the State's Employment Market",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcDBsdTJ5aG1kbEhlYTk2NDZkVFZjZHpKV0l6aXRpLVpzWkthTnY1WHlISUtrTWpjeFR3Mk8yY2ZoMkctbGpCVklvVkxXYWJqbExoRDh3VzdYOFRtOWZ2TnZUQWI2M2dzbFdSSnlKSTY1Y1kteW1PNGpkeHZKWmVpY1hIZzl6VDRtX2V2RlhNcjE?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261218T183800Z",
+      "date_et": "2026-12-18",
+      "time_et": "13:38",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
       "timestamp_type": "published"
     },
     {
