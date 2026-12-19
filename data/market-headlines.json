@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:16:01.745Z",
+  "generated_at": "2026-12-19T06:15:37.310Z",
   "articles": [
     {
       "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
@@ -319,7 +319,7 @@
     {
       "title": "US Retail Sales Flat as Cheaper Gasoline Offsets Broad Gains",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1gxOElfb1VTNXJKb19VYnY3NXlVUUwwNXprTkxNanEzY2RMVjllQWZqTmNqQXJwWDNvSnZFVmFkVDBzWkxGb3Y1N3puMWpBbXJnSkxJS0pOaGh3emQ3N1pYN0lJNVk1bURtMHpiZ2lUN19ncUQzaFJUODdHT1VLQzdqQmNhRFJBazU0eV9ueUgzYzM3V2RDdHBmc3NLbXl4SGkzQ0lhNGs1Z250ZUNwNlRR?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261216T153200Z",
       "date_et": "2026-12-16",
       "time_et": "10:32",
@@ -327,7 +327,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -424,7 +424,7 @@
     {
       "title": "Watch US Nov. Retail Sales Flat But Spending Is Resilient",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDAwUS1nSjNYSllaQWdrdmFKV093VFBsUHVpZ1RvTU1iVWV1OWoxYWdYWmhoeF80eHA3OGREZUpIekNvYlUzRTJVMGRCTi1zN25ONWNqN09RZ0VILUtMYkpjc180Vm1KVXdaYUhPSTZDcGZXZzJoNzF2QUk2WFg0aVZsZW1LZkxfMzhHOWdhU094LTN1Y1JPZGtRbjJGNU9QVzNfSWFYQVg?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261216T000000Z",
       "date_et": "2026-12-15",
       "time_et": "19:00",
@@ -432,7 +432,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -842,21 +842,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "November CPI: Inflation Sticks at 3.7% as the Fed’s Interest Rate Battle Gets Tougher",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdGtacFRJSUw0VzhlQkczQk4ySTc0LVhEOW01cVdXRWJ0SjhDODI0WDlnRnlTVi1TOTFXRWY5OWNtMVdCdWpJZC04aXoyMVhqV3kzUTJJbXZyaW5fTWhFdUxSZERUUFNUUnVCNVRpVnJOU240azR6RTYyYkFFaW51cXJBWlBVZENUSFB5aV95N1dMMHc?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261210T164318Z",
-      "date_et": "2026-12-10",
-      "time_et": "11:43",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Inflation",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "Consumer Price Index, New York-Newark-Jersey City — November 2026",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbUVudFVsN0VDeTU2UV92ZVRkbV9MRG5iNnZNamhFMTN5dFNBZ0dHbVpiSThCajhrY2M5amRqbjFya2NmRG9hN0RuN2ptb2JPdUlRS25LVFl4aHl0SldOOFlqblNLcUpuUlczMC1SNi1EMmlPd0JxeFZpWkhGeW9pMjNoZTM4RUdIb0Ftcl9vcDNOZjFtUHlIRXBuWQ?oc=5",
       "domain": "Bureau of Labor Statistics (.gov)",
@@ -947,6 +932,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "November CPI: Inflation Sticks at 3.7% as the Fed’s Interest Rate Battle Gets Tougher",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdGtacFRJSUw0VzhlQkczQk4ySTc0LVhEOW01cVdXRWJ0SjhDODI0WDlnRnlTVi1TOTFXRWY5OWNtMVdCdWpJZC04aXoyMVhqV3kzUTJJbXZyaW5fTWhFdUxSZERUUFNUUnVCNVRpVnJOU240azR6RTYyYkFFaW51cXJBWlBVZENUSFB5aV95N1dMMHc?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261210T080000Z",
+      "date_et": "2026-12-10",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "November CPI Inflation Steadies at 3.7% as Gas Prices Ease. What It Means for Fed.",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3ZMV2w4UU9tRXlsd2JJb19OUHJHTlJXVlpGbkMwSUctYkdJRlZWQW4xblV5YzJyV3JtOW5jbm4wT3JHbHBYaVRBaWVrbU8wWTVTbmpEbndJNWtMeWs1QUMtN0w1VWlhQmFYbDAxLVgycWU2N1ViNlB4RUQ5R0ZuZGRnTWptdw?oc=5",
       "domain": "Barron's",
@@ -979,7 +979,7 @@
     {
       "title": "Here Are the Key Takeaways From US CPI Report for November",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVlZIT1RFWW5VVHExR19lcHJlOTZYOUxKaHB2VkdUXzF4dUR0bG5rM0ljblRQOVpKOTcxRG9vMnB3dGhHdzc5NFBUY20tXy16NUxaOFBJN3g4NXRlY1J2LVBnblBudlhOSDVuVmcyczg1eHZHQ1JSZ2lLVHJENGlvUUY2Z2tWN1NlWGxQYmhySVlTOFltcUdrLUVxZDFvLVE3VnZwdGpHUnk5WjBlVC1pTlNNWHJhX0k5Q21FTTdidzE?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261210T080000Z",
       "date_et": "2026-12-10",
       "time_et": "03:00",
@@ -987,7 +987,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1190,9 +1190,9 @@
       "title": "China’s Producer Inflation Cools for First Time in Four Months",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
       "domain": "Bloomberg",
-      "seendate": "20261209T082839Z",
+      "seendate": "20261209T080000Z",
       "date_et": "2026-12-09",
-      "time_et": "03:28",
+      "time_et": "03:00",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
@@ -1444,7 +1444,7 @@
     {
       "title": "Watch Big Take: How Bad Was the Jobs Report, Really?",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc1A2V3RnUFcyeVNnR0YzclkwLXBHcTMzUFZEYWRscWUtcUpqYk9NS2NjOFNMbGdxTG15ekxrMDhvVFJweWNQaThyZnNkbkZBMDB4NWdwai1CU2ZPVDNFNkFjTUFCdGFNdFFkaDBRbDJjUmhpYTNfaTRMZkxUSUZxYmxXalF6OHRIbUZMMXFIUUxxdVZRUHJwZFQtRmZzb2c?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261207T080000Z",
       "date_et": "2026-12-07",
       "time_et": "03:00",
@@ -1452,7 +1452,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
