@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-20T08:05:43.543Z",
+  "generated_at": "2026-12-20T14:30:42.335Z",
   "articles": [
+    {
+      "title": "Stocks just surged out of correction territory &#x2014; why that&#x2019;s actually bad news for the bulls",
+      "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+      "domain": "marketwatch.com",
+      "seendate": "20261220T130000Z",
+      "date_et": "2026-12-20",
+      "time_et": "08:00",
+      "effect_reported": true,
+      "major_catalyst": false,
+      "catalyst_tag": "Market move",
+      "provider": "Publisher RSS",
+      "source": "marketwatch.com",
+      "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZlpIMmNFQ0hDVWpyR1k0QXVOREgzbHdkU0d3Ny1ITlBYNm01TG9uNFhVaFZQVjNQR2I5ckQtMDBjaHNJU3BCeEdid2RKekZzVzBEeDd4RnZWRUJnczczMU5zcHowUF9OMzdXV2Q1RW1wakN3SWREX19CV00tU0gzSlowUml4b3lfb25mYnNIM0N3TzVPdlY5dk10RFBJa3g3?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261220T102501Z",
+      "date_et": "2026-12-20",
+      "time_et": "05:25",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Trump / Policy",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
     {
       "title": "November CPI Inflation Underscores Need for Fed Hikes",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNjl1S1dRZURTaTdtU0pMWkxzTHZUQ2M3SVF3TWE1ckdFWmVBTnliRkcxajJkS3VyRzRhbkd6MzlwY1U1YS05VmJPVTBaZFJuZHhyek51RGNxcU9tV2N5VU1QeENET3hoRzRyNjhQaXloVDEzUjNEM2FWbkZtSVd3MDFVYzJOcFJKMU14RGR3d2FYZ0ts?oc=5",
@@ -424,7 +454,7 @@
     {
       "title": "Watch US Nov. Retail Sales Flat But Spending Is Resilient",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDAwUS1nSjNYSllaQWdrdmFKV093VFBsUHVpZ1RvTU1iVWV1OWoxYWdYWmhoeF80eHA3OGREZUpIekNvYlUzRTJVMGRCTi1zN25ONWNqN09RZ0VILUtMYkpjc180Vm1KVXdaYUhPSTZDcGZXZzJoNzF2QUk2WFg0aVZsZW1LZkxfMzhHOWdhU094LTN1Y1JPZGtRbjJGNU9QVzNfSWFYQVg?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261216T142944Z",
       "date_et": "2026-12-16",
       "time_et": "09:29",
@@ -432,7 +462,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -544,7 +574,7 @@
     {
       "title": "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261214T221037Z",
       "date_et": "2026-12-14",
       "time_et": "17:10",
@@ -552,7 +582,7 @@
       "major_catalyst": false,
       "catalyst_tag": "Market move",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1264,7 +1294,7 @@
     {
       "title": "China’s Producer Inflation Cools for First Time in Four Months",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261209T080000Z",
       "date_et": "2026-12-09",
       "time_et": "03:00",
@@ -1272,7 +1302,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1519,7 +1549,7 @@
     {
       "title": "Watch Big Take: How Bad Was the Jobs Report, Really?",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc1A2V3RnUFcyeVNnR0YzclkwLXBHcTMzUFZEYWRscWUtcUpqYk9NS2NjOFNMbGdxTG15ekxrMDhvVFJweWNQaThyZnNkbkZBMDB4NWdwai1CU2ZPVDNFNkFjTUFCdGFNdFFkaDBRbDJjUmhpYTNfaTRMZkxUSUZxYmxXalF6OHRIbUZMMXFIUUxxdVZRUHJwZFQtRmZzb2c?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261207T080000Z",
       "date_et": "2026-12-07",
       "time_et": "03:00",
@@ -1527,7 +1557,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1564,7 +1594,7 @@
     {
       "title": "Watch AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley’s Caron",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUy1LMEZsWUlYUGJGWGt5amhTZDB4Y3E2NXo2NEVyOWxLYVBLbXE3SXlOWnd0NHRxV0ZhREFQZko1VkRBLUNodlM3d2taY1Y4N256cjZJel9NN2tsaWg5b3dQODBnaDk0aFNuajVsSnVnZFhyU09RVkdsY1Z3cTl1MjFpbS1HYjNMYktUbDVXaTF0SGZTSmY0TGlwRmxIazlJTmtFZUM4XzIxQjJ4S0dv?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261207T080000Z",
       "date_et": "2026-12-07",
       "time_et": "03:00",
@@ -1572,7 +1602,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Growth / Demand",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
