@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-21T15:09:23.151Z",
+  "generated_at": "2026-12-21T22:37:33.565Z",
   "articles": [
+    {
+      "title": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcVN5djFVQ1FyajJNN3Rtc09ZWlZreHVyVDZwcVlGbnFoaFN3aDF6bmhrenV6TkJfMWRzbHgwTlQ5dGxLeXAwbUROU0ZpYmM3QUVId1NHa2xIOS05QlI4bm5CWm9PdUtzWXhLMmNXQ2VpS2IyUU5kTzM0eU45NWJRY2lKMDJtWm1sNl9Sc3BjSTNtdTRtTTNkenlSeUE?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261221T174311Z",
+      "date_et": "2026-12-21",
+      "time_et": "12:43",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
     {
       "title": "Forget the dot-com bubble. The AI boom looks eerily like 1969 &#x2014; and a 35% S&P 500 drop could be next.",
       "url": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
@@ -1273,6 +1288,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "Bureau of Labor Statistics (.gov)",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjhmWERzQkI3VXp0NFJCNlZxUHI0bEpEenZqYXFZTFBROUdRTW1TRmUxRnRYajVCTHJYdVVQYnhDUklEZEZnY0VKVmJEOWtnY1kzZ2RCamE3UmtEQVN6U2dqUkh4V0tXcnpRYnNfNU42LTc4bUVuUExrNGhYYjNGTnM5U29lUm1PVVNWM2ZEdWhXbnA0R0d1dXZyMlZnSS1YNWc?oc=5",
+      "domain": "AP News",
+      "seendate": "20261210T080000Z",
+      "date_et": "2026-12-10",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "AP News",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -4202,21 +4232,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "Consumer sentiment surges following midterm elections: Conference Board",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3FBVEtPb3VwbUJNb1lQYldaS3dhUW9XelF2ZFcwYTRaQzFpbkpNOVJLOUpEcHZocjVvanR5S045WkExOFlSTUJHei1mbXlIeXIwRnFLYTlUcVRlUlpMbmxDd1pjMjk2cC1XMGhLWV9wVDRtbUlnUktGS2pmaVZMQmNSc2llWGNLVjhtbjNSd0o2cUYtV1lNZ29KcWFXcjF5N3F3?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261124T204927Z",
-      "date_et": "2026-11-24",
-      "time_et": "15:49",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Consumer",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "GDP, jobless claims, and PCE among key data due Wednesday",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHVjNU41Ulc1S1RtYnVQTE5rSGJYRUJYdDlRUUlzcnpISFhFV3ZBOEY5Ri1nclRROHZzSUdBLUhUTnlmUjJRRm40Q3VqQ185WlVsZldDNEdWeE5seUpZMW9NYm1Mb0R1czZ2bmxQU084emF4WDB5SDRYSVhSMkRaZ09vbUM2YmNrZFVUOUREVjlidGlSTU1lTEp5NVNxendKSmhvdWwydV9qZEdNR05fNXJaaGwwUmZ6?oc=5",
       "domain": "Investing.com",
@@ -4298,6 +4313,21 @@
       "seendate": "20261124T150422Z",
       "date_et": "2026-11-24",
       "time_et": "10:04",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Consumer sentiment surges following midterm elections: Conference Board",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3FBVEtPb3VwbUJNb1lQYldaS3dhUW9XelF2ZFcwYTRaQzFpbkpNOVJLOUpEcHZocjVvanR5S045WkExOFlSTUJHei1mbXlIeXIwRnFLYTlUcVRlUlpMbmxDd1pjMjk2cC1XMGhLWV9wVDRtbUlnUktGS2pmaVZMQmNSc2llWGNLVjhtbjNSd0o2cUYtV1lNZ29KcWFXcjF5N3F3?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261124T080000Z",
+      "date_et": "2026-11-24",
+      "time_et": "03:00",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
