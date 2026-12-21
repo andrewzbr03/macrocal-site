@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:30:48.734Z",
+  "generated_at": "2026-12-21T05:33:42.540Z",
   "readings": {
     "claims": [
       {
@@ -15,12 +15,6 @@
         "value": "-6K",
         "period": "2026-11-01",
         "url": "https://fred.stlouisfed.org/series/PAYEMS"
-      },
-      {
-        "label": "Unemployment rate",
-        "value": "4%",
-        "period": "2026-11-01",
-        "url": "https://fred.stlouisfed.org/series/UNRATE"
       }
     ],
     "jolts": [
@@ -32,6 +26,12 @@
       }
     ],
     "cpi": [
+      {
+        "label": "Headline CPI MoM",
+        "value": "-0.1%",
+        "period": "2026-11-01",
+        "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+      },
       {
         "label": "Core CPI MoM",
         "value": "0.2%",
