@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:33:42.540Z",
+  "generated_at": "2026-12-21T15:09:23.362Z",
   "readings": {
     "claims": [
       {
@@ -31,12 +31,6 @@
         "value": "-0.1%",
         "period": "2026-11-01",
         "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
-      },
-      {
-        "label": "Core CPI MoM",
-        "value": "0.2%",
-        "period": "2026-11-01",
-        "url": "https://fred.stlouisfed.org/series/CPILFESL"
       }
     ],
     "pce": [
