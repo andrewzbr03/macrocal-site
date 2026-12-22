@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:37:33.565Z",
+  "generated_at": "2026-12-22T03:54:49.463Z",
   "articles": [
     {
       "title": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
@@ -1303,6 +1303,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "AP News",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Consumer Price Index, Northeast region — November 2026",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ2lPN2JNZ19uSTZtbGJmMWZhUWRjVU5Mc3NTdnBDdHI4ejRYM1BRRU9DUTJ2Um5MLVV0RGFiMVN4NmlaYjJiWnBwSkVkNGNqX1MxeTlodkh4WUNpQ2dUZXZTLWZqRjlqd3FZZVNlVkl5QjFhaEhkaHFyTWdOSGx4bnhYUjlNNGdWSnQySGZ0TQ?oc=5",
+      "domain": "Bureau of Labor Statistics (.gov)",
+      "seendate": "20261210T080000Z",
+      "date_et": "2026-12-10",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Bureau of Labor Statistics (.gov)",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -6139,21 +6154,6 @@
     {
       "title": "Consumer Price Index, Detroit-Warren-Dearborn area – October 2026",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYk1saDNkWlM1alhiUjZHSjliV0w2RktGbDhLZzNkeUZZaUdFZmd3TTYxTXE0VUxrc0VVZU1laWwtQ0F1QzN6QThKUUpTUmdDV2hEYUx1RTZCNlBjcnlCaXR5TUE4R01qeHFkd0Y1b3FfakZNRkduMUltWVhtVVV1dUZuSnpHdw?oc=5",
-      "domain": "Bureau of Labor Statistics (.gov)",
-      "seendate": "20261110T080000Z",
-      "date_et": "2026-11-10",
-      "time_et": "03:00",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Inflation",
-      "provider": "Google News",
-      "source": "Bureau of Labor Statistics (.gov)",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Consumer Price Index, Northeast region — October 2026",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ2lPN2JNZ19uSTZtbGJmMWZhUWRjVU5Mc3NTdnBDdHI4ejRYM1BRRU9DUTJ2Um5MLVV0RGFiMVN4NmlaYjJiWnBwSkVkNGNqX1MxeTlodkh4WUNpQ2dUZXZTLWZqRjlqd3FZZVNlVkl5QjFhaEhkaHFyTWdOSGx4bnhYUjlNNGdWSnQySGZ0TQ?oc=5",
       "domain": "Bureau of Labor Statistics (.gov)",
       "seendate": "20261110T080000Z",
       "date_et": "2026-11-10",
