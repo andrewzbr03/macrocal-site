@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:43:25.537Z",
+  "generated_at": "2026-12-23T19:57:26.536Z",
   "readings": {
     "claims": [
       {
@@ -48,14 +48,14 @@
     "pce": [
       {
         "label": "Headline PCE MoM",
-        "value": "0.3%",
-        "period": "2026-10-01",
+        "value": "0.1%",
+        "period": "2026-11-01",
         "url": "https://fred.stlouisfed.org/series/PCEPI"
       },
       {
         "label": "Core PCE MoM",
-        "value": "0.3%",
-        "period": "2026-10-01",
+        "value": "0.2%",
+        "period": "2026-11-01",
         "url": "https://fred.stlouisfed.org/series/PCEPILFE"
       }
     ]
