@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:41:36.521Z",
+  "generated_at": "2026-12-24T21:17:22.866Z",
   "articles": [
     {
       "title": "UK Stock Market Today: FTSE 100 Futures Advance On Steady US PCE Inflation Data",
@@ -197,6 +197,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Experts react to November PCE inflation data",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMXIteUJMS01wcFJPdlpPTkM2UkRZMl91Qjh6RFdFc1lLdklvRTFJZ3JJNUVfY1N3bEVOUHZvdE94NVVwaVFfX2pVN2ZyQXVPZklQaktmT2VNbGhzeG5EeTF0VlZZeUNITEpNRHI4c0w2VDA5OG5pQXBTUDMwUjNIdDh5NVc4eklQclJ3NExIMHE?oc=5",
+      "domain": "CNBC",
+      "seendate": "20261223T140200Z",
+      "date_et": "2026-12-23",
+      "time_et": "09:02",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "CNBC",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "US weekly jobless claims unchanged at historically low levels",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaFhWYTFtVFJ6NGFyWmMxclgtZDZ3Rk5GUW53LWxoNDZqclU1Y3RaYnktSHVlcWtaRVdKcmNOTXlkYk1FS3NLVWM5cUxTdzJjM25MTlhkRnl4NU4xWmlxaWY5RFVXcnhNN1VPOXYzN0FEMGJFQUhGLVhMNVRjaTBhUGZFTTJISmdYdzdpaS03WmlkNnhfMjRv?oc=5",
       "domain": "Yahoo Finance",
@@ -223,21 +238,6 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "Investing.com",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Experts react to November PCE inflation data",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMXIteUJMS01wcFJPdlpPTkM2UkRZMl91Qjh6RFdFc1lLdklvRTFJZ3JJNUVfY1N3bEVOUHZvdE94NVVwaVFfX2pVN2ZyQXVPZklQaktmT2VNbGhzeG5EeTF0VlZZeUNITEpNRHI4c0w2VDA5OG5pQXBTUDMwUjNIdDh5NVc4eklQclJ3NExIMHE?oc=5",
-      "domain": "CNBC",
-      "seendate": "20261223T134220Z",
-      "date_et": "2026-12-23",
-      "time_et": "08:42",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Inflation",
-      "provider": "Google News",
-      "source": "CNBC",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -313,6 +313,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "CNBC",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORlVyQ21LRmtGRnlFakdDUlhmdU9weGtQZUVsdjBaM016RGl1ME9YdEoxSHpjWFQ0c0dmU2RjdU15STF4OE90X2plc3dObzlkU0c3RWlkTjdyVEN3ZmV0Q2gzb19mQmpsRzdIdkJmY2Y1UVdTZ0JVdG0xenp0dWxWMURXcHplXzVIM3JCVW42LUtvRlhjTTFxZDdrYTZNUE10SHNlZ1htMA?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261223T113312Z",
+      "date_et": "2026-12-23",
+      "time_et": "06:33",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -438,6 +453,21 @@
     },
     {
       "title": "GDP, jobless claims, and PCE among key data due Wednesday By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd1pzTGw4Y0VOX0N2RjJfNjNHNnlrUXg0SWVvQlRXcG94c1owU2xZMnkzZXBtOE1jRzd3TkNxVjk0a3pqc012QXJIVkNxSmFuaG5nYXBodXJySTBlUnZYcGEwWHBLY19IbFQ5b3JQWHVBdHE4QXQzUnI3QmJCcWhjRUtya2pzSW9EM0lZNVZVQUZQUUZwOUVZY2xGX2JMYWV6ZHlJRE1QWDZ2cG41VW90ZmJ6WHYyMGs?oc=5",
+      "domain": "Investing.com Australia",
+      "seendate": "20261222T190636Z",
+      "date_et": "2026-12-22",
+      "time_et": "14:06",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Investing.com Australia",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "GDP, jobless claims, and PCE among key data due Wednesday By Investing.com",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS1JYUnk5d0lGX1NnSFg1YXFtSEdpc1QwSG5HcUgwc21iWWZDLU9jamJGMElDRUhUalpOUXpDRElBa1pPOUJhd3YtMDZ4ekF6Wm1WVHdWMnlyWTlGMlo1WVBod1pYcmRCRmhMTldPS2F2WGxxLTNPZGFSalg2V3VaalNaTWFoVUw5V2RLemJzUmt5dWtoSFdkWl9BVUJldWtCaS01QlZRN1FkeG15a1I5MGdpby1Hb0E?oc=5",
       "domain": "Investing.com South Africa",
       "seendate": "20261222T190509Z",
@@ -467,7 +497,7 @@
       "timestamp_type": "published"
     },
     {
-      "title": "Post-midterms consumer confidence tumbles in December",
+      "title": "Consumer confidence tumbles in December, reversing post-election surge",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84OUhsb19BY2d3NmI0clNabUc0S0xfN1lGV3MzclY3Sk5RU3NVYVRfUlhNb2tmaXM1UlJUMXotbm9JSkF1VVlPVW8wVFU3Y1lOQkJxSkE5VmpkZThXYUhOQkM1UkFvLVdzTm9USk4zZmpMWGJDRTAzS3lJWQ?oc=5",
       "domain": "Axios",
       "seendate": "20261222T172036Z",
@@ -617,6 +647,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Dollar slips ahead of PCE inflation data",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
+      "domain": "Reuters",
+      "seendate": "20261222T082050Z",
+      "date_et": "2026-12-22",
+      "time_et": "03:20",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Reuters",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "US Consumer Confidence",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55NEtKdEpyWFB2eWJwRlBkWGlkZFlMdXA3MENDbkRqLXJwa1RBNC1DZVMyajMxWXlab0VYbWFyT0Mzc3p2UHlOOU1jVG5DZkNkeFNxcnRBZHdub1dpa0hiNWNpRTZkLXhNcHdVNw?oc=5",
       "domain": "The Conference Board",
@@ -628,21 +673,6 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "The Conference Board",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Dollar slips ahead of PCE inflation data",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-      "domain": "Reuters",
-      "seendate": "20261222T004900Z",
-      "date_et": "2026-12-21",
-      "time_et": "19:49",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Inflation",
-      "provider": "Google News",
-      "source": "Reuters",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -793,6 +823,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "The Conference Board",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Homebuilder Confidence Just Plunged to a 15-Year Low. America’s Housing Market Is Flashing a Warning for the Economy",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQempNMlU1SGhocGhQMUtwdDQ5WTB4V09TMUs1eUZiVm5MTXRsT3VyMm1kZDVYZ2FfU1pnR3BSc2U0dTAxdzlyTVIwcFBqWll4RzltY1Y2RXZVT3dibmhzTUpXYk1XZUtRMk5STTcyV0gxU1ZzSDQ5MUhwTU1pRmp0U2I4dEhVWnN3eFVLQXpud2p5eUx4SmpCUXFLRXpQcjNka0E?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261219T165159Z",
+      "date_et": "2026-12-19",
+      "time_et": "11:51",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Housing / Mortgage",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
