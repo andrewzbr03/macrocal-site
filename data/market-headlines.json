@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-25T16:33:37.795Z",
+  "generated_at": "2026-12-25T21:56:55.553Z",
   "articles": [
+    {
+      "title": "AI economic impact on US GDP growth forecasts",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcXZCWnlXYjJqMnJRckJ4YXVBNUdvVTZtU1R4eXdBY1l2YW5jNWJMNHA1RXVrdDNhcFZ3VVQwU3pvS01XdVFiR3NiZUx4QkhSWWFudmdBTzRIUXZuTDNqY1lZWFduMnZYV2VYRWhxdldnX1RVU3R1YU9nSkpGbmc2TXExSQ?oc=5",
+      "domain": "Startup Fortune",
+      "seendate": "20261225T072733Z",
+      "date_et": "2026-12-25",
+      "time_et": "02:27",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Growth / Demand",
+      "provider": "Google News",
+      "source": "Startup Fortune",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
     {
       "title": "Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3lBX3h0T2t4Q3BfT1Y3OVRpN0RJOFlrZ0t3eHBTcFp6OUlWVDRBeXVYV1kxajYtQlVPbzI2ZEN6ODR3OVRYTFhsUHMyQWxDWjdMbzVnNTBraTVJMFE0d2FrVkZkSEE0cXdWcmdFVW9LUERPS3cxcGM0emdVcFpqdkxiVmpzZ1BCVTZNY0lNU0JxeGpvSDBaeFVFNVZMLUs2QkJMMUdXcjdzVWdUT0hhejkyUW56NmIyMFhkRTdueWU?oc=5",
@@ -137,6 +152,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXdtTGYyZGRuT0VrOUY3SUtDSkc2QjBPYTljaGFCOUZBdEdCMGcteGNoamJKUE5JNm5nelBTWEJRQnExRXhsN0JiMVk3MWdHM2JTaGFtc0NGR2pmbFZnRXlFckpkeEpsRkJKclFjdGJmYjBQR2llemhRWDRON0tNOF9rM3htZFViM29MbUR3SVFoR09uMGI1OGxreE1hWUtGZlZFS2JpMTNnVlVYUWR0RkRHU3E1cnFhXzh1cEthaXgxWEt2NUZ3d1dyY040SmFBbXc?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261223T145510Z",
+      "date_et": "2026-12-23",
+      "time_et": "09:55",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "November PCE inflation rises 3.8% annually, remaining sticky above Fed target",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xV20xTFhQNlN2ZEhvQkdLUXFtY3dzRTEwcEladkp0dEw5UUxMN3p3blRBNmFabHNBOHA0cldZZ2U5LWFyek1COHN3YzRsSWFQWU1BSGhWcDFKR2c?oc=5",
       "domain": "Fox Business",
@@ -227,17 +257,17 @@
       "timestamp_type": "published"
     },
     {
-      "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXdtTGYyZGRuT0VrOUY3SUtDSkc2QjBPYTljaGFCOUZBdEdCMGcteGNoamJKUE5JNm5nelBTWEJRQnExRXhsN0JiMVk3MWdHM2JTaGFtc0NGR2pmbFZnRXlFckpkeEpsRkJKclFjdGJmYjBQR2llemhRWDRON0tNOF9rM3htZFViM29MbUR3SVFoR09uMGI1OGxreE1hWUtGZlZFS2JpMTNnVlVYUWR0RkRHU3E1cnFhXzh1cEthaXgxWEt2NUZ3d1dyY040SmFBbXc?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261223T135002Z",
+      "title": "US weekly jobless claims unchanged at historically low levels",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVNwZERYWURaaGhHMFlON2diSW56Yjd5d2pQSGNuTEhkNDFoMzEtYXRxRnJoSmNBamc1eXYtanF5Sk1FSEd2T21kVXlYejdudmp1NjFSV3ZhNXg1MUV5eG9jNmtJQW1yNm5NbkF4c3Fta0ppckh3bTFQMy1HZDJwaU9GRmpvRnJmQjdV?oc=5",
+      "domain": "Yahoo Finance Singapore",
+      "seendate": "20261223T135102Z",
       "date_et": "2026-12-23",
-      "time_et": "08:50",
+      "time_et": "08:51",
       "effect_reported": false,
       "major_catalyst": true,
-      "catalyst_tag": "Inflation",
+      "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Yahoo Finance",
+      "source": "Yahoo Finance Singapore",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -643,6 +673,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "U.S. holiday retail sales rise 5.7% with electronics leading gains",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPem56WWRfZTAzdTljOXhPT2NLWTRIa1ZpQnBqTlBWTl8wRDJMd0Y0YVMyMklBWk5RVVJLNGtBNkpvYXZZSVFNZVdyd25nRGY0dUZMVzFkMHlhVDJGOWFRV2JxbUN1OVVFWDhiZVRJOGpBNndBTV83OGdZanZjcGtBbXNrLXQ3T2NCNlI5czJGNHlrQk5kaWU0Z19FSTV1UDdNTzBvSnEyRzh2anJ4aGxuMDFwYUNhX0NwbnNZ?oc=5",
+      "domain": "Investing.com",
+      "seendate": "20261222T132755Z",
+      "date_et": "2026-12-22",
+      "time_et": "08:27",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Investing.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1112,21 +1157,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "US Housing Starts Fall 7.1% in November as Building Permits Decline More Than Expected",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWURFYWd2RHdEU1RDblhxaGNFQmZUZWRObk5JVno4VWRmOG1hbzJtcmFJTmVsOUNJMVpNeHVMMjlBVUlaajdtbkhsTHJPVGl3Z0gzaHZJaGlKTnkxTzlyTjlnY2dlOXZXdFliODFEY0tlRzY4R2RvWmNZV0F0bTFDc0R1QmFvTVowMHJiQ2Vjdw?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261217T142442Z",
-      "date_et": "2026-12-17",
-      "time_et": "09:24",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Housing / Mortgage",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "US Weekly Jobless Claims Unexpectedly Fall to 181,000, Matching Multi-Decade Low",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWjB0WV9jRTJxcFY5a1lMRFlsLUtwZjNZMlo5WW1vTkpRWXVSYXVDaW56cFNDSUtxUTZSenNOWWVqbG5lOVFXcVE0SWJmR3RvWXVzMGcwYVpTSkVsVGJublgycjdHRGRGck02am9lTWhoT1dUa2drUVJ5NnROLTQ5dnpEblFhZWEyWWgzWDV3alFZMUh2bUZ3eUx4NA?oc=5",
       "domain": "Yahoo Finance",
@@ -1183,6 +1213,21 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US Housing Starts Fall 7.1% in November as Building Permits Decline More Than Expected",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWURFYWd2RHdEU1RDblhxaGNFQmZUZWRObk5JVno4VWRmOG1hbzJtcmFJTmVsOUNJMVpNeHVMMjlBVUlaajdtbkhsTHJPVGl3Z0gzaHZJaGlKTnkxTzlyTjlnY2dlOXZXdFliODFEY0tlRzY4R2RvWmNZV0F0bTFDc0R1QmFvTVowMHJiQ2Vjdw?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261217T080000Z",
+      "date_et": "2026-12-17",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Housing / Mortgage",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1307,6 +1352,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "US Retail Sales Remain Unchanged in November as October Growth Is Revised Higher",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOejVOQm83T05UaE1JaHlqOVpMYTBVWEZfdktmQ2prbjhKVUItYm1zcS1DSFREQWlLTkFsUWJDUmhta2cyVGhmaTF0X1RGd3g5REdPOWtUSnU2bzlJQVhCMmMwVzBnZW9zSXhEblZsdzZkWW5ndjNpZGdFS0tNUExJNUxVMy1BdmRYY3NMOHllOFRHRnpI?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261216T142456Z",
+      "date_et": "2026-12-16",
+      "time_et": "09:24",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "U.S. retail sales unchanged in November amid lower gasoline costs",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUlFCbm53cmIyZ2pwdlhpTzF6Vy1ocWJtZ2FaRk1SZGtXT0ZWX3NwUm8yYXl3S2ZFSTFEdThQbm9nWEtwR1BoMWEzLWJSRHNoMlNGbUJGZkRPWmtXUmItMGxGNTY5TTc0R2pjOEhVVUFSS08wSHRab2dXMkZGRDhfTERCbkZwYi1NQW5HSm1HUzNEdVI1MFE?oc=5",
       "domain": "Yahoo Finance",
@@ -1369,21 +1429,6 @@
     {
       "title": "Retail sales were flat in November, but not for holiday shoppers",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdC1pcEJBdGVRa3FfQTU1MEhONTJtVjl4RnFjX2YwaGlwQzlzZU93V0Q1dEZnb0w1dFlhZEhobjRxS3d2MUNpTThzQWxWVm43THYzS2s1WWx2bnNGb0RyOXNmVl9NWEgxS002el84U3F6eW5LWXFkaG1XSmxVdmRwREpnanltVms2Y1hoSEFzb3owZ1dPdUZhRWFhbjMzZ1lGWklpXzRpVjlzcDZqT2ZZd012SmNjRXdfZ0J3dQ?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261216T080000Z",
-      "date_et": "2026-12-16",
-      "time_et": "03:00",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Consumer",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "US Retail Sales Remain Unchanged in November as October Growth Is Revised Higher",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOejVOQm83T05UaE1JaHlqOVpMYTBVWEZfdktmQ2prbjhKVUItYm1zcS1DSFREQWlLTkFsUWJDUmhta2cyVGhmaTF0X1RGd3g5REdPOWtUSnU2bzlJQVhCMmMwVzBnZW9zSXhEblZsdzZkWW5ndjNpZGdFS0tNUExJNUxVMy1BdmRYY3NMOHllOFRHRnpI?oc=5",
       "domain": "Yahoo Finance",
       "seendate": "20261216T080000Z",
       "date_et": "2026-12-16",
@@ -2113,6 +2158,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "Bureau of Labor Statistics (.gov)",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Here's the inflation breakdown for November 2026 — in one chart",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZllmNTFTbE0xYmFNRFNEUWVfZ2ZMU2UyVnBNYTAzTk5FSFk1RGtFc0JFaGQ4VFpVaEh4YnFpRExoU0hLSEdXUUFuVWd0UG9WZjBoSUFWUjVlbFR3NzlDcmxEMnI4cUlSdEFheHlsM1Mtc2dHMUpabVdpUnJYRzNUTWdQQQ?oc=5",
+      "domain": "CNBC",
+      "seendate": "20261210T080000Z",
+      "date_et": "2026-12-10",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "CNBC",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
