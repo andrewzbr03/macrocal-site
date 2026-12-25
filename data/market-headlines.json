@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-25T01:24:08.887Z",
+  "generated_at": "2026-12-25T08:58:48.368Z",
   "articles": [
+    {
+      "title": "Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3lBX3h0T2t4Q3BfT1Y3OVRpN0RJOFlrZ0t3eHBTcFp6OUlWVDRBeXVYV1kxajYtQlVPbzI2ZEN6ODR3OVRYTFhsUHMyQWxDWjdMbzVnNTBraTVJMFE0d2FrVkZkSEE0cXdWcmdFVW9LUERPS3cxcGM0emdVcFpqdkxiVmpzZ1BCVTZNY0lNU0JxeGpvSDBaeFVFNVZMLUs2QkJMMUdXcjdzVWdUT0hhejkyUW56NmIyMFhkRTdueWU?oc=5",
+      "domain": "Investing.com",
+      "seendate": "20261225T012651Z",
+      "date_et": "2026-12-24",
+      "time_et": "20:26",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
     {
       "title": "UK Stock Market Today: FTSE 100 Futures Advance On Steady US PCE Inflation Data",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1JLVFlnLUJVY3FNa1BOVDVmQkRlLUNkQTgxeVlKei1ycVRvQngwbVlidnJBaVl5c2VreUFuMVd5Q3ZLaVZvRDBzMlFQVnpoNUkyQmlpbEtWcnFUOV8wSW5fTVM1dnQtU2FxcFpHazlqa0hpSGFzRE9BRG9EeTViNnlnbVg0d3NLaGM5Y3ZvQlozY2ZiTXc?oc=5",
@@ -598,6 +613,21 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "U.S. holiday retail sales rise 5.7% with electronics leading gains By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYy05cFFocXZzdHFVRWh0REQ1UVBVVjZkdWlDSmRrdV9CVHlIZUZEekpPTjBFcUhKOHF4MUMtMzZnSC14TmM1S3BjYmNRZGVCV1NQSlNCbHA3WkVlSEpWQlgwYjBwSURJRE9scEpGUDB4SVowMFNzWkdkZ25lTXJoYVRfdFhfM1U4YlBVN3hYVW5Ic0lyNjlka3k1clU0SkdGOGNxX2xFNlRRUGJjaXpjcDg0RE44SGp1dnFneHN2NlU?oc=5",
+      "domain": "Investing.com Nigeria",
+      "seendate": "20261222T150842Z",
+      "date_et": "2026-12-22",
+      "time_et": "10:08",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Investing.com Nigeria",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1307,21 +1337,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "US Retail Sales Remain Unchanged in November as October Growth Is Revised Higher",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOejVOQm83T05UaE1JaHlqOVpMYTBVWEZfdktmQ2prbjhKVUItYm1zcS1DSFREQWlLTkFsUWJDUmhta2cyVGhmaTF0X1RGd3g5REdPOWtUSnU2bzlJQVhCMmMwVzBnZW9zSXhEblZsdzZkWW5ndjNpZGdFS0tNUExJNUxVMy1BdmRYY3NMOHllOFRHRnpI?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261216T142456Z",
-      "date_et": "2026-12-16",
-      "time_et": "09:24",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Consumer",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "U.S. retail sales unchanged in November amid lower gasoline costs",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUlFCbm53cmIyZ2pwdlhpTzF6Vy1ocWJtZ2FaRk1SZGtXT0ZWX3NwUm8yYXl3S2ZFSTFEdThQbm9nWEtwR1BoMWEzLWJSRHNoMlNGbUJGZkRPWmtXUmItMGxGNTY5TTc0R2pjOEhVVUFSS08wSHRab2dXMkZGRDhfTERCbkZwYi1NQW5HSm1HUzNEdVI1MFE?oc=5",
       "domain": "Yahoo Finance",
@@ -1363,6 +1378,21 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US Retail Sales Remain Unchanged in November as October Growth Is Revised Higher",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOejVOQm83T05UaE1JaHlqOVpMYTBVWEZfdktmQ2prbjhKVUItYm1zcS1DSFREQWlLTkFsUWJDUmhta2cyVGhmaTF0X1RGd3g5REdPOWtUSnU2bzlJQVhCMmMwVzBnZW9zSXhEblZsdzZkWW5ndjNpZGdFS0tNUExJNUxVMy1BdmRYY3NMOHllOFRHRnpI?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261216T080000Z",
+      "date_et": "2026-12-16",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -2387,21 +2417,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley's Caron",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRGUtSC1HV1h5Q3VpcXl2RVVQcGtuenVmejZYZEpDZWlNUDZXbWxsSmZVQzEtZE8wZU9RN3ppZDU2UXlFY0Jfc0R5bTFPaVd1OVVhN0Y4LWswdk1hcjRGNFZ6b05RT3pYWldTUFp0MTk1SDBFLWx0OGpDVWlFN3dXQQ?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261207T222829Z",
-      "date_et": "2026-12-07",
-      "time_et": "17:28",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Growth / Demand",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "Oil settles down almost 2% on mixed supply outlook",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
       "domain": "Reuters",
@@ -2459,6 +2474,21 @@
       "provider": "Publisher RSS",
       "source": "marketwatch.com",
       "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley's Caron",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRGUtSC1HV1h5Q3VpcXl2RVVQcGtuenVmejZYZEpDZWlNUDZXbWxsSmZVQzEtZE8wZU9RN3ppZDU2UXlFY0Jfc0R5bTFPaVd1OVVhN0Y4LWswdk1hcjRGNFZ6b05RT3pYWldTUFp0MTk1SDBFLWx0OGpDVWlFN3dXQQ?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261207T080000Z",
+      "date_et": "2026-12-07",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Growth / Demand",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
       "timestamp_type": "published"
     },
     {
@@ -4364,6 +4394,21 @@
       "provider": "Publisher RSS",
       "source": "marketwatch.com",
       "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NSWxpaE11NGM5bmJJZDg3bnNtRUFOc2VwMlliU2o1RF9XNUpFb2tieGYyY2w4SUNVeGhlNHp0bjBfVTdLS0hiRUNuaGxDamJNQXU2WENQMXZWV2N6bG5zcDNmOENtM0NEeUJ2NWk1UE1YbDdvZjNySNIBfkFVX3lxTE1ydHR1ZWNxTmhYNEJ2TEJ3SFNZb1ZJYVpGR0V4MGJkWFZYMmV3SVhjU2UxM09OLWF3Z3FRWDVMZ09Kd0NZYlpVUnZGdDJVeVAxLVkxR0U3aXgtV0NRaGg3OFRaNjdWR2hKUHlaQXZJN0h0M0xkUHVZV2RnRzdXZw?oc=5",
+      "domain": "CNBC",
+      "seendate": "20261126T080000Z",
+      "date_et": "2026-11-26",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Growth / Demand",
+      "provider": "Google News",
+      "source": "CNBC",
+      "link_type": "google_news",
       "timestamp_type": "published"
     },
     {
