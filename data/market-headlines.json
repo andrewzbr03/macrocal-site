@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:19:36.239Z",
+  "generated_at": "2026-12-26T09:52:50.085Z",
   "articles": [
     {
       "title": "Jobs report shows hiring accelerated in October - ABC News",
@@ -692,6 +692,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Mastercard SpendingPulse: U.S. Holiday Retail Sales Rise 5.7%, Fueled by Strong Tech Spending",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXp4WkM2ZmdGOUFSMlRtX0VIODQwOV93TllmN2d0WEVyQnY0RjkzaklMOGR5RzY4N1dXTkZqbF9mMU9IYkFQMmRZd05sZi1XX3lIQlM1WW13ekRXSmlWdWNxc2E5WUp2cXV3QmhITmhBOVlGa1hmSExlWmgzdWFqOGpLS3g2ZnpLMnR5aHpnMk9tYjhUQlNTeENrUFBDSWh6?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261222T131100Z",
+      "date_et": "2026-12-22",
+      "time_et": "08:11",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "Visa Report: Holiday Retail Sales Up 5 Percent",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdVFpeF9xS3l4bi1Oc3lwbXpnU1J2N1p3Vmw4QjQ3V0QybnpBcmdvSUx0cmxEbmdqTTZQNWo4TjNrenl0eUdvMWQtZE00X2R3a1h4NUFxek9EM3FBbFVDelZEUllJRkxhVVVtOWN3cXV1ekc0Z1A5WE91RDVSZ2htUU95YThSNmxp?oc=5",
       "domain": "Yahoo Finance Singapore",
@@ -1307,17 +1322,17 @@
       "timestamp_type": "published"
     },
     {
-      "title": "US retail sales remain unchanged in November",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeEN5ZTdBUGlaTUo3NzdaOXBDdHUtQjN1bEZ0UTFjVDVsT0Z3ZDB2MnQwcm52WUpGMl9Zc0M4RzJ2MXdRbkthbkNXU3ZJeHBXbTlid2o5NTNHQktvTTdqQnMtanA0RktoT0x4WkprdXNuU3Y1UE5lNnpkZDJIRXpXbVl4TTdyd0NwNEk0dWJkVXR2RzZ0?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261216T170329Z",
+      "title": "What are U.S. retail sales revealing about the economy?",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMG1EVUdOTU5vMWppNzFNY2lpMUVuYUNZb2V3YXZqTE53b2xJWVp2QVBZQWhHV1dlVG0tY1JSOUJ4cC12VjhDc3JEOEZWX2ZpaXREMEpRR3g3VUQtaHl1RldsaVMzODM2MmtlTFIwMHhrTW5vVnlvYWNiSTRpZFZnbG9zaEYzcmFQclpaZ1dZN3VjSkRIVE8taGoyeTRQZnh1QXRqUHp2RGNCY2NoQ0Q4Q0wxbHFiSDZ4Y1VCWA?oc=5",
+      "domain": "BNN Bloomberg",
+      "seendate": "20261216T165638Z",
       "date_et": "2026-12-16",
-      "time_et": "12:03",
+      "time_et": "11:56",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
       "provider": "Google News",
-      "source": "Yahoo Finance",
+      "source": "BNN Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1333,6 +1348,21 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "Yahoo Finance Singapore",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US retail sales stall in November, but shoppers keep spending on clothes and electronics",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1d5MDNnV1YxYWVQcVpSMGM0ZVBabk1XSFVPdS1WdmNSdWxJXy1lSnBEX251Q2RHWDhYMWJleEtDbFVyNjhuMjZVMkNUanNsM0NLQjM3ZS1aS2JQczU3THZCaEViM0EybFNoTzhRRTZZbGZiaHFGWkstdGtMN21rQWh3TmFsWlJ2RF9haXBnVWFsQTVVeUFaa1pxWEFyNE3SAaQBQVVfeXFMTi1Yb0NVQVVsM3N3akUwcF9DdXFJTEctOWpXcEpWQXhjNGlBdVFudWJibjVlbDFsLW9yeFE0WmxvLTVuQ3NMc0RQNm40UUd0aE1weDdnTzhvdURGWVJKZWdMeE5PZHVITTNGS3Z5VHBZeS1KVnZTVXNuVUZhRFRVVXQtRVl1QmREdWVNUElPNGoyekZfRHlqVkVLeGFFVVpES2lRdk4?oc=5",
+      "domain": "CNBC TV18",
+      "seendate": "20261216T151043Z",
+      "date_et": "2026-12-16",
+      "time_et": "10:10",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "CNBC TV18",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1378,6 +1408,21 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US retail sales remain unchanged in November",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeEN5ZTdBUGlaTUo3NzdaOXBDdHUtQjN1bEZ0UTFjVDVsT0Z3ZDB2MnQwcm52WUpGMl9Zc0M4RzJ2MXdRbkthbkNXU3ZJeHBXbTlid2o5NTNHQktvTTdqQnMtanA0RktoT0x4WkprdXNuU3Y1UE5lNnpkZDJIRXpXbVl4TTdyd0NwNEk0dWJkVXR2RzZ0?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261216T080000Z",
+      "date_et": "2026-12-16",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
