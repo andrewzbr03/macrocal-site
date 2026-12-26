@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:20:40.563Z",
+  "generated_at": "2026-12-26T20:51:29.472Z",
   "articles": [
     {
       "title": "Jobs report shows hiring accelerated in October - ABC News",
@@ -86,6 +86,21 @@
       "effect_reported": true,
       "major_catalyst": false,
       "catalyst_tag": "Market move",
+      "provider": "Google News",
+      "source": "Bloomberg.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+      "domain": "Bloomberg.com",
+      "seendate": "20261223T214057Z",
+      "date_et": "2026-12-23",
+      "time_et": "16:40",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "Bloomberg.com",
       "link_type": "google_news",
@@ -509,21 +524,6 @@
       "provider": "Publisher RSS",
       "source": "marketwatch.com",
       "link_type": "publisher",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
-      "domain": "Bloomberg.com",
-      "seendate": "20261222T220538Z",
-      "date_et": "2026-12-22",
-      "time_et": "17:05",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Inflation",
-      "provider": "Google News",
-      "source": "Bloomberg.com",
-      "link_type": "google_news",
       "timestamp_type": "published"
     },
     {
@@ -1325,9 +1325,9 @@
       "title": "Watch US Housing Starts Fall as High Mortgage Rates Dampen Demand",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkREdXlod0RvaDJqc2Z6cFNkU3I4Q2tZaWtqRTlveFJBVC1BaFJpNXE0WDVrMGdUZUR1TlFvVl8tdjFMYnlCdDYxVDR5N3l6RXMtUTg3aGFsSVd1LW9feXpCaDVPMmw4QTUwMTg2emY3VFgwMUlFOFp5TEgydXQ1cm9ldVBEVnR6YkpfSEtrUzZvUklETG1xVElaYmphaWRFOFFLaWY1UQ?oc=5",
       "domain": "Bloomberg.com",
-      "seendate": "20261217T000000Z",
-      "date_et": "2026-12-16",
-      "time_et": "19:00",
+      "seendate": "20261217T080000Z",
+      "date_et": "2026-12-17",
+      "time_et": "03:00",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Housing / Mortgage",
