@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-25T21:56:55.553Z",
+  "generated_at": "2026-12-26T02:19:36.239Z",
   "articles": [
+    {
+      "title": "Jobs report shows hiring accelerated in October - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmQ5Q1NmVjFvcUhnc1ZWa1ZYWE5fRjR1UjN0TGJmaFhLSjBiQ3hOYmhLNk1sRzJHcFNFcjZneS13NWlWdTIycmZwalRRSXpzLTktR0Q0NUhqdmU2Qkh4MnhHa1RkZjc0bks5a1d6eDJQbmtnbVh1QlVEU2hrRlFtcFZFZ2dGRG01aERMakNyNWFyRnY1d2dMeXQxVmVIM1dGZGZF0gGoAUFVX3lxTE5jZF9CMjZjVEZEdm5JZjh2dFlmUHIwWGVlZW9vdDdMQUt6S3hlUE5qaW5iRkNxTWhSM2cyYTRlbjBrWFZFZGFXbG1sbnVSZmRPaGRMMzZOaWtnUVVOeWF4blhUUGs5VVo4RWpiVGR1YjRvY1N6eVRjNDNqLVJ3ekVVcHcwNE0xcjEyb21OcjRTLTRzRnFIajZ3YmVGS3BBLTBPSklic1QxQg?oc=5",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "seendate": "20261225T112035Z",
+      "date_et": "2026-12-25",
+      "time_et": "06:20",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
     {
       "title": "AI economic impact on US GDP growth forecasts",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcXZCWnlXYjJqMnJRckJ4YXVBNUdvVTZtU1R4eXdBY1l2YW5jNWJMNHA1RXVrdDNhcFZ3VVQwU3pvS01XdVFiR3NiZUx4QkhSWWFudmdBTzRIUXZuTDNqY1lZWFduMnZYV2VYRWhxdldnX1RVU3R1YU9nSkpGbmc2TXExSQ?oc=5",
@@ -418,21 +433,6 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "Investing.com",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Jobs report shows hiring accelerated in October - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmQ5Q1NmVjFvcUhnc1ZWa1ZYWE5fRjR1UjN0TGJmaFhLSjBiQ3hOYmhLNk1sRzJHcFNFcjZneS13NWlWdTIycmZwalRRSXpzLTktR0Q0NUhqdmU2Qkh4MnhHa1RkZjc0bks5a1d6eDJQbmtnbVh1QlVEU2hrRlFtcFZFZ2dGRG01aERMakNyNWFyRnY1d2dMeXQxVmVIM1dGZGZF0gGoAUFVX3lxTE5jZF9CMjZjVEZEdm5JZjh2dFlmUHIwWGVlZW9vdDdMQUt6S3hlUE5qaW5iRkNxTWhSM2cyYTRlbjBrWFZFZGFXbG1sbnVSZmRPaGRMMzZOaWtnUVVOeWF4blhUUGs5VVo4RWpiVGR1YjRvY1N6eVRjNDNqLVJ3ekVVcHcwNE0xcjEyb21OcjRTLTRzRnFIajZ3YmVGS3BBLTBPSklic1QxQg?oc=5",
-      "domain": "ABC News - Breaking News, Latest News and Videos",
-      "seendate": "20261223T020400Z",
-      "date_et": "2026-12-22",
-      "time_et": "21:04",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "ABC News - Breaking News, Latest News and Videos",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1337,36 +1337,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "Watch US Nov. Retail Sales Flat But Spending Is Resilient",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDAwUS1nSjNYSllaQWdrdmFKV093VFBsUHVpZ1RvTU1iVWV1OWoxYWdYWmhoeF80eHA3OGREZUpIekNvYlUzRTJVMGRCTi1zN25ONWNqN09RZ0VILUtMYkpjc180Vm1KVXdaYUhPSTZDcGZXZzJoNzF2QUk2WFg0aVZsZW1LZkxfMzhHOWdhU094LTN1Y1JPZGtRbjJGNU9QVzNfSWFYQVg?oc=5",
-      "domain": "Bloomberg.com",
-      "seendate": "20261216T142944Z",
-      "date_et": "2026-12-16",
-      "time_et": "09:29",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Consumer",
-      "provider": "Google News",
-      "source": "Bloomberg.com",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "US Retail Sales Remain Unchanged in November as October Growth Is Revised Higher",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOejVOQm83T05UaE1JaHlqOVpMYTBVWEZfdktmQ2prbjhKVUItYm1zcS1DSFREQWlLTkFsUWJDUmhta2cyVGhmaTF0X1RGd3g5REdPOWtUSnU2bzlJQVhCMmMwVzBnZW9zSXhEblZsdzZkWW5ndjNpZGdFS0tNUExJNUxVMy1BdmRYY3NMOHllOFRHRnpI?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261216T142456Z",
-      "date_et": "2026-12-16",
-      "time_et": "09:24",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Consumer",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "U.S. retail sales unchanged in November amid lower gasoline costs",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUlFCbm53cmIyZ2pwdlhpTzF6Vy1ocWJtZ2FaRk1SZGtXT0ZWX3NwUm8yYXl3S2ZFSTFEdThQbm9nWEtwR1BoMWEzLWJSRHNoMlNGbUJGZkRPWmtXUmItMGxGNTY5TTc0R2pjOEhVVUFSS08wSHRab2dXMkZGRDhfTERCbkZwYi1NQW5HSm1HUzNEdVI1MFE?oc=5",
       "domain": "Yahoo Finance",
@@ -1408,6 +1378,36 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Watch US Nov. Retail Sales Flat But Spending Is Resilient",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDAwUS1nSjNYSllaQWdrdmFKV093VFBsUHVpZ1RvTU1iVWV1OWoxYWdYWmhoeF80eHA3OGREZUpIekNvYlUzRTJVMGRCTi1zN25ONWNqN09RZ0VILUtMYkpjc180Vm1KVXdaYUhPSTZDcGZXZzJoNzF2QUk2WFg0aVZsZW1LZkxfMzhHOWdhU094LTN1Y1JPZGtRbjJGNU9QVzNfSWFYQVg?oc=5",
+      "domain": "Bloomberg.com",
+      "seendate": "20261216T080000Z",
+      "date_et": "2026-12-16",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Bloomberg.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US Retail Sales Remain Unchanged in November as October Growth Is Revised Higher",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOejVOQm83T05UaE1JaHlqOVpMYTBVWEZfdktmQ2prbjhKVUItYm1zcS1DSFREQWlLTkFsUWJDUmhta2cyVGhmaTF0X1RGd3g5REdPOWtUSnU2bzlJQVhCMmMwVzBnZW9zSXhEblZsdzZkWW5ndjNpZGdFS0tNUExJNUxVMy1BdmRYY3NMOHllOFRHRnpI?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261216T080000Z",
+      "date_et": "2026-12-16",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
