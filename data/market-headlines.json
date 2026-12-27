@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T14:31:17.458Z",
+  "generated_at": "2026-12-27T19:43:17.910Z",
   "articles": [
     {
       "title": "Jobs report shows hiring accelerated in October - ABC News",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmQ5Q1NmVjFvcUhnc1ZWa1ZYWE5fRjR1UjN0TGJmaFhLSjBiQ3hOYmhLNk1sRzJHcFNFcjZneS13NWlWdTIycmZwalRRSXpzLTktR0Q0NUhqdmU2Qkh4MnhHa1RkZjc0bks5a1d6eDJQbmtnbVh1QlVEU2hrRlFtcFZFZ2dGRG01aERMakNyNWFyRnY1d2dMeXQxVmVIM1dGZGZF0gGoAUFVX3lxTE5jZF9CMjZjVEZEdm5JZjh2dFlmUHIwWGVlZW9vdDdMQUt6S3hlUE5qaW5iRkNxTWhSM2cyYTRlbjBrWFZFZGFXbG1sbnVSZmRPaGRMMzZOaWtnUVVOeWF4blhUUGs5VVo4RWpiVGR1YjRvY1N6eVRjNDNqLVJ3ekVVcHcwNE0xcjEyb21OcjRTLTRzRnFIajZ3YmVGS3BBLTBPSklic1QxQg?oc=5",
       "domain": "ABC News - Breaking News, Latest News and Videos",
-      "seendate": "20261225T112035Z",
+      "seendate": "20261225T172133Z",
       "date_et": "2026-12-25",
-      "time_et": "06:20",
+      "time_et": "12:21",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Labor",
@@ -467,6 +467,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Affirm Founder Max Levchin Says ‘Buy Now, Pay Later’ Can Survive Inflation",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcThxdGRqczZDeFNPUWtneHE0RnI5Z19nWnk1Y1N2QmxZdlNUaUpEYTRfLXNDY0JnNGtPQzFmc29RVWZEdnpodThGYzV2clMyeVhOeXd4Vm5QN04yV2ZqdUpVX1FVT1U5U0Fhd0E4WkY3UnNDbWpSVkJMVmx0Mno4c2JCQW04cjNDejRxdEtCN2lLS1ZqdldqZEt5cTlXTUFsSUtsSk56NklDTGY3M29wdVdya1NuZEIzOTVtOW1Yaw?oc=5",
+      "domain": "Bloomberg.com",
+      "seendate": "20261223T110032Z",
+      "date_et": "2026-12-23",
+      "time_et": "06:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Bloomberg.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTZmRkWnkydXhJSGlzVzMydEpueU9KZ0E5NUtVcnNvb3FpLTdkbG1yRU8xVE5QNXRKSzhoZThCY2hicUFvNGZnaTBERmV6LUx1Ty1MUmhZVkJPYWRTOGRtRUJCMGF3N19hSnZleGU4UdIBdEFVX3lxTE5KZ2xXSVhfaXhNV05UOWtUSE5lVGJUVzhiZVFkLVBqYXMxeDZwNmlScjZaZ2dFNVNmUDh4Z0tlYU1fM0EzTFFuY3dGX1ZFTW5LR3hDWGdlSlN6bFdDWXJUWEhaZy1TU1k4TmlZNGJrRHNYRFdz?oc=5",
       "domain": "CNBC",
@@ -617,6 +632,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "US consumer confidence falls in December as midterm elections euphoria fizzles",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2w1UDJnempaZzh0b1pkSG52ZkhyX1BkZGVTbWdsbHpCblEzOEl0NWV5aUVpSk5TaWlmTDBfZUJCcEhVa3E5dUJnU1cySnFZVjZzbEFrVVAtUWJmVU5obTNCMWtXeW5KbENscGRjWGljcGhOYnpCQWlmTjNGZUZpMk1kQUhhcXdNazJuSGd4N2dtQldxWDNfbGJ0RQ?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261222T180255Z",
+      "date_et": "2026-12-22",
+      "time_et": "13:02",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "Post-midterms consumer confidence tumbles in December",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84OUhsb19BY2d3NmI0clNabUc0S0xfN1lGV3MzclY3Sk5RU3NVYVRfUlhNb2tmaXM1UlJUMXotbm9JSkF1VVlPVW8wVFU3Y1lOQkJxSkE5VmpkZThXYUhOQkM1UkFvLVdzTm9USk4zZmpMWGJDRTAzS3lJWQ?oc=5",
       "domain": "Axios",
@@ -703,6 +733,21 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "Investing.com Nigeria",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "U.S. consumer confidence slips in December, Conference Board survey shows",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZmhVVm9wYzVIc09iOWFoSWlJYXRFd1IzVFQ2amxFVXE2aU9IQVdENWt3dDBrWmFlMjQtQ1dqY3M2RU14OU5ZQkJEbmFxMzZnNUI3RkJJS3pWZlJxNnJ3eExncjBJVXVGX2xRVWhvUllOR1lzemRxQUpXNE5OekhOZ05CUnhqNTZocjV3TEZvWWZoVWtHV2tTRGRqalJZTWxZamV5cktDRElRZlk4Ml9XRXlVeXdGLXBjNktfM1lNa3pKWjZRYzI4?oc=5",
+      "domain": "Investing.com Australia",
+      "seendate": "20261222T153151Z",
+      "date_et": "2026-12-22",
+      "time_et": "10:31",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Investing.com Australia",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1217,21 +1262,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "US Jobless Claims Drop to 1960s Levels Amid Cyberattacks",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVktBYzY4VXI2c0pMMkR1NUE1VllRc3Q4dEFnckFwRGJwNC1GdlY5SG50TDRkVlUzVWxLMV8teUJLWTNwbzlVai1wbWRTMlNnWlpxQVZ4SWVhNU5NUmRyMXVJRXU5MmhBR2hUZEFYemk2VllYSG1HS2QtNDd5T1dtVlpoaDVJYm9hMjlwT0FPM25zSWw1V21uRWtWdUp5THNHQ3F3amgyY3lwcTE3YXRWVkxKaGhZdw?oc=5",
-      "domain": "Bloomberg.com",
-      "seendate": "20261217T140921Z",
-      "date_et": "2026-12-17",
-      "time_et": "09:09",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "Bloomberg.com",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "US weekly jobless claims lowest in more than 57 years",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcFFEOHV6UFNOQThSSGp4dXRtMkJIQjRFX3A0b3c1R2Jadm1rTzZaeENFcGFVQWpvd0RMaWREaWgtcVBmVW50MEw0bXhIWWs2OHFYaFNJNVRHMFVmd0pyRnpuSFZwTkdCc0JWMy0tME43V0xyUFJsRjllRi1lSG5kREpiaDFYbVB0WE9Leno5WHhXRjg?oc=5",
       "domain": "Yahoo Finance",
@@ -1258,6 +1288,21 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US Jobless Claims Drop to 1960s Levels Amid Cyberattacks",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVktBYzY4VXI2c0pMMkR1NUE1VllRc3Q4dEFnckFwRGJwNC1GdlY5SG50TDRkVlUzVWxLMV8teUJLWTNwbzlVai1wbWRTMlNnWlpxQVZ4SWVhNU5NUmRyMXVJRXU5MmhBR2hUZEFYemk2VllYSG1HS2QtNDd5T1dtVlpoaDVJYm9hMjlwT0FPM25zSWw1V21uRWtWdUp5THNHQ3F3amgyY3lwcTE3YXRWVkxKaGhZdw?oc=5",
+      "domain": "Bloomberg.com",
+      "seendate": "20261217T080000Z",
+      "date_et": "2026-12-17",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
