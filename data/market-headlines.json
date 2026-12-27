@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:43:17.910Z",
+  "generated_at": "2026-12-27T23:49:22.776Z",
   "articles": [
     {
       "title": "Jobs report shows hiring accelerated in October - ABC News",
@@ -1109,6 +1109,21 @@
       "provider": "Publisher RSS",
       "source": "marketwatch.com",
       "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Loonie rises on better-than-expected retail sales, but set for a weekly loss",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXdraTZtVDA0aFdvNklYS0JVVVQ3bXlKZzd5ZUxTVE56MjJoZXN2dGxEcVlxN0tKZ2MtdlpYYWlTcFFtVWdYbDdIamdFVlRvWENTX29CbDhKbHFnV0pYSHl0YnhIMDdCVDV6Wm9IT2ppdlB2VjljbVlraHBuQnhjN0o5MGppTlhNZEhIVjJLQjF6NDVKamE1SXh6eUhTRHFBVXJPV1NDUGotWW0tbTdGbjdPeXh6Z1NZWmQ3eExTWmQ?oc=5",
+      "domain": "Investing.com",
+      "seendate": "20261218T202145Z",
+      "date_et": "2026-12-18",
+      "time_et": "15:21",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Investing.com",
+      "link_type": "google_news",
       "timestamp_type": "published"
     },
     {
