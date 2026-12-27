@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:10:34.083Z",
+  "generated_at": "2026-12-27T14:31:17.458Z",
   "articles": [
     {
       "title": "Jobs report shows hiring accelerated in October - ABC News",
@@ -3992,21 +3992,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "Hong Kong October retail sales up 0.3% from a year earlier, smallest in 18 months",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWFmNTJiMGNmN3M0VjFTMmt4ZVRpM3BFcm9sOS1RZWZRbEFXSlBkNU5MRlpnME9JNkwzQVFVYldTMmczbUYtbjJ0Q0dVUFFTblo5aTBQYmt4aXFYN0JYYzNXWXlxTVFCUS1CNHZIaGZuU1lqWWo5ZnlyRmktNjAtRE83SGJSUS1GZ1FKTFNwdTl4Zw?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261201T093203Z",
-      "date_et": "2026-12-01",
-      "time_et": "04:32",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Consumer",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "Treasury yields inch higher as investors await jobs data",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhelhFdjlXa1NFVEY5Z0tMRXVHQVljVlBQVm95TDFtTzAtWExwS3pSMkc0Q3NueDRyNTV0RWV6WUhmcllKd00zNWx3alIxbFlaRjlkSmVZTjZuSi1aNzNuYUtzWnRFWGdCbjBVdWMxY9IBdEFVX3lxTE1VdkZTeVpqdzByNjZrcVJSVWozUHF6WDZOUF9MeDFGd0tSczJOaFZMeFlxell2UUNfYVIyY0N5b0hJSlk0WUhEb1hQVUdwdEV3TnFTV1FPUnRfZVJTem9NaWhoeTVTSjRaVzl0dm11TS1VSHBi?oc=5",
       "domain": "CNBC",
@@ -4018,6 +4003,21 @@
       "catalyst_tag": "Fed / Rates",
       "provider": "Google News",
       "source": "CNBC",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Hong Kong October retail sales up 0.3% from a year earlier, smallest in 18 months",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWFmNTJiMGNmN3M0VjFTMmt4ZVRpM3BFcm9sOS1RZWZRbEFXSlBkNU5MRlpnME9JNkwzQVFVYldTMmczbUYtbjJ0Q0dVUFFTblo5aTBQYmt4aXFYN0JYYzNXWXlxTVFCUS1CNHZIaGZuU1lqWWo5ZnlyRmktNjAtRE83SGJSUS1GZ1FKTFNwdTl4Zw?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261201T080000Z",
+      "date_et": "2026-12-01",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
