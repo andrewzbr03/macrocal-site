@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:43:10.585Z",
+  "generated_at": "2026-12-27T07:10:34.083Z",
   "articles": [
     {
       "title": "Jobs report shows hiring accelerated in October - ABC News",
@@ -1142,21 +1142,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "Malaysia CPI inflation holds at 1.9% in November",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzFSYmFQeEdrVzB3U0lTVTAyMHZ0d25wYi1Lb3c5ajhnQm0wSS14eHJGOTNjaFVJeWVKRTdxOS1pemZKdkV2R3NvLTBiMzNxcFcxRll1akJMc0dKeFk0Umk0cmt1RlV3X2h0TjNtMFJscHhmQ2s2clRIdWdMSkRpT0REaU1zWlFyeWhPZ2l1UFV3UQ?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261218T063400Z",
-      "date_et": "2026-12-18",
-      "time_et": "01:34",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Inflation",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0ZKVTNqcjZhVzM4aTJTQS1LaXhFSjVJZTZsWVQ1Y3BoUVd4TXBRTE13YTg4eFVZMW5hajlpZnhBaTZ0dExzY1NVRXB3VEdRc0Z5SmRBOGhNNFRqVFZjLWptR1lRR25qNVN1UVFNc3gxX3VqZG1mc09LMGlVNGRsVFlyTUJMNFZPajdDRm9aUGNtWVBKU2NxMUhBOG45QQ?oc=5",
       "domain": "Reuters",
@@ -1168,21 +1153,6 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "Reuters",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNTE0bEFyOGpZOFB1WjhKNUpiNkZBbHlJeTh4c1BBVkstNERZTkNmWWtoSk1pckNDZTdQXzVaTkM2d1hEbXBtXzd2b2xZZTJYM2VzX3dZdTFxbzdQSlhiWlRxQkNPRDI4U0FFWjFHSThjaGM2UnB4MThGU0w0QjAzRUFHYW1MOEJ1bnlXMkRBQ1Q?oc=5",
-      "domain": "Yahoo Finance",
-      "seendate": "20261217T192124Z",
-      "date_et": "2026-12-17",
-      "time_et": "14:21",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Labor",
-      "provider": "Google News",
-      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1288,6 +1258,36 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Malaysia CPI inflation holds at 1.9% in November",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzFSYmFQeEdrVzB3U0lTVTAyMHZ0d25wYi1Lb3c5ajhnQm0wSS14eHJGOTNjaFVJeWVKRTdxOS1pemZKdkV2R3NvLTBiMzNxcFcxRll1akJMc0dKeFk0Umk0cmt1RlV3X2h0TjNtMFJscHhmQ2s2clRIdWdMSkRpT0REaU1zWlFyeWhPZ2l1UFV3UQ?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261217T080000Z",
+      "date_et": "2026-12-17",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNTE0bEFyOGpZOFB1WjhKNUpiNkZBbHlJeTh4c1BBVkstNERZTkNmWWtoSk1pckNDZTdQXzVaTkM2d1hEbXBtXzd2b2xZZTJYM2VzX3dZdTFxbzdQSlhiWlRxQkNPRDI4U0FFWjFHSThjaGM2UnB4MThGU0w0QjAzRUFHYW1MOEJ1bnlXMkRBQ1Q?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261217T080000Z",
+      "date_et": "2026-12-17",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Labor",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
