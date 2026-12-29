@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:29:59.852Z",
+  "generated_at": "2026-12-29T17:57:44.166Z",
   "articles": [
     {
       "title": "Trump calls the Fed America&#x2019;s biggest enemy. Here&#x2019;s why &#x2014; and why he can&#x2019;t stop rate hikes.",
@@ -827,6 +827,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "U.S. consumer confidence slips in December, Conference Board survey shows",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONzlQczgwTU1pVFZXaFFCSWtyQUY3TzV3MFRsejV1eXZWS3BtQWhPaEJqeC1MVGFQd05zRnRGeUN2bll5SkJvTVN3NFkxbUhRemtmbU1uNS02QUR6MXVkXzNYanVBdi1JRlpvQjM5UnI1TmNVX25lcFE3NUVrckw2Y0ZTcXowdDl6ZXhWRzJSZk5zcXczVGhuSmNR?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261222T154222Z",
+      "date_et": "2026-12-22",
+      "time_et": "10:42",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "US Consumer Confidence",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa0MtTHkzWjJlWmVtSmZxNE5tZkFVRF9jendySlZSYnU5cHIyMEJVV2NDOHRERG1sM3VUN1ZnTVBKZy1YNmV1RnlXT0tQTkNwcGtpY0RnamNRRWJVZmc0WktQQjlNRlRlOWM0OVE5RzBhNWpzRGwtZkNCZ0RNS3pnNnRadzJuQWVpR1hoSVlhRXoxZw?oc=5",
       "domain": "The Conference Board",
@@ -1577,21 +1592,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "What are U.S. retail sales revealing about the economy?",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMG1EVUdOTU5vMWppNzFNY2lpMUVuYUNZb2V3YXZqTE53b2xJWVp2QVBZQWhHV1dlVG0tY1JSOUJ4cC12VjhDc3JEOEZWX2ZpaXREMEpRR3g3VUQtaHl1RldsaVMzODM2MmtlTFIwMHhrTW5vVnlvYWNiSTRpZFZnbG9zaEYzcmFQclpaZ1dZN3VjSkRIVE8taGoyeTRQZnh1QXRqUHp2RGNCY2NoQ0Q4Q0wxbHFiSDZ4Y1VCWA?oc=5",
-      "domain": "BNN Bloomberg",
-      "seendate": "20261216T165638Z",
-      "date_et": "2026-12-16",
-      "time_et": "11:56",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Consumer",
-      "provider": "Google News",
-      "source": "BNN Bloomberg",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "Retail Sales Rise 6.2% With the Start of Holiday Selling in November",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfcEdmWG5na0I0aUM2RDZxb213cHgzQjhLenpGbU9FMTlITmROVGo4djBJTjlFMVUzWjJkZldJX2ZyU3ctUEc2U2g5SkFyU1NEUmhPc3NqeEFmX2JvcEdYVG1fUzl2RjhYLUJxczRtSkV3VDJra0xmMzJ3?oc=5",
       "domain": "Yahoo Finance Singapore",
@@ -1667,6 +1667,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "What are U.S. retail sales revealing about the economy?",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMG1EVUdOTU5vMWppNzFNY2lpMUVuYUNZb2V3YXZqTE53b2xJWVp2QVBZQWhHV1dlVG0tY1JSOUJ4cC12VjhDc3JEOEZWX2ZpaXREMEpRR3g3VUQtaHl1RldsaVMzODM2MmtlTFIwMHhrTW5vVnlvYWNiSTRpZFZnbG9zaEYzcmFQclpaZ1dZN3VjSkRIVE8taGoyeTRQZnh1QXRqUHp2RGNCY2NoQ0Q4Q0wxbHFiSDZ4Y1VCWA?oc=5",
+      "domain": "BNN Bloomberg",
+      "seendate": "20261216T080000Z",
+      "date_et": "2026-12-16",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "BNN Bloomberg",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "US retail sales remain unchanged in November",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeEN5ZTdBUGlaTUo3NzdaOXBDdHUtQjN1bEZ0UTFjVDVsT0Z3ZDB2MnQwcm52WUpGMl9Zc0M4RzJ2MXdRbkthbkNXU3ZJeHBXbTlid2o5NTNHQktvTTdqQnMtanA0RktoT0x4WkprdXNuU3Y1UE5lNnpkZDJIRXpXbVl4TTdyd0NwNEk0dWJkVXR2RzZ0?oc=5",
       "domain": "Yahoo Finance",
@@ -1714,7 +1729,7 @@
     {
       "title": "US Retail Sales Flat as Cheaper Gasoline Offsets Broad Gains",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1gxOElfb1VTNXJKb19VYnY3NXlVUUwwNXprTkxNanEzY2RMVjllQWZqTmNqQXJwWDNvSnZFVmFkVDBzWkxGb3Y1N3puMWpBbXJnSkxJS0pOaGh3emQ3N1pYN0lJNVk1bURtMHpiZ2lUN19ncUQzaFJUODdHT1VLQzdqQmNhRFJBazU0eV9ueUgzYzM3V2RDdHBmc3NLbXl4SGkzQ0lhNGs1Z250ZUNwNlRR?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261216T080000Z",
       "date_et": "2026-12-16",
       "time_et": "03:00",
@@ -1722,7 +1737,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -2747,6 +2762,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "China CPI inflation cools as expected in Nov, PPI growth slows",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEtEUzBrZDRYSkdxMW1NUEQ1UGMxYUZUTVhVQ0tWeVFBOHRfd0hGRTVWTHN2T1R5VFNlbnJPWnI0TzBiQ01VQ25kbzR3NUZWTURtczRDRjJLNnprZXMwY3RRYzcxZ0t5bUFhajFGcEJBU2dwZm5jMlpSTXJZOTRsWTVWTXhESnpQU0FxSk9WOWs4WGdCQUdzVy1JMlN4UlBDQXRhRjQyNVF2dW8xQTlwdkFkN3dKM3Y2S2paYQ?oc=5",
+      "domain": "Investing.com",
+      "seendate": "20261208T080000Z",
+      "date_et": "2026-12-08",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
       "domain": "Reuters",
@@ -3568,6 +3598,21 @@
       "catalyst_tag": "Labor",
       "provider": "Google News",
       "source": "AP News",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Thailand CPI inflation cools in Nov but stays above c.bank target",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlZwak9TeGROdUFqd1FyRk5jN0d2MjYzU08yX2REOUVFYlZFTk1INDRrUUxVcHJpM3BrcnhRM2lPX1I5T2J4WGhzQ1pjVHdkTm9xQ0lEOVhiOVZFU1hpYmViNW5laWhpbjIwUjhGMERnMHRtUUg0SGRIVFB0TnZGb1JwMFREWTEwdzJNeUdTc1NHWEJ2amdsb19reENGeGttUnRuNWRicE8zSklFUklIOUhKcmRXUm1RTFA4TEV3STI?oc=5",
+      "domain": "Investing.com",
+      "seendate": "20261204T080000Z",
+      "date_et": "2026-12-04",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Investing.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
