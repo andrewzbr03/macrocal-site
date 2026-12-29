@@ -1,6 +1,51 @@
 {
-  "generated_at": "2026-12-28T17:44:45.338Z",
+  "generated_at": "2026-12-29T01:50:54.058Z",
   "articles": [
+    {
+      "title": "Trump calls the Fed America&#x2019;s biggest enemy. Here&#x2019;s why &#x2014; and why he can&#x2019;t stop rate hikes.",
+      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "domain": "marketwatch.com",
+      "seendate": "20261228T205900Z",
+      "date_et": "2026-12-28",
+      "time_et": "15:59",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Trump / Policy",
+      "provider": "Publisher RSS",
+      "source": "marketwatch.com",
+      "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+      "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "domain": "marketwatch.com",
+      "seendate": "20261228T205500Z",
+      "date_et": "2026-12-28",
+      "time_et": "15:55",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Oil / Supply",
+      "provider": "Publisher RSS",
+      "source": "marketwatch.com",
+      "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "U.S. stocks fall following U.S. strikes on Cuba, pullback in big tech stocks",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORXNEUXZ4WVpENVVYX1kxbTVrR3lfOEJJNVA0WDFXb3JNUk9oUmMzby1yWmRkbDJhbjRxTTNGbmxnNS1iVGNzc215cWhvZmVZUFBzX0RjcGRqMTVWLW10WjdNRGFUUUV6UWppRnFHMkR3QTA1X2ZleGZMYTJRZlVMN0I1R0hjNXQyTy1TNi16SHg5ck5yY2w0dDRGYS1NUEh4N2tRZUdOdkt5c2ZqOENWR2JWSmJtZXc1UjdGdlQybVFfaEszOFVGNDVxWlhSS2lZamF4WXRVckw?oc=5",
+      "domain": "BNN Bloomberg",
+      "seendate": "20261228T170620Z",
+      "date_et": "2026-12-28",
+      "time_et": "12:06",
+      "effect_reported": true,
+      "major_catalyst": false,
+      "catalyst_tag": "Market move",
+      "provider": "Google News",
+      "source": "BNN Bloomberg",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
     {
       "title": "Visa, Mastercard report strongest U.S. holiday retail sales since 2022",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdlA3U1lTYXpCbk1sVmVVRlJXRzBhTVVCd0FZXzc1SzRhamF1ZG90TkRJVE50UTh1aXNrRmRnWmx1R21OUVlqcHFZSFJwMHJ1aVBZbkxkV2g4NE5Vb3lyejNicGs2T3RYQ1FhVm45N2lPX05TQlh3RldxNUpxWndjWlBYS0tlTU82dmtGcHVYWkpfV1ZxMndBY3VvekRfYkI2b0FGaFE5aXloUkxraWtYaHdrNW5PMDFCV2VvdFJRRVRiM2N1amRXRg?oc=5",
@@ -28,6 +73,21 @@
       "catalyst_tag": "Growth / Demand",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkV0MWRMQ0pWWnlqdUJaYkZVMmt1MFIxNFpMVkFHYllTTElRMnV4NUtfbkQ0MEpyS045NE82dV95WDc5WFNJXzlYQmtWeDRtRmFURHk1bXQ1YzktNmlHb3c5RWU2QzZmY013RWZUX0pIcWxuNGxjTTlPd2FrOExGUFdaVFdzV3JhajZXLXRlY19xYWlJUUxIaNIBngFBVV95cUxPOEJOSFpJSmZCNnFQME44aXB2VmpwdGZXcll0RGVJbzVwY3ljbkQtY3pUNEwtSXlPc3NiRmlzaHpIeGJwTjZFZEdqdnFzVURlYWJMSF9rV1BkQS0yU1Y0aERzMU5jc0V2b0t2NWpBUmgyMjR4X1pDS29vNnh4eWU4YWxGMHZnT3hVRHllSjVPTFY3WDREN3NlYTMwWW5QUQ?oc=5",
+      "domain": "ABC News - Breaking News, Latest News and Videos",
+      "seendate": "20261228T083315Z",
+      "date_et": "2026-12-28",
+      "time_et": "03:33",
+      "effect_reported": true,
+      "major_catalyst": false,
+      "catalyst_tag": "Market move",
+      "provider": "Google News",
+      "source": "ABC News - Breaking News, Latest News and Videos",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -124,7 +184,7 @@
     {
       "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261223T214057Z",
       "date_et": "2026-12-23",
       "time_et": "16:40",
@@ -132,7 +192,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -677,7 +737,7 @@
       "timestamp_type": "published"
     },
     {
-      "title": "Post-midterms consumer confidence tumbles in December",
+      "title": "Consumer confidence tumbles in December, reversing post-election surge",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84OUhsb19BY2d3NmI0clNabUc0S0xfN1lGV3MzclY3Sk5RU3NVYVRfUlhNb2tmaXM1UlJUMXotbm9JSkF1VVlPVW8wVFU3Y1lOQkJxSkE5VmpkZThXYUhOQkM1UkFvLVdzTm9USk4zZmpMWGJDRTAzS3lJWQ?oc=5",
       "domain": "Axios",
       "seendate": "20261222T172036Z",
@@ -1982,21 +2042,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "US inflation remains high, but lower gasoline prices offer some relief",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
-      "domain": "Reuters",
-      "seendate": "20261211T013311Z",
-      "date_et": "2026-12-10",
-      "time_et": "20:33",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Inflation",
-      "provider": "Google News",
-      "source": "Reuters",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "Costco says it&#x2019;s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
       "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
       "domain": "marketwatch.com",
@@ -2128,6 +2173,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "Yahoo Finance",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US inflation remains high, but lower gasoline prices offer some relief",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
+      "domain": "Reuters",
+      "seendate": "20261210T080000Z",
+      "date_et": "2026-12-10",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Reuters",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
