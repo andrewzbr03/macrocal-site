@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-29T17:57:44.166Z",
+  "generated_at": "2026-12-29T23:33:30.308Z",
   "articles": [
+    {
+      "title": "Net-zero economy? GDP could show no growth at the end of 2026 &#x2014; but don&#x2019;t be fooled.",
+      "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+      "domain": "marketwatch.com",
+      "seendate": "20261229T184300Z",
+      "date_et": "2026-12-29",
+      "time_et": "13:43",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Growth / Demand",
+      "provider": "Publisher RSS",
+      "source": "marketwatch.com",
+      "link_type": "publisher",
+      "timestamp_type": "published"
+    },
     {
       "title": "Trump calls the Fed America&#x2019;s biggest enemy. Here&#x2019;s why &#x2014; and why he can&#x2019;t stop rate hikes.",
       "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
@@ -259,7 +274,7 @@
     {
       "title": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2%",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDBqa0pNb2hsZFY2bDVBdUEwMzRqWmFoSkhwNHdWclFHaUJHV3drUl9pN1BjZzl2cDI5dmVncWJuaXJUV1BudXdJdkk2T3lFUlAxWWxhVXVQTzJjU1NDMXFoamhUeTBVMnp1Umc1SHVGWUxvcVZrZGJiWmlEdEFTRGR3cUtjRmNRZnl2eHVkZmdnektFSHVWRG16WnFTS2FiLWxkc3Q1SE8tWFpwY0E?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261223T155453Z",
       "date_et": "2026-12-23",
       "time_et": "10:54",
@@ -267,7 +282,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1577,21 +1592,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "U.S. retail sales unchanged in November amid lower gasoline costs",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUGRBNkhaU2JnVmZxMHZvVWdXZlZ6RVdNdVprX3FwendiaC1DWXQyYUExUFZyNFMtb3YxeHBRNkFVV2YwYVQ2MjMyMGEzazRZYjk5UlVaRHBKLUlFUGotVkl2UkRoeTBFLWxmeE81QlVpdlRiWUN6MjhIVHRRazBNbWs0OWduRHRsdlMxNlZ1OEJpSmdYSU14Mkl4TGs?oc=5",
-      "domain": "Investing.com",
-      "seendate": "20261216T170845Z",
-      "date_et": "2026-12-16",
-      "time_et": "12:08",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Consumer",
-      "provider": "Google News",
-      "source": "Investing.com",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "Retail Sales Rise 6.2% With the Start of Holiday Selling in November",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfcEdmWG5na0I0aUM2RDZxb213cHgzQjhLenpGbU9FMTlITmROVGo4djBJTjlFMVUzWjJkZldJX2ZyU3ctUEc2U2g5SkFyU1NEUmhPc3NqeEFmX2JvcEdYVG1fUzl2RjhYLUJxczRtSkV3VDJra0xmMzJ3?oc=5",
       "domain": "Yahoo Finance Singapore",
@@ -1658,6 +1658,21 @@
       "seendate": "20261216T105501Z",
       "date_et": "2026-12-16",
       "time_et": "05:55",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "U.S. retail sales unchanged in November amid lower gasoline costs",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUGRBNkhaU2JnVmZxMHZvVWdXZlZ6RVdNdVprX3FwendiaC1DWXQyYUExUFZyNFMtb3YxeHBRNkFVV2YwYVQ2MjMyMGEzazRZYjk5UlVaRHBKLUlFUGotVkl2UkRoeTBFLWxmeE81QlVpdlRiWUN6MjhIVHRRazBNbWs0OWduRHRsdlMxNlZ1OEJpSmdYSU14Mkl4TGs?oc=5",
+      "domain": "Investing.com",
+      "seendate": "20261216T080000Z",
+      "date_et": "2026-12-16",
+      "time_et": "03:00",
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
@@ -2629,7 +2644,7 @@
     {
       "title": "China’s Producer Inflation Cools for First Time in Four Months",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
-      "domain": "Bloomberg",
+      "domain": "Bloomberg.com",
       "seendate": "20261209T080000Z",
       "date_et": "2026-12-09",
       "time_et": "03:00",
@@ -2637,7 +2652,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
