@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-30T06:16:27.148Z",
+  "generated_at": "2026-12-30T14:24:56.369Z",
   "articles": [
+    {
+      "title": "Wall Street faces two &#x2018;death crosses.&#x2019; Can Santa Claus still deliver a rally?",
+      "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+      "domain": "marketwatch.com",
+      "seendate": "20261230T120100Z",
+      "date_et": "2026-12-30",
+      "time_et": "07:01",
+      "effect_reported": true,
+      "major_catalyst": false,
+      "catalyst_tag": "Market move",
+      "provider": "Publisher RSS",
+      "source": "marketwatch.com",
+      "link_type": "publisher",
+      "timestamp_type": "published"
+    },
     {
       "title": "Net-zero economy? GDP could show no growth at the end of 2026 &#x2014; but don&#x2019;t be fooled.",
       "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
@@ -433,6 +448,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "CBS News",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Core PCE inflation rises 3.4% in November, biggest increase since 2023",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU1dtMGRmSDlxX3o2SGtJd2t1VzktcGZ4cm5oZXNOSzgwS2J4SWV5YzMzVGQySXcyOWZIWHA3Vk8tOEdQUzJoNU9qcGFHTGhvNmE1ZzgweUR4Z0FJN2hiMWtSa240Z05KaDZNNXpJdUpfZVMyM2RobThVRXZ2RG5TX2tuUWhzR1NDZ0ZieTZVeVBsdlRSN0pzUG5OX0EySkpGT3NLV1o4eXNxMVZGbWljQlhyMHI?oc=5",
+      "domain": "Yahoo Finance",
+      "seendate": "20261223T141743Z",
+      "date_et": "2026-12-23",
+      "time_et": "09:17",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Yahoo Finance",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
