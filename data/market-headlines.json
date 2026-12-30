@@ -1,6 +1,51 @@
 {
-  "generated_at": "2026-12-30T14:24:56.369Z",
+  "generated_at": "2026-12-30T21:19:53.053Z",
   "articles": [
+    {
+      "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight &#x2018;stalled&#x2019;",
+      "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+      "domain": "marketwatch.com",
+      "seendate": "20261230T194200Z",
+      "date_et": "2026-12-30",
+      "time_et": "14:42",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Publisher RSS",
+      "source": "marketwatch.com",
+      "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here&#x2019;s how stocks have typically performed.",
+      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+      "domain": "marketwatch.com",
+      "seendate": "20261230T194100Z",
+      "date_et": "2026-12-30",
+      "time_et": "14:41",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Fed / Rates",
+      "provider": "Publisher RSS",
+      "source": "marketwatch.com",
+      "link_type": "publisher",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "EIA: U.S. crude stocks rise, gasoline inventories fall By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZWppRU1lS2dQbWRYNVU1SWt1bC1hQ2s3Y0l4c0JFWllGUUFYck1iaXV5OWJ6X1Zqd1gtRzVtdGlzdXZfaGlBM1JjWjJJZW1peGV6aXZWbTRjU1I2WFdqNThtbDY1NXNGbTJjT1pxWlYxalExVVpUMWpTa3h1QlZGa0tHa1FCTUhid1A5R2gxOTNGenkxVzVWU3RFdGZMeGR1cWxN?oc=5",
+      "domain": "Investing.com India",
+      "seendate": "20261230T160446Z",
+      "date_et": "2026-12-30",
+      "time_et": "11:04",
+      "effect_reported": true,
+      "major_catalyst": false,
+      "catalyst_tag": "Market move",
+      "provider": "Google News",
+      "source": "Investing.com India",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
     {
       "title": "Wall Street faces two &#x2018;death crosses.&#x2019; Can Santa Claus still deliver a rally?",
       "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
@@ -229,7 +274,7 @@
     {
       "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261223T214057Z",
       "date_et": "2026-12-23",
       "time_et": "16:40",
@@ -237,7 +282,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1337,6 +1382,21 @@
       "timestamp_type": "published"
     },
     {
+      "title": "Michigan consumer sentiment surpasses expectations, signals optimism By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTkN5dE9QbFVUc19uUGV4ZmZ1QjllQlZIcHFOb1psOEg1dzdfTzNDZ0tqU3VsMnZ2dXRKdjNHbHNTcnkxNG1EN3h2MkpUZzNJdjdRTDFrcjhvQzl5aTJKRUM4Y0xxLUs5Z1NOM3gwSEh6LWFSZTBfNGNVVUtrZnJVVE1sbC1QajVlampMbTBQNUVjOWZXQ01NclNXVXpDdHVYZnc1SDhheTluYWVFVzVPV3lZYV9MM1d2UGpxVE5CRWRERksxOEw4?oc=5",
+      "domain": "Investing.com Nigeria",
+      "seendate": "20261218T152015Z",
+      "date_et": "2026-12-18",
+      "time_et": "10:20",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "Investing.com Nigeria",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
       "title": "Michigan consumer sentiment surpasses expectations, signals optimism",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVWswNHh3Tk95UEYzQ01jTEV5OFpkWFRJeTlMR3ZiS3Z1a1VxZ2tONEw5b0l5RFVhRWp3M3FMX3VLOVhjN0VpUlNCUGpZM0JFUy1fQi1jdGhpTW9BOVBaNmtSSGpVSlpOMWt3bjBOM0F6TXdpandiZjAwdUtaTk1oVjNCdGgwbjdtZ1U3bVMzcUVoaTVwczF6YUhPRjJKT0NlMHNnbWNEZ19xb19DdkRTbzBIR0FWa2t2aHlxWmY5MUFLSjZpMG5xelZaVQ?oc=5",
       "domain": "Investing.com",
@@ -1819,7 +1879,7 @@
     {
       "title": "US Retail Sales Flat as Cheaper Gasoline Offsets Broad Gains",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1gxOElfb1VTNXJKb19VYnY3NXlVUUwwNXprTkxNanEzY2RMVjllQWZqTmNqQXJwWDNvSnZFVmFkVDBzWkxGb3Y1N3puMWpBbXJnSkxJS0pOaGh3emQ3N1pYN0lJNVk1bURtMHpiZ2lUN19ncUQzaFJUODdHT1VLQzdqQmNhRFJBazU0eV9ueUgzYzM3V2RDdHBmc3NLbXl4SGkzQ0lhNGs1Z250ZUNwNlRR?oc=5",
-      "domain": "Bloomberg",
+      "domain": "Bloomberg.com",
       "seendate": "20261216T080000Z",
       "date_et": "2026-12-16",
       "time_et": "03:00",
@@ -1827,7 +1887,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
       "provider": "Google News",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -2593,6 +2653,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "CBS News",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX2JqMXJiZGVuY0NvUjdJcXFLTXBWMkZMZG1MeUdoS3NpOERqM1pSSWhKeU1xTy0xVTh4WWRZR1BZUkhSdXRUX3VVZG1qV2tYcGhvOUtWc2JGWWxRQWhaQzhtYTZQcnh6UE5XVGJvSFhLNXp1Sng0bmdNckRhU2dQSQ?oc=5",
+      "domain": "CNBC",
+      "seendate": "20261210T080000Z",
+      "date_et": "2026-12-10",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "CNBC",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
