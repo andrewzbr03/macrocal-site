@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:19:53.053Z",
+  "generated_at": "2026-12-31T02:38:52.767Z",
   "articles": [
     {
       "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight &#x2018;stalled&#x2019;",
@@ -349,7 +349,7 @@
     {
       "title": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2%",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDBqa0pNb2hsZFY2bDVBdUEwMzRqWmFoSkhwNHdWclFHaUJHV3drUl9pN1BjZzl2cDI5dmVncWJuaXJUV1BudXdJdkk2T3lFUlAxWWxhVXVQTzJjU1NDMXFoamhUeTBVMnp1Umc1SHVGWUxvcVZrZGJiWmlEdEFTRGR3cUtjRmNRZnl2eHVkZmdnektFSHVWRG16WnFTS2FiLWxkc3Q1SE8tWFpwY0E?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261223T155453Z",
       "date_et": "2026-12-23",
       "time_et": "10:54",
@@ -357,7 +357,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1594,7 +1594,7 @@
     {
       "title": "US Jobless Claims Drop to 1960s Levels Amid Cyberattacks",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVktBYzY4VXI2c0pMMkR1NUE1VllRc3Q4dEFnckFwRGJwNC1GdlY5SG50TDRkVlUzVWxLMV8teUJLWTNwbzlVai1wbWRTMlNnWlpxQVZ4SWVhNU5NUmRyMXVJRXU5MmhBR2hUZEFYemk2VllYSG1HS2QtNDd5T1dtVlpoaDVJYm9hMjlwT0FPM25zSWw1V21uRWtWdUp5THNHQ3F3amgyY3lwcTE3YXRWVkxKaGhZdw?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261217T080000Z",
       "date_et": "2026-12-17",
       "time_et": "03:00",
@@ -1602,7 +1602,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1742,21 +1742,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "US retail sales stall in November, but shoppers keep spending on clothes and electronics",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1d5MDNnV1YxYWVQcVpSMGM0ZVBabk1XSFVPdS1WdmNSdWxJXy1lSnBEX251Q2RHWDhYMWJleEtDbFVyNjhuMjZVMkNUanNsM0NLQjM3ZS1aS2JQczU3THZCaEViM0EybFNoTzhRRTZZbGZiaHFGWkstdGtMN21rQWh3TmFsWlJ2RF9haXBnVWFsQTVVeUFaa1pxWEFyNE3SAaQBQVVfeXFMTi1Yb0NVQVVsM3N3akUwcF9DdXFJTEctOWpXcEpWQXhjNGlBdVFudWJibjVlbDFsLW9yeFE0WmxvLTVuQ3NMc0RQNm40UUd0aE1weDdnTzhvdURGWVJKZWdMeE5PZHVITTNGS3Z5VHBZeS1KVnZTVXNuVUZhRFRVVXQtRVl1QmREdWVNUElPNGoyekZfRHlqVkVLeGFFVVpES2lRdk4?oc=5",
-      "domain": "CNBC TV18",
-      "seendate": "20261216T151043Z",
-      "date_et": "2026-12-16",
-      "time_et": "10:10",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Consumer",
-      "provider": "Google News",
-      "source": "CNBC TV18",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "U.S. retail sales unchanged in November amid lower gasoline costs",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUlFCbm53cmIyZ2pwdlhpTzF6Vy1ocWJtZ2FaRk1SZGtXT0ZWX3NwUm8yYXl3S2ZFSTFEdThQbm9nWEtwR1BoMWEzLWJSRHNoMlNGbUJGZkRPWmtXUmItMGxGNTY5TTc0R2pjOEhVVUFSS08wSHRab2dXMkZGRDhfTERCbkZwYi1NQW5HSm1HUzNEdVI1MFE?oc=5",
       "domain": "Yahoo Finance",
@@ -1798,6 +1783,21 @@
       "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "US retail sales stall in November, but shoppers keep spending on clothes and electronics",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1d5MDNnV1YxYWVQcVpSMGM0ZVBabk1XSFVPdS1WdmNSdWxJXy1lSnBEX251Q2RHWDhYMWJleEtDbFVyNjhuMjZVMkNUanNsM0NLQjM3ZS1aS2JQczU3THZCaEViM0EybFNoTzhRRTZZbGZiaHFGWkstdGtMN21rQWh3TmFsWlJ2RF9haXBnVWFsQTVVeUFaa1pxWEFyNE3SAaQBQVVfeXFMTi1Yb0NVQVVsM3N3akUwcF9DdXFJTEctOWpXcEpWQXhjNGlBdVFudWJibjVlbDFsLW9yeFE0WmxvLTVuQ3NMc0RQNm40UUd0aE1weDdnTzhvdURGWVJKZWdMeE5PZHVITTNGS3Z5VHBZeS1KVnZTVXNuVUZhRFRVVXQtRVl1QmREdWVNUElPNGoyekZfRHlqVkVLeGFFVVpES2lRdk4?oc=5",
+      "domain": "CNBC TV18",
+      "seendate": "20261216T080000Z",
+      "date_et": "2026-12-16",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
+      "provider": "Google News",
+      "source": "CNBC TV18",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1849,7 +1849,7 @@
     {
       "title": "Watch US Nov. Retail Sales Flat But Spending Is Resilient",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDAwUS1nSjNYSllaQWdrdmFKV093VFBsUHVpZ1RvTU1iVWV1OWoxYWdYWmhoeF80eHA3OGREZUpIekNvYlUzRTJVMGRCTi1zN25ONWNqN09RZ0VILUtMYkpjc180Vm1KVXdaYUhPSTZDcGZXZzJoNzF2QUk2WFg0aVZsZW1LZkxfMzhHOWdhU094LTN1Y1JPZGtRbjJGNU9QVzNfSWFYQVg?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261216T080000Z",
       "date_et": "2026-12-16",
       "time_et": "03:00",
@@ -1857,7 +1857,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Consumer",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -4534,7 +4534,7 @@
     {
       "title": "US Job Openings Rise to Highest Since 2024, Layoffs Drop",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlRwa3lSX1FEUHh4VTBwSDJNRHdXYUxYQTdfN2JqWXg2ZFNKMXVmcVU3LTNxSW5SckNfc0xMRF9HQ1JheUpUcVdpRFBaQmcwWkE0cW11S0Ywd3NUb0NhWFpYa21RR21mU3UzQXZXU2JyYklLcnlhS214VDFGS2dPdWlYekI5clBBbEp1NEFlcUpBd2hMRlUzYUZqUTNBS0tQQ3BJZUQ5OG0?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261201T080000Z",
       "date_et": "2026-12-01",
       "time_et": "03:00",
@@ -4542,7 +4542,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
