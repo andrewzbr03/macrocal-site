@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-31T18:42:27.623Z",
+  "generated_at": "2027-01-01T00:30:11.977Z",
   "articles": [
+    {
+      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "domain": "marketwatch.com",
+      "seendate": "20261231T192100Z",
+      "date_et": "2026-12-31",
+      "time_et": "14:21",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Housing / Mortgage",
+      "provider": "Publisher RSS",
+      "source": "marketwatch.com",
+      "link_type": "publisher",
+      "timestamp_type": "published"
+    },
     {
       "title": "US jobless claims of 188,000 lean on estimates after states were hacked",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXhoTUZJcDNnY1FKY29JY2lyQXVaVS1BZ2JPRFZvLUY2WTA3NHhaLTk0b2hNUXdndUR1Vy1HV3RONmlUUER4anRSR0pKMFhWSERyRFZqMXdnT1FKc20xTFRZbkFiN0h6Vjk4Z1hnQlhyaXdrV1pIdnJWbVEtRHFNbnRGeTRPVGRuNmF1OWJFcUlZc3ZQUFFiN1dYYkJVdVE?oc=5",
@@ -19,7 +34,7 @@
     {
       "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261231T154250Z",
       "date_et": "2026-12-31",
       "time_et": "10:42",
@@ -27,7 +42,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Trade / Sanctions",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1457,21 +1472,6 @@
       "timestamp_type": "published"
     },
     {
-      "title": "Michigan consumer sentiment surpasses expectations, signals optimism",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVWswNHh3Tk95UEYzQ01jTEV5OFpkWFRJeTlMR3ZiS3Z1a1VxZ2tONEw5b0l5RFVhRWp3M3FMX3VLOVhjN0VpUlNCUGpZM0JFUy1fQi1jdGhpTW9BOVBaNmtSSGpVSlpOMWt3bjBOM0F6TXdpandiZjAwdUtaTk1oVjNCdGgwbjdtZ1U3bVMzcUVoaTVwczF6YUhPRjJKT0NlMHNnbWNEZ19xb19DdkRTbzBIR0FWa2t2aHlxWmY5MUFLSjZpMG5xelZaVQ?oc=5",
-      "domain": "Investing.com",
-      "seendate": "20261218T150456Z",
-      "date_et": "2026-12-18",
-      "time_et": "10:04",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Consumer",
-      "provider": "Google News",
-      "source": "Investing.com",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
       "title": "Jobless Claims At 1969 Low: The Risk For ITB",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2JHVDlXNEQwT0RUV1paOVh3MXRMeGthQ0l2YUMyUEdrbGtKd19vVFI4aWpsUFpfODlkTUpNSUZzNjhoYUFjWXhMaEQzUmxNbmkxOWJneElZdUFpM21qRDdhUHdWVlFaUm81UW1BVFlKQnd0NzQyOFJmdWdySFh5Sjl6a1VsWGZtQktQdFZ2VQ?oc=5",
       "domain": "Yahoo Finance",
@@ -1511,6 +1511,21 @@
       "effect_reported": false,
       "major_catalyst": true,
       "catalyst_tag": "Housing / Mortgage",
+      "provider": "Google News",
+      "source": "Investing.com",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "Michigan consumer sentiment surpasses expectations, signals optimism",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVWswNHh3Tk95UEYzQ01jTEV5OFpkWFRJeTlMR3ZiS3Z1a1VxZ2tONEw5b0l5RFVhRWp3M3FMX3VLOVhjN0VpUlNCUGpZM0JFUy1fQi1jdGhpTW9BOVBaNmtSSGpVSlpOMWt3bjBOM0F6TXdpandiZjAwdUtaTk1oVjNCdGgwbjdtZ1U3bVMzcUVoaTVwczF6YUhPRjJKT0NlMHNnbWNEZ19xb19DdkRTbzBIR0FWa2t2aHlxWmY5MUFLSjZpMG5xelZaVQ?oc=5",
+      "domain": "Investing.com",
+      "seendate": "20261218T080000Z",
+      "date_et": "2026-12-18",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Consumer",
       "provider": "Google News",
       "source": "Investing.com",
       "link_type": "google_news",
@@ -2854,7 +2869,7 @@
     {
       "title": "China’s Producer Inflation Cools for First Time in Four Months",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261209T080000Z",
       "date_et": "2026-12-09",
       "time_et": "03:00",
@@ -2862,7 +2877,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Inflation",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -3724,7 +3739,7 @@
     {
       "title": "Here Are the Key Takeaways From US Jobs Report for November",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQekdJYmNEZXdEUVI3a2U5ZUtQMnMxbVdqQldhVTdaVTBUeUc0RHJPbGo5Q1NrQWF6R2NyMHVNUGxYMTA2TWVmQks0WndqRm1yVTE2ZzQwVThZT1dZMFBnNWdLNW41WURkX2xDMjZCbUJGUlRPYzZoODNLOW5wRTE0cE90cGR0NXc5bkc4aEtBNUNZckQ0Nkt2cUtHdHNtTWRGZHFiNUF1dUFkdURIZ3JMUVlPRGxPdzg?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261204T080000Z",
       "date_et": "2026-12-04",
       "time_et": "03:00",
@@ -3732,7 +3747,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Labor",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
