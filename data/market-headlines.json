@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:41:36.775Z",
+  "generated_at": "2027-01-01T22:43:42.312Z",
   "articles": [
     {
       "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
@@ -64,7 +64,7 @@
     {
       "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261231T154250Z",
       "date_et": "2026-12-31",
       "time_et": "10:42",
@@ -72,7 +72,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Trade / Sanctions",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -823,6 +823,21 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "CNBC",
+      "link_type": "google_news",
+      "timestamp_type": "published"
+    },
+    {
+      "title": "PCE Inflation Dispersion",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUVRickRPa0tVYUJXNUJxVjFPQ2N2S2NOdUZUX3FNOHVIZ3RRUkoyZjI3dWhRNV9KYXpJWmt3dnpZb0ZjWGhKVlktRlVfdUlabjAwVWNnemk2cnRkYlVfaTZrb2d5eFVMbW9qTzhsa1puZU5iNkdiMmJFTTd0ZTMxR2otY2JEMDJsMkJVTnU2T3JOeHl1SVN3aDNvcDM1LUhSSWdqZFI3VUxjS3BMWGdVMjZKcEJSUXlXSnNN?oc=5",
+      "domain": "Federal Reserve Bank of San Francisco",
+      "seendate": "20261223T080000Z",
+      "date_et": "2026-12-23",
+      "time_et": "03:00",
+      "effect_reported": false,
+      "major_catalyst": true,
+      "catalyst_tag": "Inflation",
+      "provider": "Google News",
+      "source": "Federal Reserve Bank of San Francisco",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -1759,7 +1774,7 @@
     {
       "title": "Watch US Housing Starts Fall as High Mortgage Rates Dampen Demand",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkREdXlod0RvaDJqc2Z6cFNkU3I4Q2tZaWtqRTlveFJBVC1BaFJpNXE0WDVrMGdUZUR1TlFvVl8tdjFMYnlCdDYxVDR5N3l6RXMtUTg3aGFsSVd1LW9feXpCaDVPMmw4QTUwMTg2emY3VFgwMUlFOFp5TEgydXQ1cm9ldVBEVnR6YkpfSEtrUzZvUklETG1xVElaYmphaWRFOFFLaWY1UQ?oc=5",
-      "domain": "Bloomberg.com",
+      "domain": "Bloomberg",
       "seendate": "20261217T080000Z",
       "date_et": "2026-12-17",
       "time_et": "03:00",
@@ -1767,7 +1782,7 @@
       "major_catalyst": true,
       "catalyst_tag": "Housing / Mortgage",
       "provider": "Google News",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
@@ -2638,21 +2653,6 @@
       "catalyst_tag": "Inflation",
       "provider": "Google News",
       "source": "Bureau of Labor Statistics (.gov)",
-      "link_type": "google_news",
-      "timestamp_type": "published"
-    },
-    {
-      "title": "PCE Inflation Dispersion",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUVRickRPa0tVYUJXNUJxVjFPQ2N2S2NOdUZUX3FNOHVIZ3RRUkoyZjI3dWhRNV9KYXpJWmt3dnpZb0ZjWGhKVlktRlVfdUlabjAwVWNnemk2cnRkYlVfaTZrb2d5eFVMbW9qTzhsa1puZU5iNkdiMmJFTTd0ZTMxR2otY2JEMDJsMkJVTnU2T3JOeHl1SVN3aDNvcDM1LUhSSWdqZFI3VUxjS3BMWGdVMjZKcEJSUXlXSnNN?oc=5",
-      "domain": "Federal Reserve Bank of San Francisco",
-      "seendate": "20261210T080000Z",
-      "date_et": "2026-12-10",
-      "time_et": "03:00",
-      "effect_reported": false,
-      "major_catalyst": true,
-      "catalyst_tag": "Inflation",
-      "provider": "Google News",
-      "source": "Federal Reserve Bank of San Francisco",
       "link_type": "google_news",
       "timestamp_type": "published"
     },
